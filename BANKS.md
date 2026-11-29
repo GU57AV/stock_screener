@@ -1,6 +1,6 @@
 # Banks below tangible book
 
-Updated 2026-11-29 23:03 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 3 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
+Updated 2026-11-29 23:09 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 3 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
 
 273 listed banks over $100M; the median trades at 1.52× tangible book.
 
@@ -141,7 +141,7 @@ Banks are companies Nasdaq lists under Major Banks, Savings Institutions, Banks 
 | ROTCE | Net income ÷ tangible book: return on tangible common equity |
 | NPA / assets | Non-performing assets ÷ total assets. Non-performing = loans no longer accruing interest + loans 90+ days past due and still accruing + foreclosed real estate, at the latest quarter. Under 1% is clean; over 2% is trouble |
 | Texas ratio | Non-performing assets ÷ (tangible equity + loan-loss allowance). Under 25% is comfortable, over 50% worrying, near 100% dangerous |
-| CRE / capital | Construction, multifamily and non-owner-occupied commercial property loans ÷ (equity + loan-loss allowance), from the banks' FDIC call reports (all of a holding company's banks added up). Regulators look harder above 300%, and above 100% for construction alone. United Fidelity Bank, closed in November 2026, was about 430%, nearly all multifamily, while its bad-loan ratios still looked clean |
+| CRE / capital | Construction, multifamily and non-owner-occupied commercial property loans ÷ (equity + loan-loss allowance), from the banks' FDIC call reports (all of a holding company's banks added up). Regulators look harder above 300%, and above 100% for construction alone. United Fidelity Bank, closed in November 2026, was about 430% in June 2026, nearly all of it multifamily loans, while its bad-loan ratios still looked clean |
 | Yield | Common dividends paid last fiscal year ÷ market value |
 
 Stress alerts compare each bank's latest FDIC call report with the quarter before: bad loans up a percentage point or

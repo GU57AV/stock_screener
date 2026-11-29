@@ -1,6 +1,6 @@
 # Stock screens
 
-Updated 2026-11-29 23:03 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-29 23:09 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
 - [**Peter Lynch**](LYNCH.md): 76 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 138 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
@@ -207,7 +207,7 @@ Score 50 or more on both of those screens without passing both. Usually one test
 
 ## Bank stress alerts
 
-FDIC-insured banks over $250M, listed or private, whose call report for 2026-09-30 shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, capital falling while losing money, or deposits running off. 41 today; the ten largest warnings below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). A new alert opens a GitHub issue on this repository.
+FDIC-insured banks over $250M, listed or private, whose call report for 2026-09-30 shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, capital falling while losing money, or deposits running off. 41 today; the ten with the most warning signs below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). A new alert opens a GitHub issue on this repository.
 
 | Bank | Where | Owned by | Assets | NPA / assets | Texas ratio | CRE / capital | What changed |
 |---|---|---|---|---|---|---|---|

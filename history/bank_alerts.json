@@ -1,0 +1,316 @@
+{
+ "banks": {
+  "10988": {
+   "alerts": [
+    "bad loans 3.4% to 4.8% of assets"
+   ],
+   "name": "Stearns Bank National Association",
+   "state": "MN"
+  },
+  "11785": {
+   "alerts": [
+    "bad loans 2.4% to 3.7% of assets"
+   ],
+   "name": "Caldwell Bank & Trust Company",
+   "state": "LA"
+  },
+  "12013": {
+   "alerts": [
+    "losing 1.9% of assets a year",
+    "tangible capital -1.6% to -5.0%"
+   ],
+   "name": "Union County Savings Bank",
+   "state": "NJ"
+  },
+  "13058": {
+   "alerts": [
+    "bad loans 3.9% to 5.0% of assets"
+   ],
+   "name": "Hiawatha National Bank",
+   "state": "WI"
+  },
+  "14185": {
+   "alerts": [
+    "bad loans 3.5% to 5.6% of assets",
+    "Texas ratio 29% to 59%"
+   ],
+   "name": "First State Bank and Trust Company, Inc.",
+   "state": "MO"
+  },
+  "14867": {
+   "alerts": [
+    "bad loans 1.8% to 3.5% of assets"
+   ],
+   "name": "Home State Bank",
+   "state": "IA"
+  },
+  "14899": {
+   "alerts": [
+    "bad loans 2.5% to 4.6% of assets",
+    "Texas ratio 28% to 51%"
+   ],
+   "name": "Blue Sky Bank",
+   "state": "OK"
+  },
+  "16849": {
+   "alerts": [
+    "bad loans 1.2% to 3.1% of assets",
+    "Texas ratio 15% to 47%"
+   ],
+   "name": "First Arkansas Bank and Trust",
+   "state": "AR"
+  },
+  "16891": {
+   "alerts": [
+    "bad loans 0.1% to 2.3% of assets",
+    "Texas ratio 1% to 29%"
+   ],
+   "name": "Pilgrim Bank",
+   "state": "TX"
+  },
+  "16970": {
+   "alerts": [
+    "bad loans 2.2% to 3.3% of assets"
+   ],
+   "name": "Peoples Bank of  Kentucky, Inc.",
+   "state": "KY"
+  },
+  "17388": {
+   "alerts": [
+    "losing 3.4% of assets a year",
+    "tangible capital 27.3% to 22.1%"
+   ],
+   "name": "M C Bank & Trust Company",
+   "state": "LA"
+  },
+  "1756": {
+   "alerts": [
+    "bad loans 4.5% to 5.6% of assets",
+    "Texas ratio 43% to 54%"
+   ],
+   "name": "Central Bank",
+   "state": "AR"
+  },
+  "17739": {
+   "alerts": [
+    "bad loans 3.4% to 4.6% of assets"
+   ],
+   "name": "Plains State Bank",
+   "state": "TX"
+  },
+  "18463": {
+   "alerts": [
+    "losing 4.6% of assets a year",
+    "tangible capital 56.0% to 29.0%"
+   ],
+   "name": "GreatAmerica Bank National Association",
+   "state": "IA"
+  },
+  "18618": {
+   "alerts": [
+    "losing 3.5% of assets a year",
+    "deposits down 53% in a quarter"
+   ],
+   "name": "SMBC MANUBANK",
+   "state": "CA"
+  },
+  "18734": {
+   "alerts": [
+    "bad loans 6.1% to 10.1% of assets",
+    "Texas ratio 65% to 110%"
+   ],
+   "name": "Newtek Bank, National Association",
+   "state": "FL"
+  },
+  "18924": {
+   "alerts": [
+    "losing 5.7% of assets a year"
+   ],
+   "name": "Old Glory Bank",
+   "state": "OK"
+  },
+  "22536": {
+   "alerts": [
+    "bad loans 4.8% to 6.7% of assets",
+    "Texas ratio 43% to 53%"
+   ],
+   "name": "First Secure Bank and Trust Co.",
+   "state": "IL"
+  },
+  "2359": {
+   "alerts": [
+    "Texas ratio 33% to 220%"
+   ],
+   "name": "Mauch Chunk Trust Company",
+   "state": "PA"
+  },
+  "26451": {
+   "alerts": [
+    "bad loans 3.3% to 4.3% of assets"
+   ],
+   "name": "Fidelity Co-operative Bank",
+   "state": "MA"
+  },
+  "26799": {
+   "alerts": [
+    "bad loans 1.7% to 4.3% of assets"
+   ],
+   "name": "EvaBank",
+   "state": "AL"
+  },
+  "29566": {
+   "alerts": [
+    "bad loans 0.3% to 36.5% of assets",
+    "Texas ratio 2% to 550%",
+    "write-offs 0.0% to 14.3% of loans (annualised)",
+    "losing 5.3% of assets a year",
+    "tangible capital 10.0% to 6.5%"
+   ],
+   "name": "United Fidelity Bank, fsb",
+   "state": "IN"
+  },
+  "29744": {
+   "alerts": [
+    "losing 4.4% of assets a year"
+   ],
+   "name": "FDIC #29744",
+   "state": ""
+  },
+  "30996": {
+   "alerts": [
+    "losing 1.5% of assets a year",
+    "deposits down 27% in a quarter"
+   ],
+   "name": "Cenlar FSB",
+   "state": "NJ"
+  },
+  "3110": {
+   "alerts": [
+    "bad loans 0.0% to 3.6% of assets",
+    "Texas ratio 0% to 37%"
+   ],
+   "name": "The Commercial National Bank of Brady",
+   "state": "TX"
+  },
+  "3219": {
+   "alerts": [
+    "bad loans 2.8% to 3.8% of assets"
+   ],
+   "name": "Gilmer National Bank, Gilmer, Texas",
+   "state": "TX"
+  },
+  "32574": {
+   "alerts": [
+    "bad loans 3.8% to 4.8% of assets"
+   ],
+   "name": "Monet Bank",
+   "state": "TX"
+  },
+  "33753": {
+   "alerts": [
+    "bad loans 3.5% to 5.1% of assets",
+    "Texas ratio 34% to 51%"
+   ],
+   "name": "Citizens Community Bank",
+   "state": "IL"
+  },
+  "34997": {
+   "alerts": [
+    "losing 4.3% of assets a year"
+   ],
+   "name": "BayFirst National Bank",
+   "state": "FL"
+  },
+  "35541": {
+   "alerts": [
+    "write-offs 0.8% to 5.1% of loans (annualised)",
+    "losing 5.8% of assets a year"
+   ],
+   "name": "BCB Community Bank",
+   "state": "NJ"
+  },
+  "4048": {
+   "alerts": [
+    "write-offs 0.3% to 2.9% of loans (annualised)",
+    "losing 1.8% of assets a year"
+   ],
+   "name": "FDIC #4048",
+   "state": ""
+  },
+  "57576": {
+   "alerts": [
+    "bad loans 2.2% to 3.9% of assets"
+   ],
+   "name": "Heritage Bank of the Ozarks",
+   "state": "MO"
+  },
+  "57742": {
+   "alerts": [
+    "bad loans 2.8% to 4.2% of assets"
+   ],
+   "name": "MainStreet Bank",
+   "state": "VA"
+  },
+  "58063": {
+   "alerts": [
+    "bad loans 2.1% to 3.6% of assets"
+   ],
+   "name": "VisionBank",
+   "state": "MN"
+  },
+  "58619": {
+   "alerts": [
+    "bad loans 6.4% to 9.1% of assets",
+    "Texas ratio 44% to 61%"
+   ],
+   "name": "MRV Banks",
+   "state": "MO"
+  },
+  "58658": {
+   "alerts": [
+    "bad loans 0.5% to 5.4% of assets"
+   ],
+   "name": "Locus Bank, Inc.",
+   "state": "VA"
+  },
+  "59190": {
+   "alerts": [
+    "losing 26.9% of assets a year",
+    "tangible capital 17.2% to 11.2%"
+   ],
+   "name": "Varo Bank, National Association",
+   "state": "UT"
+  },
+  "59286": {
+   "alerts": [
+    "losing 2.1% of assets a year"
+   ],
+   "name": "Thrivent Bank",
+   "state": "UT"
+  },
+  "6078": {
+   "alerts": [
+    "losing 3.3% of assets a year"
+   ],
+   "name": "One American Bank",
+   "state": "SD"
+  },
+  "8853": {
+   "alerts": [
+    "bad loans 1.8% to 3.2% of assets"
+   ],
+   "name": "Glenwood State Bank (Incorporated)",
+   "state": "MN"
+  },
+  "8889": {
+   "alerts": [
+    "bad loans 5.4% to 6.7% of assets",
+    "Texas ratio 46% to 59%",
+    "losing 1.0% of assets a year"
+   ],
+   "name": "Midwest Regional Bank",
+   "state": "MO"
+  }
+ },
+ "date": "2026-09-30"
+}
