@@ -176,10 +176,11 @@ def overview(allres, results, treasury, cutoff, as_of=None):
         "",
         "How have the screens done? See the [self-check](SELFCHECK.md): a backtest and a live record, updated weekly.",
         "",
-        "Jump to: [Most screens](#most-screens) · [Lynch and Buffett-Munger](#pass-both) · "
-        "[Altman Z-score](#altman-z-score)",
+        "Jump to: [Most screens](#most-screens) · [Top 10 of each screen](#top-10-of-each-screen) · "
+        "[Lynch and Buffett-Munger](#pass-both) · [Altman Z-score](#altman-z-score)",
         "",
         _section("Most screens", "Companies on two or more of the five pick lists, most first.", multi, MULTI_COLS),
+        top10(allres, results, cutoff),
         _section("Pass both", "On both the Lynch and the Buffett-Munger pick lists: a high-quality business, still "
                  "growing, that the market isn't charging much for. Ranked by the weaker of the two scores.",
                  both, BOTH_COLS),
@@ -191,6 +192,37 @@ def overview(allres, results, treasury, cutoff, as_of=None):
         "artifact on each workflow run.",
     ]
     return "\n".join(parts) + "\n"
+
+
+def top10(allres, results, cutoff):
+    """The first ten of each pick list, in each page's own order, with the figure that list is ranked on."""
+    scr = {short: (name, page, test) for short, name, page, test in screens(cutoff)}
+    nonfin = lambda rows: [r for r in rows if not r["financial"]]
+    lists = [
+        ("Lynch", sorted(nonfin(r for r in results if scr["Lynch"][2](r)), key=lambda r: (-r["score"], r["peg"] or 99)),
+         "PEG", lambda r: _num(r["peg"], 2)),
+        ("Buffett", sorted(nonfin(r for r in results if scr["Buffett"][2](r)),
+                           key=lambda r: (-r["bm_score"], -(r["oe_yield"] or 0))),
+         "ROE 5y", _returns),
+        ("Magic", sorted((r for r in results if scr["Magic"][2](r)), key=lambda r: r["mf_rank"]),
+         "Return on capital", lambda r: fmt_pct(r["mf_roc"])),
+        ("Piotroski", sorted((r for r in results if scr["Piotroski"][2](r)),
+                             key=lambda r: (-r["f_score"], -(r["book_to_price"] or 0))),
+         "F", lambda r: f"{r['f_score']}/{r['f_tests']}"),
+        ("Net-net", sorted((r for r in allres if scr["Net-net"][2](r)), key=lambda r: r["price_to_ncav"]),
+         "Price/NCAV", lambda r: _num(r["price_to_ncav"], 2)),
+    ]
+    out = ["## Top 10 of each screen", "",
+           "The first ten on each pick list (financials left out of Lynch and Buffett-Munger; they have their own "
+           "lists on those pages). The full lists, with every column and the method, are on each screen's page.", ""]
+    for short, rows, label, fn in lists:
+        name, page, _ = scr[short]
+        cols = [("Ticker", _link), ("Company", _name), ("Mkt cap", lambda r: _money(r["mcap"])),
+                ("P/E", lambda r: _num(r["pe"])), (label, fn), ("Z", lambda r: _num(r["z"])),
+                ("Flags", lambda r: ", ".join(r["flags"]))]
+        out += [f"### [{name}]({page})", "", _table(rows[:10], cols) if rows else "None today.",
+                "", f"[All {len(rows)} →]({page})", ""]
+    return "\n".join(out)
 
 
 BLURB = {

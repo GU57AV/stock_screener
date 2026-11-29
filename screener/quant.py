@@ -71,6 +71,10 @@ def analyze(r, f):
     # profit not collapsing. Otherwise one-off licensing deals and asset sales fill the top ranks.
     r["mf_eligible"] = (r["mf_ey"] is not None and r["mf_roc"] is not None and not r["financial"]
                         and (ebit.get(Y - 1) or 0) > 0 and r["earnings"] > 0 and "earnings falling" not in r["flags"]
+                        # The formula assumes last year's profit is typical. Requiring no loss in the last 4-6 years
+                        # keeps out boom-year companies (backtest 2021-2025: top 30 went from -3.2% to +1.4% a year
+                        # against the average stock).
+                        and r["all_profitable"]
                         and not r["reit"] and r["sector"] != "Utilities" and mcap >= MIN_MCAP
                         and "check data" not in r["flags"])
 

@@ -33,7 +33,8 @@ def magic_page(results, treasury, as_of=None):
                   "stretch; it works only for people who stick with it.")
     parts += [
         _section(f"Top {quant.MAGIC_TOP}", f"Out of {len(ranked):,} companies over ${MIN_MCAP / 1e6:.0f}M with "
-                 "operating profit in each of the last two fiscal years, profit over the last twelve months not down 15% or more "
+                 "operating profit in each of the last two fiscal years, no loss in the last 4–6 years, profit over the last "
+                 "twelve months not down 15% or more "
                  "(no financials, utilities or REITs).", ranked, cols, quant.MAGIC_TOP),
         _section("Next 30", "Ranks 31–60, for when a top name drops out or fails your own checks.",
                  ranked[quant.MAGIC_TOP:quant.MAGIC_TOP + 30], cols),
@@ -115,8 +116,10 @@ MAGIC_HOW = """## How it works
 
 Greenblatt used operating profit (EBIT) so that companies with different debt and tax are compared fairly, and left
 out financials and utilities because their balance sheets don't fit. Known gaps: last fiscal year rather than the last
-twelve months, so companies need two profitable years and recent profit not falling 15%+ to qualify (otherwise
-one-off licensing deals fill the top); short-term debt isn't added to enterprise value.
+twelve months, so companies need two years of operating profit, no net loss in the last 4–6 years and recent profit
+not falling 15%+ to qualify. Without these, one-off licensing deals and boom years fill the top ranks: in the
+[self-check](SELFCHECK.md) backtest the steady-profit rule moved the top 30 from 3.2% a year behind the average stock
+to 1.4% ahead. Short-term debt isn't added to enterprise value.
 """
 
 PIOTROSKI_HOW = """## How it works
