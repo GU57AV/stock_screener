@@ -1,10 +1,10 @@
 # Self-check: how the screens have done
 
-Updated 2026-11-29 14:20 UTC. Back to the [overview](README.md). Past results, measured with known biases (below), say little about the future; use this to find which rules help and which don't, not to predict returns.
+Updated 2026-11-29 14:47 UTC. Back to the [overview](README.md). Past results, measured with known biases (below), say little about the future; use this to find which rules help and which don't, not to predict returns.
 
 ## Backtest
 
-Every screen rerun as of each date below with only the filings due by then, then held 12 months (total return, dividends included). **Excess** = the pick list's average return minus the average stock screened that day (equal weight, over $250M; over $20M for net-nets). **Beat** = share of picks that did better than that average.
+Every screen rerun as of each date below with only the filings due by then, then held 12 months (total return, dividends included). **Excess** = the pick list's average return minus the average stock screened that day (equal weight, over $250M; over $20M for net-nets; the average bank over $100M for banks). **Beat** = share of picks that did better than that average.
 
 | Screen | Dates | Avg picks | Avg return | Avg excess | Dates ahead | Beat |
 |---|---|---|---|---|---|---|
@@ -13,20 +13,21 @@ Every screen rerun as of each date below with only the filings due by then, then
 | Magic | 9 | 30 | +5.9% | **+1.4%** | 6 of 9 | 49% |
 | Piotroski | 9 | 24 | +8.4% | **+3.9%** | 5 of 9 | 48% |
 | Net-net | 6 | 2 | +16.3% | **-4.3%** | 1 of 6 | 32% |
+| Bank | 9 | 16 | +13.5% | **+4.0%** | 5 of 9 | 50% |
 
 By date (pick list's return / average stock's return):
 
-| As of | Average stock | Lynch | Buffett | Magic | Piotroski | Net-net |
-|---|---|---|---|---|---|---|
-| 2021-06-30 | -25.1% | -9.5% (83) | -9.9% (96) | -16.6% (30) | +3.6% (14) |  |
-| 2021-12-31 | -22.4% | -11.7% (92) | -12.0% (87) | -11.3% (30) | -4.9% (20) |  |
-| 2022-06-30 | +8.6% | -0.4% (158) | +14.7% (128) | +14.1% (30) | +13.8% (46) | +45.6% (2) |
-| 2022-12-31 | +14.4% | +15.0% (114) | +22.0% (132) | +22.5% (30) | +12.1% (38) | +11.6% (3) |
-| 2023-06-30 | +5.7% | +22.7% (130) | +19.0% (122) | +8.7% (30) | +6.6% (16) |  |
-| 2023-12-31 | +10.3% | +20.6% (91) | +16.4% (109) | +15.7% (30) | -1.2% (16) | +13.5% (1) |
-| 2024-06-30 | +9.2% | +22.9% (104) | +18.8% (112) | +8.9% (30) | -6.5% (25) | +2.6% (4) |
-| 2024-12-31 | +8.1% | +10.2% (76) | +3.9% (100) | +4.7% (30) | +2.2% (26) | +2.3% (2) |
-| 2025-06-30 | +31.7% | +17.8% (54) | +13.1% (117) | +6.4% (30) | +49.9% (18) | +22.0% (3) |
+| As of | Average stock | Lynch | Buffett | Magic | Piotroski | Net-net | Bank |
+|---|---|---|---|---|---|---|---|
+| 2021-06-30 | -25.1% | -9.5% (83) | -9.9% (96) | -16.6% (30) | +3.6% (14) |  | +5.0% (15) |
+| 2021-12-31 | -22.4% | -11.7% (92) | -12.0% (87) | -11.3% (30) | -4.9% (20) |  | -6.5% (14) |
+| 2022-06-30 | +8.6% | -0.4% (158) | +14.7% (128) | +14.1% (30) | +13.8% (46) | +45.6% (2) | -16.3% (19) |
+| 2022-12-31 | +14.4% | +15.0% (114) | +22.0% (132) | +22.5% (30) | +12.1% (38) | +11.6% (3) | +5.5% (14) |
+| 2023-06-30 | +5.7% | +22.7% (130) | +19.0% (122) | +8.7% (30) | +6.6% (16) |  | +13.2% (30) |
+| 2023-12-31 | +10.3% | +20.6% (91) | +16.4% (109) | +15.7% (30) | -1.2% (16) | +13.5% (1) | +13.7% (17) |
+| 2024-06-30 | +9.2% | +22.9% (104) | +18.8% (112) | +8.9% (30) | -6.5% (25) | +2.6% (4) | +30.1% (17) |
+| 2024-12-31 | +8.1% | +10.2% (76) | +3.9% (100) | +4.7% (30) | +2.2% (26) | +2.3% (2) | +33.4% (6) |
+| 2025-06-30 | +31.7% | +17.8% (54) | +13.1% (117) | +6.4% (30) | +49.9% (18) | +22.0% (3) | +43.0% (10) |
 
 ## Do the scores sort stocks the right way?
 

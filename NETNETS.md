@@ -1,6 +1,6 @@
 # Graham net-nets
 
-Updated 2026-11-29 14:21 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 4 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Graham bought these by the dozen, never one alone: some go bust, but as a group they paid off. They are small and thinly traded; read the latest 10-Q before anything else.
+Updated 2026-11-29 14:44 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 4 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Graham bought these by the dozen, never one alone: some go bust, but as a group they paid off. They are small and thinly traded; read the latest 10-Q before anything else.
 
 ## Picks
 

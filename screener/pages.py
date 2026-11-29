@@ -1,7 +1,7 @@
 """The Buffett-Munger page (BUFFETT.md) and the overview with companies that do well on both screens (README.md)."""
 import datetime as dt
 
-from . import buffett, insiders, quant, screen
+from . import banks, buffett, insiders, quant, screen
 from .report import _link, _money, _name, _num, fmt_pct
 from .screen import MIN_MCAP
 
@@ -141,6 +141,7 @@ def screens(cutoff):
         ("Magic", "Greenblatt Magic Formula", "MAGIC.md", quant.magic_pick),
         ("Piotroski", "Piotroski F-score", "PIOTROSKI.md", lambda r: quant.piotroski_pick(r, cutoff)),
         ("Net-net", "Graham net-nets", "NETNETS.md", quant.netnet_pick),
+        ("Bank", "Banks below tangible book", "BANKS.md", banks.pick),
     ]
 
 
@@ -155,6 +156,7 @@ MULTI_COLS = [
     ("Owner yield", lambda r: "" if r["financial"] else fmt_pct(r["oe_yield"], 1)),
     ("F", lambda r: "" if r["f_score"] is None else f"{r['f_score']}/{r['f_tests']}"),
     ("Z", lambda r: _num(r["z"])),
+    ("P/TBV", lambda r: "" if r.get("p_tbv") is None else _num(r["p_tbv"], 2) + ("*" if r.get("pref_unknown") else "")),
     ("Insiders", lambda r: insiders.label(r)),
     ("Sector", lambda r: r["sector"] or ""),
     ("Flags", lambda r: ", ".join(r["flags"])),
@@ -189,7 +191,8 @@ def overview(allres, results, treasury, cutoff, as_of=None):
         "Jump to: [Most screens](#most-screens) · [Top 10 of each screen](#top-10-of-each-screen) · "
         "[Lynch and Buffett-Munger](#pass-both) · [Altman Z-score](#altman-z-score)",
         "",
-        _section("Most screens", "Companies on two or more of the five pick lists, most first.", multi, MULTI_COLS),
+        _section("Most screens", "Companies on two or more of the six pick lists, most first. P/TBV (price to "
+                 "tangible book) is shown for banks.", multi, MULTI_COLS),
         top10(allres, results, cutoff),
         _section("Pass both", "On both the Lynch and the Buffett-Munger pick lists: a high-quality business, still "
                  "growing, that the market isn't charging much for. Ranked by the weaker of the two scores.",
@@ -221,6 +224,8 @@ def top10(allres, results, cutoff):
          "F", lambda r: f"{r['f_score']}/{r['f_tests']}"),
         ("Net-net", sorted((r for r in allres if scr["Net-net"][2](r)), key=lambda r: r["price_to_ncav"]),
          "Price/NCAV", lambda r: _num(r["price_to_ncav"], 2)),
+        ("Bank", sorted((r for r in allres if scr["Bank"][2](r)), key=lambda r: r["p_tbv"]),
+         "P/TBV", lambda r: _num(r["p_tbv"], 2)),
     ]
     out = ["## Top 10 of each screen", "",
            "The first ten on each pick list (financials left out of Lynch and Buffett-Munger; they have their own "
@@ -241,6 +246,7 @@ BLURB = {
     "Magic": f"Greenblatt's top {quant.MAGIC_TOP}: high return on capital and a high earnings yield, ranked together.",
     "Piotroski": "Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.",
     "Net-net": "Graham's bargains: priced at two thirds of current assets minus all debts, or less.",
+    "Bank": "Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.",
 }
 
 Z_HOW = """## Altman Z-score

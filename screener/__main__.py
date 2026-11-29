@@ -1,12 +1,12 @@
 """python -m screener [--dir .] [--csv screen.csv] [--ticker AAPL ...]
 
-Writes README.md (overview), LYNCH.md, BUFFETT.md, MAGIC.md, PIOTROSKI.md and NETNETS.md into --dir.
+Writes README.md (overview), LYNCH.md, BUFFETT.md, MAGIC.md, PIOTROSKI.md, NETNETS.md and BANKS.md into --dir.
 """
 import argparse
 import os
 import sys
 
-from . import buffett, data, insiders, pages, quant, quant_pages, report, screen, selfcheck
+from . import bank_page, banks, buffett, data, insiders, pages, quant, quant_pages, report, screen, selfcheck
 
 
 def compute(market, f, treasury, as_of=None, log=lambda m: None):
@@ -16,6 +16,7 @@ def compute(market, f, treasury, as_of=None, log=lambda m: None):
     for r in allres:
         buffett.analyze(r, f, treasury[0])
         quant.analyze(r, f)
+        banks.analyze(r, f)
     quant.add_headquarters(allres)
     insiders.add(allres, as_of, log)
     results = [r for r in allres if r["mcap"] >= screen.MIN_MCAP]
@@ -60,6 +61,7 @@ def main(argv=None):
         "MAGIC.md": quant_pages.magic_page(results, treasury),
         "PIOTROSKI.md": quant_pages.piotroski_page(results, treasury, cutoff),
         "NETNETS.md": quant_pages.netnet_page(allres, treasury),
+        "BANKS.md": bank_page.banks_page(allres, treasury),
         "README.md": pages.overview(allres, results, treasury, cutoff),
     }
     for name, text in out.items():

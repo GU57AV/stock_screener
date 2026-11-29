@@ -129,13 +129,26 @@ def load_fundamentals(log=print, as_of=None):
     f["debt"] = [merged(LT_DEBT, p) for p in recent]
     f["cash"] = [merged(CASH, p) for p in recent]
     f["st_invest"] = [merged(ST_INVEST, p) for p in recent]
+    # For tangible book value (the bank screen): goodwill, other intangibles and preferred stock. Five quarters back,
+    # because many banks report goodwill on its own only in the annual report (and a combined figure each quarter).
+    recent5 = inst[-5:]
+    f["goodwill"] = [merged(["Goodwill"], p) for p in recent5]
+    f["intangibles"] = [merged(["IntangibleAssetsNetExcludingGoodwill", "FiniteLivedIntangibleAssetsNet"], p)
+                        for p in recent5]
+    f["intangibles_all"] = [merged(["IntangibleAssetsNetIncludingGoodwill", "GoodwillAndIntangibleAssetsNet"], p)
+                            for p in recent5]
+    f["preferred"] = [merged(["PreferredStockValue", "PreferredStockValueOutstanding",
+                              "PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount"], p) for p in inst]
+    # Preferred dividends paid: a sign of preferred stock even where its balance isn't reported as a figure.
+    f["pref_dividends"] = {y: merged(["PreferredStockDividendsIncomeStatementImpact", "DividendsPreferredStock"],
+                                     f"CY{y}") for y in years[-3:]}
     if as_of:
         _cut(f, as_of)
     return f
 
 
 ANNUAL_KEYS = ("ni_annual", "revenue", "dividends", "buybacks", "op_cash", "capex", "gross_profit", "oper_income",
-               "shares_diluted")
+               "shares_diluted", "pref_dividends")
 
 
 def _cut(f, as_of):

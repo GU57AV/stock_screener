@@ -3,7 +3,7 @@
 Standard-library Python 3.10+, nothing to install.
 
 ```
-python -m screener --csv screen.csv         # writes the six pages (--dir to put them elsewhere)
+python -m screener --csv screen.csv         # writes the seven pages (--dir to put them elsewhere)
 python -m screener --ticker AAPL LULU       # every metric for a few tickers
 python -m screener.selfcheck                # backtest + live record + data coverage, writes SELFCHECK.md
 ```
@@ -31,6 +31,7 @@ Each page explains its method and columns at the bottom.
 | `screener/screen.py` | Lynch metrics, categories, score and pick rule |
 | `screener/buffett.py` | Buffett-Munger metrics, score and pick rule |
 | `screener/quant.py` | Magic Formula, Piotroski F-score, net-nets, Altman Z |
+| `screener/banks.py`, `screener/bank_page.py` | the bank screen (price to tangible book) and BANKS.md |
 | `screener/insiders.py` | insider open-market buying and selling from SEC's Form 4 data sets |
 | `screener/report.py` | LYNCH.md and the CSV |
 | `screener/pages.py` | BUFFETT.md and the overview (README.md) |
