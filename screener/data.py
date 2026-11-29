@@ -203,7 +203,8 @@ def load_market(log=print):
         if not cik or mcap <= 0:
             continue
         row = {"ticker": r["symbol"].strip(), "name": _clean_name(r["name"]), "price": price, "mcap": mcap,
-               "sector": r.get("sector") or "", "industry": r.get("industry") or "", "volume": vol, "cik": cik}
+               "sector": r.get("sector") or "", "industry": r.get("industry") or "", "volume": vol, "cik": cik,
+               "country": r.get("country") or ""}
         # Several share classes per company: keep the most traded one (market cap is company-wide either way).
         if cik not in best or vol > best[cik]["volume"]:
             best[cik] = row

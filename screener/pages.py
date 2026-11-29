@@ -89,8 +89,11 @@ def buffett_page(results, treasury, as_of=None):
     by_score = lambda rows: sorted(rows, key=lambda r: (-r["bm_score"], -(r["oe_yield"] or 0)))
     picks = by_score([r for r in results if buffett.is_pick(r) and not r["financial"]])
     fin = by_score([r for r in results if buffett.is_pick(r) and r["financial"]])
+    cyc = by_score([r for r in results if buffett.is_pick(r, allow_cyclical=True) and not buffett.is_pick(r)
+                    and not r["financial"]])
     # Great businesses whose price is too high today: the waiting list.
     wonderful = by_score([r for r in results if not buffett.is_pick(r) and not r["financial"] and not r["reit"]
+                          and not r["cyclical"] and (r["roc"] or 0) >= 0.12
                           and r["roe_avg"] is not None and r["roe_avg"] >= 0.20 and r["roe_min"] >= 0.15
                           and r["all_profitable"] and (r["fcf_conversion"] or 0) >= 0.8
                           and r["capex_ratio"] is not None and r["capex_ratio"] <= 0.35
@@ -105,16 +108,22 @@ def buffett_page(results, treasury, as_of=None):
         "Watch the Lynch type column: five good years for a shipping line or homebuilder (\"cyclical\") can be a "
         "boom, not a moat.",
         "",
-        "Jump to: [Picks](#picks) · [Financials](#financials) · [Wonderful, not cheap](#wonderful-not-cheap) · "
+        "Jump to: [Picks](#picks) · [Financials](#financials) · [Cyclicals that pass](#cyclicals-that-pass) · "
+        "[Wonderful, not cheap](#wonderful-not-cheap) · "
         "[How it works](#how-it-works)",
         "",
         _section("Picks", "Return on equity averaging 15%+ over five years and never below 10%, profitable all six "
                  "years and earning more than five years ago, cash earnings at least 70% of reported profit, capital "
-                 "spending under half of operating cash, debt payable from four years' profit, P/E 30 or less and an "
+                 "spending under half of operating cash, debt payable from four years' profit, return on equity plus debt 12%+, "
+                 "not a cyclical, P/E 30 or less and an "
                  "owner earnings yield at least 60% of the 10-year Treasury yield.", picks, BM_COLS, 50),
         _section("Financials", "Banks and insurers (Berkshire's own core) that pass on returns, consistency and "
                  "price; cash flow and debt tests don't apply, so the price test uses the earnings yield.",
                  fin, BM_COLS, 25),
+        _section("Cyclicals that pass", "Pass every test but earn their living in a boom-and-bust industry "
+                 "(shipping, homebuilding, metals, fertilizer, autos) with earnings that have swung. Buffett called "
+                 "commodity businesses terrible ones: five good years can be the top of the cycle. Listed, not picked.",
+                 cyc, BM_COLS, 30),
         _section("Wonderful, not cheap", "The best businesses by these numbers (ROE averaging 20%+ and never below "
                  "15%, cash earnings 80%+ of profit, capital-light, debt under three years' profit) that fail the "
                  "screen, mostly on price. Munger's watch list: wait for the price to come to you.",

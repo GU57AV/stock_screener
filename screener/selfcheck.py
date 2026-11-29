@@ -125,7 +125,8 @@ def run_backtest(market, hist, log):
         results = [r for r in allres if r["mcap"] >= MIN_MCAP]
         bench = statistics.mean(r["fwd"] for r in results)
         bench_small = statistics.mean(r["fwd"] for r in allres)
-        per = {"date": d, "bench": bench, "n": len(results), "screens": {}, "rows": results}
+        per = {"date": d, "bench": bench, "bench_small": bench_small, "n": len(results), "screens": {},
+               "rows": results, "all": allres}
         for short, _, _, test in pages.screens(cutoff):
             picks = [r for r in allres if test(r)]
             base = bench_small if short == "Net-net" else bench

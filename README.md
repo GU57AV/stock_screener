@@ -1,12 +1,12 @@
 # Stock screens
 
-Updated 2026-11-29 13:50 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-29 13:47 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
-- [**Peter Lynch**](LYNCH.md): 80 picks. Growth at a reasonable price: PEG under 1, little debt.
-- [**Buffett-Munger**](BUFFETT.md): 171 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
+- [**Peter Lynch**](LYNCH.md): 76 picks. Growth at a reasonable price: PEG under 1, little debt.
+- [**Buffett-Munger**](BUFFETT.md): 138 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
 - [**Greenblatt Magic Formula**](MAGIC.md): 30 picks. Greenblatt's top 30: high return on capital and a high earnings yield, ranked together.
 - [**Piotroski F-score**](PIOTROSKI.md): 25 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
-- [**Graham net-nets**](NETNETS.md): 48 picks. Graham's bargains: priced at two thirds of current assets minus all debts, or less.
+- [**Graham net-nets**](NETNETS.md): 4 picks. Graham's bargains: priced at two thirds of current assets minus all debts, or less.
 
 **A starting list for research, not advice.** Every screen here reads the numbers a company reports; none can tell you whether its products will still sell in five years. Passing several screens means the numbers agree from several angles, which is worth a closer look, and worth asking why the market disagrees.
 
@@ -21,22 +21,23 @@ Companies on two or more of the five pick lists, most first.
 | Ticker | Company | Passes | Mkt cap | P/E | PEG | ROE 5y | Owner yield | F | Z | Sector | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [DECK](https://finance.yahoo.com/quote/DECK) | Deckers Outdoor Corporation | Lynch, Buffett, Magic | 11.4B | 10.8 | 0.50 | 35% | 8.7% | 5/9 | 7.9 | Consumer Discretionary |  |
-| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | Lynch, Buffett, Magic | 11.3B | 8.0 | 0.37 | 35% | 12.2% | 6/9 | 5.0 | Consumer Discretionary |  |
+| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | Lynch, Buffett, Magic | 11.3B | 8.0 | 0.38 | 35% | 12.2% | 6/9 | 5.0 | Consumer Discretionary |  |
 | [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market Inc. | Lynch, Buffett, Magic | 4.9B | 9.9 | 0.78 | 28% | 7.6% | 8/9 | 3.7 | Consumer Staples |  |
 | [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | Lynch, Buffett, Magic | 71.7B | 14.9 | 0.86 | 17% | 9.1% | 6/8 | 4.5 | Technology |  |
+| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | Lynch, Buffett | 3.4B | 10.0 | 0.48 | 17% | 11.3% | 6/9 | 5.1 | Real Estate | growth > sales |
 | [TBBK](https://finance.yahoo.com/quote/TBBK) | The Bancorp Inc | Lynch, Buffett | 1.9B | 7.7 | 0.38 | 24% |  |  |  | Finance |  |
-| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | Lynch, Buffett | 8.0B | 14.3 | 0.36 | 24% | 5.0% | 7/9 | 4.1 | Industrials | slowing |
-| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | Lynch, Buffett | 3.4B | 10.0 | 0.28 | 17% | 11.3% | 6/9 | 5.1 | Real Estate |  |
 | [ACGL](https://finance.yahoo.com/quote/ACGL) | Arch Capital Group Ltd. | Lynch, Buffett | 35.9B | 8.2 | 0.32 | 18% |  |  |  | Finance |  |
 | [HIG](https://finance.yahoo.com/quote/HIG) | The Hartford Insurance Grou… | Lynch, Buffett | 37.4B | 8.1 | 0.47 | 16% |  |  |  | Finance |  |
+| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | Lynch, Buffett | 8.0B | 14.3 | 0.65 | 24% | 5.0% | 7/9 | 4.1 | Industrials | slowing, growth > sales |
 | [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | Lynch, Buffett | 25.2B | 20.4 | 0.97 | 16% | 3.8% | 8/9 | 23.3 | Health Care |  |
 | [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | Buffett, Magic | 2.2B | 13.0 | 0.44 | 27% | 6.9% | 5/9 | 4.1 | Consumer Discretionary | inventory > sales |
-| [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | Lynch, Buffett | 9.4B | 17.8 | 0.43 | 25% |  |  |  | Finance |  |
+| [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | Lynch, Buffett | 9.4B | 17.8 | 0.44 | 25% |  |  |  | Finance |  |
 | [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | Lynch, Buffett | 5.4B | 12.2 | 0.45 | 16% |  |  |  | Finance | slowing |
 | [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp Inc. | Lynch, Buffett | 516.1M | 10.4 | 0.53 | 15% |  |  |  | Finance | slowing |
 | [AX](https://finance.yahoo.com/quote/AX) | Axos Financial Inc. | Lynch, Buffett | 4.9B | 9.7 | 0.58 | 16% |  |  |  | Finance |  |
-| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | Lynch, Buffett | 244.0B | 16.5 | 0.52 | 31% | 3.2% | 6/8 | 7.8 | Consumer Discretionary |  |
+| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | Lynch, Buffett | 4.4B | 20.3 | 0.42 | 16% |  |  |  | Finance | slowing, growth > sales |
 | [UNTY](https://finance.yahoo.com/quote/UNTY) | Unity Bancorp Inc. | Lynch, Buffett | 572.7M | 9.3 | 0.63 | 16% |  |  |  | Finance |  |
+| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | Lynch, Buffett | 244.0B | 16.5 | 0.73 | 31% | 3.2% | 6/8 | 7.8 | Consumer Discretionary | growth > sales |
 | [PRI](https://finance.yahoo.com/quote/PRI) | Primerica Inc. | Lynch, Buffett | 9.0B | 11.2 | 0.79 | 31% |  |  |  | Finance |  |
 | [HLNE](https://finance.yahoo.com/quote/HLNE) | Hamilton Lane Incorporated | Lynch, Buffett | 4.8B | 16.8 | 0.82 | 31% |  |  |  | Finance |  |
 | [JPM](https://finance.yahoo.com/quote/JPM) | JP Morgan Chase & Co. | Lynch, Buffett | 841.4B | 12.8 | 0.89 | 15% |  |  |  | Finance |  |
@@ -54,18 +55,18 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 
 | Ticker | Company | Mkt cap | P/E | PEG | Z | Flags |
 |---|---|---|---|---|---|---|
-| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 11.3B | 8.0 | 0.37 | 5.0 |  |
+| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 11.3B | 8.0 | 0.38 | 5.0 |  |
 | [DECK](https://finance.yahoo.com/quote/DECK) | Deckers Outdoor Corporation | 11.4B | 10.8 | 0.50 | 7.9 |  |
-| [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters Inc. | 6.6B | 11.6 | 0.27 | 4.3 | slowing |
-| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications Inc. | 25.6B | 8.7 | 0.38 | 8.9 |  |
 | [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical Inc. | 9.6B | 17.1 | 0.44 | 9.4 |  |
-| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis Inc. | 16.4B | 18.5 | 0.39 | 16.8 |  |
-| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | 3.4B | 10.0 | 0.28 | 5.1 |  |
-| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | 8.0B | 14.3 | 0.36 | 4.1 | slowing |
-| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 3.4T | 14.2 | 0.53 | 8.0 |  |
+| [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters Inc. | 6.6B | 11.6 | 0.62 | 4.3 | slowing, growth > sales |
+| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | 3.4B | 10.0 | 0.48 | 5.1 | growth > sales |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 3.4T | 14.2 | 0.63 | 8.0 |  |
+| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications Inc. | 25.6B | 8.7 | 0.64 | 8.9 | growth > sales |
+| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | 8.0B | 14.3 | 0.65 | 4.1 | slowing, growth > sales |
 | [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | 25.2B | 20.4 | 0.97 | 23.3 |  |
+| [UTI](https://finance.yahoo.com/quote/UTI) | Universal Technical Institu… | 1.0B | 16.6 | 0.48 | 2.6 | slowing |
 
-[All 23 →](LYNCH.md)
+[All 19 →](LYNCH.md)
 
 ### [Buffett-Munger](BUFFETT.md)
 
@@ -77,19 +78,19 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 | [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 11.3B | 8.0 | 35% | 5.0 |  |
 | [NVR](https://finance.yahoo.com/quote/NVR) | NVR Inc. | 15.9B | 15.2 | 40% |  | earnings falling, slowing |
 | [NEU](https://finance.yahoo.com/quote/NEU) | NewMarket Corp | 6.6B | 14.5 | 31% | 4.5 | inventory > sales |
-| [ITRN](https://finance.yahoo.com/quote/ITRN) | Ituran Location and Control… | 869.3M | 15.0 | 27% |  | slowing |
 | [ACN](https://finance.yahoo.com/quote/ACN) | Accenture plc | 160.8B | 19.2 | 27% | 4.4 |  |
 | [QCOM](https://finance.yahoo.com/quote/QCOM) | QUALCOMM Incorporated | 180.5B | 13.2 | 43% | 5.6 | inventory > sales |
-| [MLI](https://finance.yahoo.com/quote/MLI) | Mueller Industries Inc. | 11.7B | 13.6 | 29% | 13.1 | inventory > sales, slowing |
+| [LII](https://finance.yahoo.com/quote/LII) | Lennox International Inc. | 12.0B | 16.0 | 101% | 5.7 | inventory > sales |
+| [GGG](https://finance.yahoo.com/quote/GGG) | Graco Inc. | 11.6B | 22.3 | 22% | 10.8 | slowing |
 
-[All 114 →](BUFFETT.md)
+[All 81 →](BUFFETT.md)
 
 ### [Greenblatt Magic Formula](MAGIC.md)
 
 | Ticker | Company | Mkt cap | P/E | Return on capital | Z | Flags |
 |---|---|---|---|---|---|---|
 | [EMBC](https://finance.yahoo.com/quote/EMBC) | Embecta Corp. | 448.7M | 4.7 | 343% | 1.5 | inventory > sales, negative equity, distress (Z) |
-| [THC](https://finance.yahoo.com/quote/THC) | Tenet Healthcare Corporation | 22.3B | 5.8 | 805% | 2.1 | high debt, slowing |
+| [THC](https://finance.yahoo.com/quote/THC) | Tenet Healthcare Corporation | 22.3B | 5.8 | 805% | 2.1 | high debt, slowing, growth > sales |
 | [GPI](https://finance.yahoo.com/quote/GPI) | Group 1 Automotive Inc. | 3.1B | 8.2 | 336% | 3.3 | high debt, slowing |
 | [GEN](https://finance.yahoo.com/quote/GEN) | Gen Digital Inc. | 17.9B | 14.8 | 3072% | 1.5 | high debt, slowing, distress (Z) |
 | [ADBE](https://finance.yahoo.com/quote/ADBE) | Adobe Inc. | 90.6B | 12.4 | 466% | 7.0 |  |
@@ -105,7 +106,7 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 
 | Ticker | Company | Mkt cap | P/E | F | Z | Flags |
 |---|---|---|---|---|---|---|
-| [CRTO](https://finance.yahoo.com/quote/CRTO) | Criteo S.A. | 940.0M | 12.3 | 9/9 | 2.4 | earnings falling |
+| [CRTO](https://finance.yahoo.com/quote/CRTO) | Criteo S.A. | 940.0M | 12.3 | 9/9 | 2.4 | earnings falling, growth > sales |
 | [LXU](https://finance.yahoo.com/quote/LXU) | LSB Industries Inc. | 660.3M | 14.4 | 9/9 | 1.8 | distress (Z) |
 | [MOV](https://finance.yahoo.com/quote/MOV) | Movado Group Inc. | 618.1M | 13.8 | 9/9 | 4.0 |  |
 | [MOS](https://finance.yahoo.com/quote/MOS) | Mosaic Company (The) | 6.5B |  | 8/9 | 1.8 | earnings falling, slowing, distress (Z) |
@@ -122,18 +123,12 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 
 | Ticker | Company | Mkt cap | P/E | Price/NCAV | Z | Flags |
 |---|---|---|---|---|---|---|
-| [KNDI](https://finance.yahoo.com/quote/KNDI) | Kandi Technologies Group In… | 28.4M |  | 0.17 | -0.2 | distress (Z) |
-| [WETH](https://finance.yahoo.com/quote/WETH) | Wetouch Technology Inc. | 35.7M | 4.3 | 0.20 | 6.5 |  |
-| [VRM](https://finance.yahoo.com/quote/VRM) | Vroom Inc. | 27.2M |  | 0.21 |  | high debt |
-| [EJH](https://finance.yahoo.com/quote/EJH) | E-Home Household Service Ho… | 83.3M | 53.0 | 0.26 | 6.2 |  |
-| [ACET](https://finance.yahoo.com/quote/ACET) | Adicet Bio Inc. | 20.7M |  | 0.27 |  |  |
-| [DQ](https://finance.yahoo.com/quote/DQ) | DAQO New Energy Corp. Ameri… | 629.0M |  | 0.29 | 1.7 | distress (Z) |
-| [IH](https://finance.yahoo.com/quote/IH) | iHuman Inc. American deposi… | 43.2M | 3.2 | 0.33 | 2.1 |  |
-| [TNXP](https://finance.yahoo.com/quote/TNXP) | Tonix Pharmaceuticals Holdi… | 51.3M |  | 0.34 | -5.9 | distress (Z) |
-| [AARD](https://finance.yahoo.com/quote/AARD) | Aardvark Therapeutics Inc. | 21.0M |  | 0.37 | -4.1 | distress (Z) |
-| [PHUN](https://finance.yahoo.com/quote/PHUN) | Phunware Inc. | 30.6M |  | 0.38 | -2.0 | distress (Z) |
+| [LSF](https://finance.yahoo.com/quote/LSF) | Laird Superfood Inc. | 23.1M |  | 0.48 | 0.3 | inventory > sales, distress (Z) |
+| [AMRN](https://finance.yahoo.com/quote/AMRN) | Amarin Corporation plc | 230.1M |  | 0.54 | -2.2 | distress (Z) |
+| [MIND](https://finance.yahoo.com/quote/MIND) | MIND Technology Inc. | 21.2M |  | 0.58 | 0.7 | earnings falling, distress (Z) |
+| [LAES](https://finance.yahoo.com/quote/LAES) | SEALSQ Corp | 238.4M |  | 0.59 | 3.9 |  |
 
-[All 48 →](NETNETS.md)
+[All 4 →](NETNETS.md)
 
 ## Pass both
 
@@ -142,20 +137,21 @@ On both the Lynch and the Buffett-Munger pick lists: a high-quality business, st
 | Ticker | Company | Lynch | Buffett | Mkt cap | P/E | Growth | PEG | ROE 5y | Owner yield | Z | Sector | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [DECK](https://finance.yahoo.com/quote/DECK) | Deckers Outdoor Corporation | 85 | 100 | 11.4B | 10.8 | 22% | 0.50 | 35% | 8.7% | 7.9 | Consumer Discretionary |  |
-| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 85 | 95 | 11.3B | 8.0 | 22% | 0.37 | 35% | 12.2% | 5.0 | Consumer Discretionary |  |
+| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 85 | 95 | 11.3B | 8.0 | 21% | 0.38 | 35% | 12.2% | 5.0 | Consumer Discretionary |  |
+| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | 75 | 84 | 3.4B | 10.0 | 21% | 0.48 | 17% | 11.3% | 5.1 | Real Estate | growth > sales |
 | [TBBK](https://finance.yahoo.com/quote/TBBK) | The Bancorp Inc | 75 | 81 | 1.9B | 7.7 | 21% | 0.38 | 24% |  |  | Finance |  |
-| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | 70 | 90 | 8.0B | 14.3 | 40% | 0.36 | 24% | 5.0% | 4.1 | Industrials | slowing |
-| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | 70 | 84 | 3.4B | 10.0 | 36% | 0.28 | 17% | 11.3% | 5.1 | Real Estate |  |
 | [ACGL](https://finance.yahoo.com/quote/ACGL) | Arch Capital Group Ltd. | 75 | 70 | 35.9B | 8.2 | 26% | 0.32 | 18% |  |  | Finance |  |
 | [HIG](https://finance.yahoo.com/quote/HIG) | The Hartford Insurance Grou… | 75 | 70 | 37.4B | 8.1 | 17% | 0.47 | 16% |  |  | Finance |  |
+| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | 67 | 90 | 8.0B | 14.3 | 22% | 0.65 | 24% | 5.0% | 4.1 | Industrials | slowing, growth > sales |
 | [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | 67 | 79 | 25.2B | 20.4 | 21% | 0.97 | 16% | 3.8% | 23.3 | Health Care |  |
-| [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | 65 | 76 | 9.4B | 17.8 | 42% | 0.43 | 25% |  |  | Finance |  |
+| [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | 65 | 76 | 9.4B | 17.8 | 41% | 0.44 | 25% |  |  | Finance |  |
 | [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | 70 | 65 | 5.4B | 12.2 | 27% | 0.45 | 16% |  |  | Finance | slowing |
 | [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp Inc. | 70 | 65 | 516.1M | 10.4 | 20% | 0.53 | 15% |  |  | Finance | slowing |
 | [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market Inc. | 62 | 90 | 4.9B | 9.9 | 13% | 0.78 | 28% | 7.6% | 3.7 | Consumer Staples |  |
 | [AX](https://finance.yahoo.com/quote/AX) | Axos Financial Inc. | 62 | 65 | 4.9B | 9.7 | 17% | 0.58 | 16% |  |  | Finance |  |
-| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | 57 | 85 | 244.0B | 16.5 | 32% | 0.52 | 31% | 3.2% | 7.8 | Consumer Discretionary |  |
+| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | 65 | 60 | 4.4B | 20.3 | 49% | 0.42 | 16% |  |  | Finance | slowing, growth > sales |
 | [UNTY](https://finance.yahoo.com/quote/UNTY) | Unity Bancorp Inc. | 57 | 65 | 572.7M | 9.3 | 15% | 0.63 | 16% |  |  | Finance |  |
+| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | 52 | 85 | 244.0B | 16.5 | 23% | 0.73 | 31% | 3.2% | 7.8 | Consumer Discretionary | growth > sales |
 | [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | 52 | 84 | 71.7B | 14.9 | 17% | 0.86 | 17% | 9.1% | 4.5 | Technology |  |
 | [PRI](https://finance.yahoo.com/quote/PRI) | Primerica Inc. | 52 | 81 | 9.0B | 11.2 | 14% | 0.79 | 31% |  |  | Finance |  |
 | [HLNE](https://finance.yahoo.com/quote/HLNE) | Hamilton Lane Incorporated | 52 | 76 | 4.8B | 16.8 | 21% | 0.82 | 31% |  |  | Finance |  |
@@ -167,36 +163,36 @@ Score 50 or more on both of those screens without passing both. Usually one test
 
 | Ticker | Company | Lynch | Buffett | Mkt cap | P/E | Growth | PEG | ROE 5y | Owner yield | Z | Sector | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications Inc. | 80 | 77 | 25.6B | 8.7 | 23% | 0.38 | 13% | 6.8% | 8.9 | Technology |  |
-| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group Inc. | 75 | 90 | 27.5B | 17.8 | 46% | 0.38 | 26% | 4.0% | 5.4 | Industrials | slowing |
-| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis Inc. | 75 | 74 | 16.4B | 18.5 | 48% | 0.39 | 17% | 3.7% | 16.8 | Health Care |  |
-| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 67 | 70 | 3.4T | 14.2 | 27% | 0.53 | 28% | 2.1% | 8.0 | Technology |  |
+| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications Inc. | 67 | 77 | 25.6B | 8.7 | 13% | 0.64 | 13% | 6.8% | 8.9 | Technology | growth > sales |
+| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Company | 67 | 70 | 7.5B | 14.0 | 23% | 0.62 | 28% | 6.2% | 5.8 | Consumer Discretionary | growth > sales |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 67 | 70 | 3.4T | 14.2 | 23% | 0.63 | 28% | 2.1% | 8.0 | Technology |  |
 | [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | 65 | 85 | 2.2B | 13.0 | 30% | 0.44 | 27% | 6.9% | 4.1 | Consumer Discretionary | inventory > sales |
 | [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical Inc. | 80 | 65 | 9.6B | 17.1 | 39% | 0.44 | 7% | 4.0% | 9.4 | Health Care |  |
 | [BFH](https://finance.yahoo.com/quote/BFH) | Bread Financial Holdings In… | 75 | 65 | 3.5B | 6.6 | 19% | 0.34 | 19% |  |  | Finance |  |
-| [PIPR](https://finance.yahoo.com/quote/PIPR) | Piper Sandler Companies | 70 | 65 | 4.4B | 14.6 | 41% | 0.36 | 17% |  |  | Finance | slowing |
+| [PIPR](https://finance.yahoo.com/quote/PIPR) | Piper Sandler Companies | 67 | 65 | 4.4B | 14.6 | 20% | 0.73 | 17% |  |  | Finance | slowing, growth > sales |
 | [SNEX](https://finance.yahoo.com/quote/SNEX) | StoneX Group Inc. | 65 | 65 | 4.4B | 8.3 | 30% | 0.28 | 17% |  |  | Finance | inventory > sales, slowing |
-| [USLM](https://finance.yahoo.com/quote/USLM) | United States Lime & Minera… | 67 | 64 | 3.0B | 22.5 | 37% | 0.61 | 18% | 2.9% | 31.1 | Industrials |  |
+| [PLGO](https://finance.yahoo.com/quote/PLGO) | Pelagos Insurance Capital L… | 75 | 64 | 2.4B | 7.3 | 28% | 0.26 | 21% |  |  | Finance | growth > sales |
 | [IGIC](https://finance.yahoo.com/quote/IGIC) | International General Insur… | 70 | 63 | 1.0B | 8.1 | 13% | 0.65 | 19% |  |  | Finance |  |
-| [CB](https://finance.yahoo.com/quote/CB) | Chubb Limited | 67 | 63 | 145.4B | 12.9 | 24% | 0.54 | 14% |  |  | Finance |  |
+| [CB](https://finance.yahoo.com/quote/CB) | Chubb Limited | 67 | 63 | 145.4B | 12.9 | 21% | 0.61 | 14% |  |  | Finance |  |
 | [TRV](https://finance.yahoo.com/quote/TRV) | The Travelers Companies Inc. | 67 | 63 | 83.4B | 10.0 | 18% | 0.54 | 15% |  |  | Finance |  |
-| [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters Inc. | 80 | 62 | 6.6B | 11.6 | 43% | 0.27 | 15% | 4.8% | 4.3 | Consumer Discretionary | slowing |
-| [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 62 | 79 | 4.0B | 22.2 | 42% | 0.53 | 18% | 5.8% | 4.5 | Consumer Discretionary |  |
-| [CVSA](https://finance.yahoo.com/quote/CVSA) | Covista Inc. | 62 | 72 | 3.8B | 14.6 | 29% | 0.50 | 14% | 8.2% | 4.0 | Real Estate |  |
-| [ODC](https://finance.yahoo.com/quote/ODC) | Oil-Dri Corporation Of Amer… | 62 | 69 | 1.0B | 17.6 | 24% | 0.72 | 16% | 4.1% | 7.7 | Consumer Discretionary | slowing |
-| [YALA](https://finance.yahoo.com/quote/YALA) | Yalla Group Limited America… | 60 | 89 | 850.2M | 5.7 | 23% | 0.25 | 20% | 17.5% | 8.0 | Technology | slowing |
-| [NICE](https://finance.yahoo.com/quote/NICE) | NICE Ltd American Depositar… | 60 | 70 | 5.5B | 8.9 | 25% | 0.35 | 11% | 12.3% |  | Technology |  |
-| [OTEX](https://finance.yahoo.com/quote/OTEX) | Open Text Corporation | 60 | 60 | 5.7B | 8.8 | 16% | 0.56 | 10% | 13.4% | 1.3 | Technology | high debt, distress (Z) |
+| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group Inc. | 62 | 90 | 27.5B | 17.8 | 25% | 0.70 | 26% | 4.0% | 5.4 | Industrials | slowing, growth > sales |
+| [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 62 | 79 | 4.0B | 22.2 | 38% | 0.59 | 18% | 5.8% | 4.5 | Consumer Discretionary |  |
+| [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters Inc. | 77 | 62 | 6.6B | 11.6 | 19% | 0.62 | 15% | 4.8% | 4.3 | Consumer Discretionary | slowing, growth > sales |
+| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis Inc. | 62 | 74 | 16.4B | 18.5 | 23% | 0.81 | 17% | 3.7% | 16.8 | Health Care | growth > sales |
+| [USLM](https://finance.yahoo.com/quote/USLM) | United States Lime & Minera… | 62 | 64 | 3.0B | 22.5 | 26% | 0.85 | 18% | 2.9% | 31.1 | Industrials | growth > sales |
+| [NICE](https://finance.yahoo.com/quote/NICE) | NICE Ltd American Depositar… | 60 | 70 | 5.5B | 8.9 | 21% | 0.44 | 11% | 12.3% |  | Technology |  |
+| [OTEX](https://finance.yahoo.com/quote/OTEX) | Open Text Corporation | 60 | 60 | 5.7B | 8.8 | 15% | 0.57 | 10% | 13.4% | 1.3 | Technology | high debt, distress (Z) |
 | [RMD](https://finance.yahoo.com/quote/RMD) | ResMed Inc. | 59 | 95 | 34.6B | 21.7 | 19% | 1.13 | 23% | 4.4% | 12.2 | Health Care | slowing |
+| [IDCC](https://finance.yahoo.com/quote/IDCC) | InterDigital Inc. | 59 | 85 | 6.6B | 20.8 | 32% | 0.65 | 27% | 5.1% | 7.3 | Miscellaneous | earnings falling, growth > sales |
 | [ORI](https://finance.yahoo.com/quote/ORI) | Old Republic International … | 65 | 58 | 9.8B | 8.9 | 11% | 0.82 | 15% |  |  | Finance |  |
 | [KRT](https://finance.yahoo.com/quote/KRT) | Karat Packaging Inc. | 57 | 84 | 641.1M | 13.6 | 10% | 1.36 | 19% | 6.8% | 5.5 | Industrials |  |
+| [NXT](https://finance.yahoo.com/quote/NXT) | Nextpower Inc. | 57 | 75 | 10.4B | 17.0 | 33% | 0.51 | 36% | 5.0% | 4.3 | Technology | growth > sales |
+| [NRDS](https://finance.yahoo.com/quote/NRDS) | NerdWallet Inc. | 70 | 57 | 508.4M | 9.5 | 26% | 0.37 | -0% | 17.9% | 5.1 | Technology | growth > sales |
 | [QNST](https://finance.yahoo.com/quote/QNST) | QuinStreet Inc. | 70 | 57 | 1.1B | 11.3 | 28% | 0.40 | -4% | 6.8% | 1.9 | Consumer Discretionary |  |
-| [ENS](https://finance.yahoo.com/quote/ENS) | EnerSys | 57 | 68 | 4.5B | 12.2 | 15% | 0.79 | 14% | 7.2% | 4.4 | Miscellaneous |  |
-| [DAKT](https://finance.yahoo.com/quote/DAKT) | Daktronics Inc. | 67 | 57 | 880.1M | 18.2 | 33% | 0.55 | 6% | 6.0% | 4.5 | Consumer Discretionary |  |
-| [NGVC](https://finance.yahoo.com/quote/NGVC) | Natural Grocers by Vitamin … | 57 | 64 | 638.6M | 13.8 | 18% | 0.75 | 17% | 4.6% | 3.5 | Consumer Staples |  |
+| [NGVC](https://finance.yahoo.com/quote/NGVC) | Natural Grocers by Vitamin … | 57 | 64 | 638.6M | 13.8 | 17% | 0.81 | 17% | 4.6% | 3.5 | Consumer Staples |  |
 | [GAIN](https://finance.yahoo.com/quote/GAIN) | Gladstone Investment Corpor… | 57 | 60 | 555.5M | 3.6 | 34% | 0.11 | 18% |  |  | Finance | earnings falling |
 | [NRIM](https://finance.yahoo.com/quote/NRIM) | Northrim BanCorp Inc | 57 | 58 | 515.0M | 9.2 | 14% | 0.64 | 15% |  |  | Finance |  |
-| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Company | 56 | 70 | 7.5B | 14.0 | 465% | 0.28 | 28% | 6.2% | 5.8 | Consumer Discretionary | growth >50% |
+| [VRTS](https://finance.yahoo.com/quote/VRTS) | Virtus Investment Partners … | 56 | 70 | 720.3M | 6.7 | 8% | 0.79 | 19% |  |  | Finance | earnings falling |
 
 ## Altman Z-score
 

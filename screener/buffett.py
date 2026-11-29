@@ -4,7 +4,9 @@
 - Steady, rising earnings: no losses, and more profit than five years ago.
 - Real cash: "owner earnings" (operating cash flow minus capital spending, a proxy for Buffett's 1986 definition)
   should match reported profit, and the business shouldn't have to pour its earnings back into plant to stand still.
-- Debt it could pay off from a few years' earnings.
+- Debt it could pay off from a few years' earnings, and high returns on all capital, not just on a sliver of equity.
+- No commodity businesses: Buffett's "terrible businesses" have no pricing power, and five good years in shipping or
+  homebuilding can be the top of a cycle.
 - Gross margins that are high and stable: pricing power.
 - "A wonderful company at a fair price": owner earnings as a yield on the market value, set against the 10-year
   Treasury, which Buffett used as the yardstick for any investment.
@@ -131,7 +133,7 @@ def score(r):
     return max(0, min(100, s))
 
 
-def is_pick(r):
+def is_pick(r, allow_cyclical=False):
     """High, steady returns on equity; never a loss; cash earnings that match the reported ones; light capital
     needs; debt payable from four years' profit; and a price that leaves the owner earnings yield within sight of
     the Treasury yield."""
@@ -144,6 +146,13 @@ def is_pick(r):
         return False
     if r["financial"]:
         return r["earnings_yield"] >= 0.75 * r["treasury"]
+    # Commodity and boom-bust businesses: five good years can be the top of a cycle, not a moat.
+    if r["cyclical"] and not allow_cyclical:
+        return False
+    # High return on equity from a sliver of equity (buybacks, debt) isn't the same as a high-return business:
+    # return on all the capital, equity plus long-term debt, has to clear 12% too.
+    if r["roc"] is None or r["roc"] < 0.12:
+        return False
     return (r["fcf_conversion"] is not None and r["fcf_conversion"] >= 0.7
             and r["capex_ratio"] is not None and r["capex_ratio"] <= 0.5
             and r["debt_years"] is not None and r["debt_years"] <= 4

@@ -77,30 +77,45 @@ def piotroski_page(results, treasury, cutoff, as_of=None):
 
 def netnet_page(allres, treasury, as_of=None):
     as_of = as_of or dt.datetime.now(dt.timezone.utc)
-    pool = [r for r in allres if r["price_to_ncav"] is not None and not r["financial"]
-            and r["mcap"] >= quant.NETNET_MIN_MCAP and "check data" not in r["flags"]]
+    pool = [r for r in allres if r["price_to_ncav"] is not None and r["mcap"] >= quant.NETNET_MIN_MCAP]
     picks = sorted([r for r in pool if quant.netnet_pick(r)], key=lambda r: r["price_to_ncav"])
-    near = sorted([r for r in pool if 2 / 3 < r["price_to_ncav"] <= 1], key=lambda r: r["price_to_ncav"])
+    near = sorted([r for r in pool if not quant.netnet_pick(r) and quant.netnet_problem(r) is None
+                   and r["price_to_ncav"] <= 1], key=lambda r: r["price_to_ncav"])
+    left_out = sorted([r for r in pool if r["price_to_ncav"] <= 2 / 3 and quant.netnet_problem(r)],
+                      key=lambda r: r["price_to_ncav"])
+    after = lambda r: _num(r["mcap"] / r["ncav_after_burn"], 2) if r["ncav_after_burn"] and r["ncav_after_burn"] > 0 else "—"
     cols = [
         ("Ticker", _link),
         ("Company", _name),
         ("Mkt cap", lambda r: _money(r["mcap"])),
         ("NCAV", lambda r: _money(r["ncav"])),
         ("Price/NCAV", lambda r: _num(r["price_to_ncav"], 2)),
+        ("After a year's loss", after),
         ("Profit (12m)", lambda r: _money(r["earnings"])),
-        ("Net cash", lambda r: _money(r["net_cash"])),
         ("Z", lambda r: _num(r["z"])),
         ("Sector", lambda r: r["sector"] or ""),
         ("Flags", lambda r: ", ".join(r["flags"])),
     ]
+    reasons = {}
+    for r in left_out:
+        reasons[quant.netnet_problem(r)] = reasons.get(quant.netnet_problem(r), 0) + 1
+    why = "; ".join(f"{n} {k}" for k, n in sorted(reasons.items(), key=lambda kv: -kv[1]))
+    out_cols = cols[:5] + [("Profit (12m)", lambda r: _money(r["earnings"])), ("Country", lambda r: r.get("hq_country") or r.get("country", "")),
+                           ("Left out because", quant.netnet_problem)]
     parts = _head("Graham net-nets", allres, treasury, as_of, len(picks),
                   "Graham bought these by the dozen, never one alone: some go bust, but as a group they paid off. "
-                  "Most are tiny, thinly traded and losing money; read the latest 10-Q for cash burn before anything "
-                  "else.")
+                  "They are small and thinly traded; read the latest 10-Q before anything else.")
     parts += [
         _section("Picks", "Market value at most two thirds of net current asset value (current assets minus all "
-                 f"liabilities). Down to ${quant.NETNET_MIN_MCAP / 1e6:.0f}M market value; no financials.", picks, cols),
-        _section("Below NCAV", "Between two thirds and all of net current asset value.", near, cols, 40),
+                 "liabilities) even after subtracting a year of current losses; at least four years of annual reports; "
+                 "debt no more than 110% of working capital; at least $10M of annual sales; no financials, REITs or "
+                 "companies based in China, Hong Kong or Macau (by the business address in SEC filings). "
+                 f"Down to ${quant.NETNET_MIN_MCAP / 1e6:.0f}M market value.", picks, cols),
+        _section("Below NCAV", "Pass the same checks, priced between two thirds and all of net current asset value "
+                 "(after a year's loss).", near, cols, 40),
+        _section("Cheap on paper, left out", f"Under two thirds of NCAV but not what Graham meant ({why}). Mostly "
+                 "cash-burning biotechs, whose current assets are next year's research budget, and China-based "
+                 "companies, whose cash often can't reach US shareholders.", left_out, out_cols, 40),
         NETNET_HOW,
     ]
     return "\n".join(parts) + "\n"
@@ -143,6 +158,7 @@ NETNET_HOW = """## How it works
 |---|---|
 | NCAV | Net current asset value: current assets − total liabilities, at the latest quarter. Total liabilities = assets − equity where a company doesn't report the total |
 | Price/NCAV | Market value ÷ NCAV. Graham's buy point was 0.67 or less |
+| After a year's loss | Market value ÷ (NCAV − one year of the current loss). Same as Price/NCAV for profitable companies; must be 0.67 or less to be a pick |
 | Profit (12m) | Net income over the last twelve months (last fiscal year if the quarters don't line up) |
 
 Graham valued inventory and receivables at face value here and still demanded a third off; current assets can be

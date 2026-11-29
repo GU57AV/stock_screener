@@ -1,12 +1,12 @@
 # Buffett-Munger-style stock screen
 
-Updated 2026-11-29 13:50 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 171 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
+Updated 2026-11-29 13:47 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 138 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
 
-Jump to: [Picks](#picks) · [Financials](#financials) · [Wonderful, not cheap](#wonderful-not-cheap) · [How it works](#how-it-works)
+Jump to: [Picks](#picks) · [Financials](#financials) · [Cyclicals that pass](#cyclicals-that-pass) · [Wonderful, not cheap](#wonderful-not-cheap) · [How it works](#how-it-works)
 
 ## Picks
 
-Return on equity averaging 15%+ over five years and never below 10%, profitable all six years and earning more than five years ago, cash earnings at least 70% of reported profit, capital spending under half of operating cash, debt payable from four years' profit, P/E 30 or less and an owner earnings yield at least 60% of the 10-year Treasury yield.
+Return on equity averaging 15%+ over five years and never below 10%, profitable all six years and earning more than five years ago, cash earnings at least 70% of reported profit, capital spending under half of operating cash, debt payable from four years' profit, return on equity plus debt 12%+, not a cyclical, P/E 30 or less and an owner earnings yield at least 60% of the 10-year Treasury yield.
 
 | Ticker | Company | Score | Mkt cap | ROE 5y | ROE low | Growth 5y | Cash/profit | Capex/cash | Debt yrs | Gross mgn | P/E | Owner yield | Z | Lynch type |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -14,52 +14,52 @@ Return on equity averaging 15%+ over five years and never below 10%, profitable 
 | [WSM](https://finance.yahoo.com/quote/WSM) | Williams-Sonoma Inc. | 100 | 24.9B | 57% | 45% | 10% | 117% | 15% | 0? | 46% | 20.4 | 4.9% | 7.1 | slow grower |
 | [ADBE](https://finance.yahoo.com/quote/ADBE) | Adobe Inc. | 96 | 90.6B | 40% | 33% | 6% | 136% | 3% | 0.7 | 89% | 12.4 | 9.1% | 7.0 | slow grower |
 | [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 95 | 11.3B | 35% | 27% | 22% | 84% | 33% | 0? | 57% | 8.0 | 12.2% | 5.0 | fast grower |
-| [NVR](https://finance.yahoo.com/quote/NVR) | NVR Inc. | 95 | 15.9B | 40% | 35% | 8% | 85% | 2% | 0? |  | 15.2 | 8.2% |  | cyclical |
-| [NEU](https://finance.yahoo.com/quote/NEU) | NewMarket Corp | 95 | 6.6B | 31% | 24% | 9% | 117% | 11% | 2.0 | 31% | 14.5 | 7.4% | 4.5 | cyclical |
-| [ITRN](https://finance.yahoo.com/quote/ITRN) | Ituran Location and Control… | 95 | 869.3M | 27% | 25% | 29% | 119% | 21% | 0? | 50% | 15.0 | 7.3% |  | steady grower |
+| [NVR](https://finance.yahoo.com/quote/NVR) | NVR Inc. | 95 | 15.9B | 40% | 35% | 8% | 85% | 2% | 0? |  | 15.2 | 8.2% |  | slow grower |
+| [NEU](https://finance.yahoo.com/quote/NEU) | NewMarket Corp | 95 | 6.6B | 31% | 24% | 9% | 117% | 11% | 2.0 | 31% | 14.5 | 7.4% | 4.5 | slow grower |
 | [ACN](https://finance.yahoo.com/quote/ACN) | Accenture plc | 95 | 160.8B | 27% | 25% | 7% | 133% | 6% | 1.2 |  | 19.2 | 6.4% | 4.4 | slow grower |
 | [QCOM](https://finance.yahoo.com/quote/QCOM) | QUALCOMM Incorporated | 95 | 180.5B | 43% | 26% | 9% | 111% | 13% | 0.9 |  | 13.2 | 6.0% | 5.6 | slow grower |
-| [MLI](https://finance.yahoo.com/quote/MLI) | Mueller Industries Inc. | 95 | 11.7B | 29% | 22% | 41% | 95% | 10% | 0.0 |  | 13.6 | 5.3% | 13.1 | cyclical |
-| [LII](https://finance.yahoo.com/quote/LII) | Lennox International Inc. | 95 | 12.0B | 101% | 69% | 18% | 86% | 22% | 1.1 | 33% | 16.0 | 5.3% | 5.7 | cyclical |
+| [LII](https://finance.yahoo.com/quote/LII) | Lennox International Inc. | 95 | 12.0B | 101% | 69% | 18% | 86% | 22% | 1.1 | 33% | 16.0 | 5.3% | 5.7 | stalwart |
 | [GGG](https://finance.yahoo.com/quote/GGG) | Graco Inc. | 95 | 11.6B | 22% | 19% | 10% | 107% | 17% | 0.2 | 52% | 22.3 | 4.7% | 10.8 | slow grower |
 | [RMD](https://finance.yahoo.com/quote/RMD) | ResMed Inc. | 95 | 34.6B | 23% | 21% | 26% | 117% | 7% | 0.2 | 61% | 21.7 | 4.4% | 12.2 | stalwart |
 | [BKNG](https://finance.yahoo.com/quote/BKNG) | Booking Holdings Inc. | 91 | 111.2B | 70%ᶜ |  | 147% | 154% | 4% | 3.3 |  | 15.5 | 7.2% | 6.1 | fast grower |
-| [MO](https://finance.yahoo.com/quote/MO) | Altria Group Inc. | 91 | 126.8B | 34%ᶜ |  | 9% | 102% | 2% | 3.3 | 62% | 15.6 | 7.0% | 5.1 | cyclical |
-| [CHKP](https://finance.yahoo.com/quote/CHKP) | Check Point Software Techno… | 91 | 16.7B | 30% | 25% | 5% | 117% | 2% | 0? |  | 15.8 | 6.4% | 5.8 | slow grower |
-| [CSL](https://finance.yahoo.com/quote/CSL) | Carlisle Companies Incorpor… | 91 | 15.9B | 34% | 16% | 18% | 104% | 12% | 3.9 | 36% | 22.2 | 6.2% | 5.5 | cyclical |
+| [MO](https://finance.yahoo.com/quote/MO) | Altria Group Inc. | 91 | 126.8B | 34%ᶜ |  | 9% | 102% | 2% | 3.3 | 62% | 15.6 | 7.0% | 5.1 | slow grower |
 | [ZTS](https://finance.yahoo.com/quote/ZTS) | Zoetis Inc. | 91 | 33.6B | 54% | 45% | 10% | 83% | 24% | 3.1 |  | 13.4 | 6.2% |  | slow grower |
 | [FDS](https://finance.yahoo.com/quote/FDS) | FactSet Research Systems In… | 91 | 11.4B | 28% | 27% | 6% | 116% | 14% | 1.6 |  | 21.5 | 5.6% | 5.2 | slow grower |
 | [BR](https://finance.yahoo.com/quote/BR) | Broadridge Financial Soluti… | 91 | 21.2B | 32% | 28% | 15% | 128% | 5% | 3.0 |  | 20.1 | 5.4% | 4.3 | stalwart |
 | [COR](https://finance.yahoo.com/quote/COR) | Cencora Inc. | 91 | 67.4B | 193% | 100% | 18% | 154% | 17% | 3.2 | 4% | 19.3 | 5.0% | 4.6 | stalwart |
-| [ESEA](https://finance.yahoo.com/quote/ESEA) | Euroseas Ltd. | 90 | 425.9M | 45% | 30% | 102% | 110% | 0% | 1.4 |  | 3.1 | 31.3% | 2.8 | cyclical |
-| [GSL](https://finance.yahoo.com/quote/GSL) | Global Ship Lease Inc New | 90 | 1.4B | 25% | 23% | 59% | 123% | 1% | 0? |  | 3.5 | 30.6% | 2.3 | cyclical |
 | [BKE](https://finance.yahoo.com/quote/BKE) | Buckle Inc. (The) | 90 | 2.2B | 60% | 46% | 10% | 100% | 17% | 0? | 49% | 10.2 | 9.2% | 4.8 | slow grower |
-| [NTES](https://finance.yahoo.com/quote/NTES) | NetEase Inc. American Depos… | 90 | 66.5B | 21% | 18% | 21% | 131% | 4% | 0? | 64% | 13.8 | 8.5% | 7.6 | stalwart |
 | [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market Inc. | 90 | 4.9B | 28% | 23% | 13% | 96% | 39% | 0? | 39% | 9.9 | 7.6% | 3.7 | steady grower |
 | [AOS](https://finance.yahoo.com/quote/AOS) | A.O. Smith Corporation | 90 | 9.0B | 26% | 13% | 10% | 99% | 13% | 1.2 | 39% | 18.3 | 6.0% | 6.4 | slow grower |
-| [PNR](https://finance.yahoo.com/quote/PNR) | Pentair plc. Ordinary Share | 90 | 11.6B | 19% | 17% | 13% | 104% | 10% | 2.3 | 40% | 19.0 | 5.7% | 4.3 | cyclical |
+| [PNR](https://finance.yahoo.com/quote/PNR) | Pentair plc. Ordinary Share | 90 | 11.6B | 19% | 17% | 13% | 104% | 10% | 2.3 | 40% | 19.0 | 5.7% | 4.3 | stalwart |
 | [TEL](https://finance.yahoo.com/quote/TEL) | TE Connectivity plc | 90 | 60.6B | 21% | 15% | 8% | 113% | 23% | 1.6 | 36% | 18.6 | 5.2% | 5.0 | slow grower |
 | [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | 90 | 8.0B | 24% | 17% | 47% | 174% | 16% | 0.3 | 23% | 14.3 | 5.0% | 4.1 | fast grower |
 | [NTAP](https://finance.yahoo.com/quote/NTAP) | NetApp Inc. | 90 | 32.4B | 103% | 86% | 12% | 137% | 10% | 1.5 | 79% | 22.9 | 4.9% | 3.3 | slow grower |
 | [JKHY](https://finance.yahoo.com/quote/JKHY) | Jack Henry & Associates Inc. | 90 | 12.7B | 23% | 21% | 10% | 134% | 9% | 0.2 |  | 24.4 | 4.7% | 10.1 | stalwart |
 | [XPEL](https://finance.yahoo.com/quote/XPEL) | XPEL Inc. | 90 | 1.1B | 28% | 18% | 23% | 90% | 11% | 0.8 | 42% | 18.2 | 4.3% | 6.5 | slow grower |
-| [CAT](https://finance.yahoo.com/quote/CAT) | Caterpillar Inc. | 90 | 248.6B | 46% | 39% | 24% | 101% | 17% | 0? |  | 21.0 | 4.1% | 3.9 | cyclical |
-| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group Inc. | 90 | 27.5B | 26% | 17% | 57% | 115% | 7% | 0? | 19% | 17.8 | 4.0% | 5.4 | cyclical |
 | [ADP](https://finance.yahoo.com/quote/ADP) | Automatic Data Processing I… | 90 | 125.0B | 82% | 66% | 11% | 119% | 0% | 1.1 |  | 27.6 | 3.9% |  | slow grower |
-| [YALA](https://finance.yahoo.com/quote/YALA) | Yalla Group Limited America… | 89 | 850.2M | 20% | 18% | 115% | 113% | 1% | 0? |  | 5.7 | 17.5% | 8.0 | fast grower |
-| [CRUS](https://finance.yahoo.com/quote/CRUS) | Cirrus Logic Inc. | 89 | 5.9B | 17% | 11% | 14% | 141% | 5% | 0? | 53% | 14.2 | 8.2% | 10.9 | cyclical |
 | [AYI](https://finance.yahoo.com/quote/AYI) | Acuity Inc. | 89 | 9.4B | 17% | 15% | 12% | 136% | 10% | 0.9 | 51% | 17.7 | 6.5% | 6.0 | steady grower |
-| [SNA](https://finance.yahoo.com/quote/SNA) | Snap-On Incorporated | 89 | 18.6B | 19% | 17% | 10% | 112% | 0% | 0.9 |  | 18.4 | 6.2% | 7.3 | cyclical |
+| [SNA](https://finance.yahoo.com/quote/SNA) | Snap-On Incorporated | 89 | 18.6B | 19% | 17% | 10% | 112% | 0% | 0.9 |  | 18.4 | 6.2% | 7.3 | slow grower |
 | [BRC](https://finance.yahoo.com/quote/BRC) | Brady Corporation | 89 | 3.6B | 17% | 15% | 10% | 88% | 23% | 0.1 | 52% | 17.6 | 4.8% | 7.1 | slow grower |
 | [TDC](https://finance.yahoo.com/quote/TDC) | Teradata Corporation | 88 | 3.4B | 47% | 13% | 0% | 301% | 6% | 0.0 | 59% | 7.5 | 9.0% | 2.1 | slow grower |
 | [YETI](https://finance.yahoo.com/quote/YETI) | YETI Holdings Inc. | 88 | 2.8B | 26% | 17% | 1% | 131% | 17% | 0.4 | 57% | 15.0 | 8.1% | 5.8 | slow grower |
-| [INMD](https://finance.yahoo.com/quote/INMD) | InMode Ltd. | 86 | 739.2M | 27% | 14% | 5% | 83% | 1% | 0? | 79% | 7.9 | 17.7% | 8.9 | slow grower |
-| [CF](https://finance.yahoo.com/quote/CF) | CF Industries Holdings Inc. | 86 | 17.2B | 35% | 24% | 36% | 138% | 25% | 2.2 | 38% | 7.9 | 11.3% | 2.6 | cyclical |
 | [G](https://finance.yahoo.com/quote/G) | Genpact Limited | 86 | 7.4B | 22% | 19% | 12% | 100% | 11% | 2.1 | 36% | 12.6 | 7.7% | 3.5 | steady grower |
 | [WMS](https://finance.yahoo.com/quote/WMS) | Advanced Drainage Systems I… | 86 | 8.9B | 38% | 23% | 14% | 106% | 31% | 3.7 | 38% | 21.9 | 5.5% | 4.0 | slow grower |
-| [NVEC](https://finance.yahoo.com/quote/NVEC) | NVE Corporation | 86 | 360.9M | 27% | 22% | 5% | 97% | 7% | 0? | 79% | 20.2 | 4.2% | 117.8 | cyclical |
-| [IBP](https://finance.yahoo.com/quote/IBP) | Installed Building Products… | 86 | 6.6B | 37% | 29% | 22% | 109% | 21% | 3.8 | 34% | 28.1 | 4.2% | 5.4 | cyclical |
+| [NVEC](https://finance.yahoo.com/quote/NVEC) | NVE Corporation | 86 | 360.9M | 27% | 22% | 5% | 97% | 7% | 0? | 79% | 20.2 | 4.2% | 117.8 | slow grower |
 | [DCI](https://finance.yahoo.com/quote/DCI) | Donaldson Company Inc. | 86 | 9.6B | 27% | 25% | 10% | 95% | 17% | 2.8 | 35% | 21.2 | 4.1% | 5.4 | slow grower |
+| [CSCO](https://finance.yahoo.com/quote/CSCO) | Cisco Systems Inc. | 86 | 371.4B | 26% | 22% | 5% | 107% | 8% | 1.5 | 65% | 24.8 | 3.3% | 3.8 | slow grower |
+| [CSV](https://finance.yahoo.com/quote/CSV) | Carriage Services Inc. | 85 | 496.8M | 22% | 16% | 26% | 113% | 29% | 0.1 | 35% | 10.6 | 9.0% | 1.1 | slow grower |
+| [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | 85 | 2.2B | 27% | 12% | 30% | 127% | 6% | 0? | 23% | 13.0 | 6.9% | 4.1 | fast grower |
+| [NSSC](https://finance.yahoo.com/quote/NSSC) | NAPCO Security Technologies… | 85 | 1.1B | 23% | 17% | 23% | 113% | 4% | 0? | 59% | 24.9 | 4.7% | 23.5 | steady grower |
+| [WSO](https://finance.yahoo.com/quote/WSO) | Watsco Inc. | 85 | 12.8B | 28% | 21% | 17% | 97% | 5% | 0.6 | 28% | 22.9 | 4.7% | 6.2 | slow grower |
+| [DRI](https://finance.yahoo.com/quote/DRI) | Darden Restaurants Inc. | 85 | 27.3B | 47% | 43% | 14% | 98% | 38% | 1.4 | 20% | 23.1 | 3.9% | 2.6 | slow grower |
+| [ULTA](https://finance.yahoo.com/quote/ULTA) | Ulta Beauty Inc. | 85 | 27.5B | 55% | 41% | 46% | 84% | 29% | 0? | 39% | 22.7 | 3.7% | 6.8 | slow grower |
+| [EXLS](https://finance.yahoo.com/quote/EXLS) | ExlService Holdings Inc. | 85 | 6.8B | 21% | 17% | 23% | 107% | 18% | 2.0 | 38% | 26.1 | 3.3% | 6.5 | fast grower |
+| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | 85 | 244.0B | 31% | 22% | 32% | 93% | 6% | 1.2 |  | 16.5 | 3.2% | 7.8 | fast grower |
+| [PAYC](https://finance.yahoo.com/quote/PAYC) | Paycom Software Inc. | 85 | 11.1B | 26% | 22% | 26% | 80% | 39% | 1.7 | 83% | 21.8 | 3.1% | 2.5 | stalwart |
+| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | 84 | 3.4B | 17% | 13% | 36% | 137% | 0% | 1.2 | 38% | 10.0 | 11.3% | 5.1 | fast grower |
+| [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | 84 | 71.7B | 17% | 13% | 17% | 171% | 2% | 1.4 |  | 14.9 | 9.1% | 4.5 | stalwart |
+| [CTSH](https://finance.yahoo.com/quote/CTSH) | Cognizant Technology Soluti… | 84 | 28.3B | 17% | 15% | 10% | 98% | 12% | 0.7 |  | 11.0 | 7.6% | 5.3 | slow grower |
+| [MGRC](https://finance.yahoo.com/quote/MGRC) | McGrath RentCorp | 84 | 2.9B | 16% | 12% | 9% | 106% | 18% | 0? | 48% | 18.3 | 6.8% |  | slow grower |
 
 ## Financials
 
@@ -93,6 +93,31 @@ Banks and insurers (Berkshire's own core) that pass on returns, consistency and 
 | [ERIE](https://finance.yahoo.com/quote/ERIE) | Erie Indemnity Company | 71 | 12.9B | 25% | 21% | 14% |  |  |  |  | 22.4 |  |  | stalwart |
 | [CNS](https://finance.yahoo.com/quote/CNS) | Cohen & Steers Inc | 71 | 3.5B | 45% | 27% | 15% |  |  |  |  | 20.6 |  |  | slow grower |
 
+## Cyclicals that pass
+
+Pass every test but earn their living in a boom-and-bust industry (shipping, homebuilding, metals, fertilizer, autos) with earnings that have swung. Buffett called commodity businesses terrible ones: five good years can be the top of the cycle. Listed, not picked.
+
+| Ticker | Company | Score | Mkt cap | ROE 5y | ROE low | Growth 5y | Cash/profit | Capex/cash | Debt yrs | Gross mgn | P/E | Owner yield | Z | Lynch type |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [MLI](https://finance.yahoo.com/quote/MLI) | Mueller Industries Inc. | 95 | 11.7B | 29% | 22% | 41% | 95% | 10% | 0.0 |  | 13.6 | 5.3% | 13.1 | cyclical |
+| [CSL](https://finance.yahoo.com/quote/CSL) | Carlisle Companies Incorpor… | 91 | 15.9B | 34% | 16% | 18% | 104% | 12% | 3.9 | 36% | 22.2 | 6.2% | 5.5 | cyclical |
+| [ESEA](https://finance.yahoo.com/quote/ESEA) | Euroseas Ltd. | 90 | 425.9M | 45% | 30% | 102% | 110% | 0% | 1.4 |  | 3.1 | 31.3% | 2.8 | cyclical |
+| [CAT](https://finance.yahoo.com/quote/CAT) | Caterpillar Inc. | 90 | 248.6B | 46% | 39% | 24% | 101% | 17% | 0? |  | 21.0 | 4.1% | 3.9 | cyclical |
+| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group Inc. | 90 | 27.5B | 26% | 17% | 57% | 115% | 7% | 0? | 19% | 17.8 | 4.0% | 5.4 | cyclical |
+| [CRUS](https://finance.yahoo.com/quote/CRUS) | Cirrus Logic Inc. | 89 | 5.9B | 17% | 11% | 14% | 141% | 5% | 0? | 53% | 14.2 | 8.2% | 10.9 | cyclical |
+| [CF](https://finance.yahoo.com/quote/CF) | CF Industries Holdings Inc. | 86 | 17.2B | 35% | 24% | 36% | 138% | 25% | 2.2 | 38% | 7.9 | 11.3% | 2.6 | cyclical |
+| [IBP](https://finance.yahoo.com/quote/IBP) | Installed Building Products… | 86 | 6.6B | 37% | 29% | 22% | 109% | 21% | 3.8 | 34% | 28.1 | 4.2% | 5.4 | cyclical |
+| [LECO](https://finance.yahoo.com/quote/LECO) | Lincoln Electric Holdings I… | 86 | 13.8B | 38% | 32% | 20% | 104% | 17% | 2.2 | 36% | 24.0 | 3.8% | 7.2 | cyclical |
+| [TOL](https://finance.yahoo.com/quote/TOL) | Toll Brothers Inc. | 84 | 14.2B | 19% | 16% | 25% | 74% | 7% | 0? |  | 11.9 | 7.4% |  | cyclical |
+| [CVCO](https://finance.yahoo.com/quote/CVCO) | Cavco Industries Inc. | 84 | 5.3B | 19% | 15% | 20% | 115% | 11% | 0? | 23% | 28.7 | 3.7% | 10.2 | cyclical |
+| [ALV](https://finance.yahoo.com/quote/ALV) | Autoliv Inc. | 81 | 8.6B | 22% | 16% | 31% | 86% | 50% | 2.3 | 19% | 13.9 | 6.2% | 3.0 | cyclical |
+| [WHD](https://finance.yahoo.com/quote/WHD) | Cactus Inc. | 79 | 4.9B | 16% | 11% | 37% | 176% | 0% | 0.0 |  | 26.8 | 6.2% | 5.2 | cyclical |
+| [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 79 | 4.0B | 18% | 11% | 42% | 268% | 2% | 0? | 21% | 22.2 | 5.8% | 4.5 | cyclical |
+| [SKY](https://finance.yahoo.com/quote/SKY) | Champion Homes Inc. | 79 | 5.3B | 20% | 10% | 20% | 114% | 18% | 0.1 | 26% | 28.3 | 4.0% | 8.4 | cyclical |
+| [MWA](https://finance.yahoo.com/quote/MWA) | MUELLER WATER PRODUCTS | 75 | 3.8B | 15% | 11% | 26% | 108% | 21% | 2.0 | 38% | 16.9 | 5.1% | 4.4 | cyclical |
+| [VMI](https://finance.yahoo.com/quote/VMI) | Valmont Industries Inc. | 75 | 8.0B | 17% | 11% | 20% | 119% | 24% | 2.2 | 30% | 15.4 | 4.3% | 6.0 | cyclical |
+| [NOC](https://finance.yahoo.com/quote/NOC) | Northrop Grumman Corporation | 62 | 79.0B | 30% | 14% | 6% | 77% | 38% | 3.5 |  | 17.5 | 3.4% | 3.1 | cyclical |
+
 ## Wonderful, not cheap
 
 The best businesses by these numbers (ROE averaging 20%+ and never below 15%, cash earnings 80%+ of profit, capital-light, debt under three years' profit) that fail the screen, mostly on price. Munger's watch list: wait for the price to come to you.
@@ -101,34 +126,34 @@ The best businesses by these numbers (ROE averaging 20%+ and never below 15%, ca
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [QLYS](https://finance.yahoo.com/quote/QLYS) | Qualys Inc. | 95 | 6.9B | 33% | 16% | 17% | 147% | 3% | 0? | 83% | 32.1 | 3.8% | 8.9 | steady grower |
 | [LOGI](https://finance.yahoo.com/quote/LOGI) | Logitech International S.A. | 93 | 14.3B | 26% | 16% | -6% | 146% | 6% | 0? | 43% | 17.7 | 6.6% | 8.5 | slow grower |
-| [ODD](https://finance.yahoo.com/quote/ODD) | ODDITY Tech Ltd. | 88 | 766.6M | 25% | 20% |  | 112% | 3% | 0? | 73% | 6.9 | 13.2% | 2.6 | fast grower |
-| [TPR](https://finance.yahoo.com/quote/TPR) | Tapestry Inc. | 88 | 25.5B | 69% | 21% |  | 140% | 11% | 1.3 | 78% | 15.8 | 4.8% | 3.9 | fast grower |
-| [DE](https://finance.yahoo.com/quote/DE) | Deere & Company | 85 | 173.0B | 33% | 19% | 13% | 93% | 18% | 0? |  | 34.4 | 4.0% |  | cyclical |
+| [TPR](https://finance.yahoo.com/quote/TPR) | Tapestry Inc. | 88 | 25.5B | 69% | 21% |  | 140% | 11% | 1.3 | 78% | 15.8 | 4.8% | 3.9 | stalwart |
 | [MEDP](https://finance.yahoo.com/quote/MEDP) | Medpace Holdings Inc. | 85 | 17.0B | 56% | 19% | 25% | 145% | 6% | 0? |  | 32.8 | 3.2% | 7.4 | fast grower |
 | [ROL](https://finance.yahoo.com/quote/ROL) | Rollins Inc. | 85 | 18.4B | 34% | 29% | 15% | 121% | 5% | 0.9 |  | 34.9 | 3.1% | 7.6 | stalwart |
-| [TT](https://finance.yahoo.com/quote/TT) | Trane Technologies plc | 85 | 88.3B | 30% | 23% | 28% | 102% | 12% | 1.3 |  | 28.0 | 2.9% | 5.7 | cyclical |
 | [V](https://finance.yahoo.com/quote/V) | Visa Inc. | 85 | 765.4B | 51% | 42% | 14% | 98% | 7% | 0.8 |  | 32.6 | 2.7% | 9.5 | stalwart |
 | [MA](https://finance.yahoo.com/quote/MA) | Mastercard Incorporated | 85 | 575.0B | 166% | 119% | 18% | 110% | 3% | 1.5 |  | 33.9 | 2.5% | 10.7 | stalwart |
-| [LRCX](https://finance.yahoo.com/quote/LRCX) | Lam Research Corporation | 85 | 231.1B | 60% | 54% | 13% | 82% | 14% | 0.5 | 50% | 27.4 | 2.2% | 15.5 | cyclical |
+| [LRCX](https://finance.yahoo.com/quote/LRCX) | Lam Research Corporation | 85 | 231.1B | 60% | 54% | 13% | 82% | 14% | 0.5 | 50% | 27.4 | 2.2% | 15.5 | stalwart |
 | [HON](https://finance.yahoo.com/quote/HON) | Honeywell International Inc. | 84 | 71.4B | 32% | 30% | -0% | 95% | 15% | 2.2 |  | 10.1 | 7.1% | 4.1 | slow grower |
 | [NKE](https://finance.yahoo.com/quote/NKE) | Nike Inc. | 83 | 54.5B | 32% | 21% | -12% | 100% | 14% | 1.9 | 43% | 17.6 | 7.4% |  | slow grower |
 | [KFRC](https://finance.yahoo.com/quote/KFRC) | Kforce Inc. | 83 | 1.0B | 36% | 28% | -9% | 143% | 13% | 0? | 27% | 24.7 | 6.9% | 7.7 | slow grower |
 | [CMG](https://finance.yahoo.com/quote/CMG) | Chipotle Mexican Grill Inc. | 80 | 47.3B | 41% | 28% | 34% | 97% | 30% | 0? |  | 34.4 | 2.9% | 6.0 | stalwart |
-| [AMAT](https://finance.yahoo.com/quote/AMAT) | Applied Materials Inc. | 80 | 247.0B | 43% | 34% | 14% | 99% | 18% | 0.7 | 49% | 35.3 | 2.8% | 11.9 | cyclical |
+| [AMAT](https://finance.yahoo.com/quote/AMAT) | Applied Materials Inc. | 80 | 247.0B | 43% | 34% | 14% | 99% | 18% | 0.7 | 49% | 35.3 | 2.8% | 11.9 | slow grower |
 | [TJX](https://finance.yahoo.com/quote/TJX) | TJX Companies Inc. (The) | 80 | 160.7B | 57% | 54% | 128% | 91% | 29% | 0.3 |  | 26.5 | 2.8% |  | stalwart |
-| [TPL](https://finance.yahoo.com/quote/TPL) | Texas Pacific Land Corporat… | 80 | 18.0B | 42% | 33% | 22% | 108% | 0% | 0? |  | 30.7 | 2.7% | 61.2 | cyclical |
 | [ROST](https://finance.yahoo.com/quote/ROST) | Ross Stores Inc. | 80 | 71.3B | 38% | 35% | 91% | 92% | 29% | 0.4 |  | 26.8 | 2.6% | 7.3 | stalwart |
 | [KLAC](https://finance.yahoo.com/quote/KLAC) | KLA Corporation | 80 | 174.9B | 120% | 76% | 18% | 90% | 9% | 1.2 |  | 33.3 | 2.0% |  | stalwart |
-| [NVDA](https://finance.yahoo.com/quote/NVDA) | NVIDIA Corporation | 80 | 3.6T | 59% | 20% | 94% | 83% | 5% | 0.3 | 71% | 18.7 | 1.7% | 27.2 | cyclical |
 | [HRB](https://finance.yahoo.com/quote/HRB) | H&R Block Inc. | 79 | 5.8B | 790% | 262% |  | 104% | 10% | 2.0 |  | 8.1 | 11.7% |  | slow grower |
 | [IDT](https://finance.yahoo.com/quote/IDT) | IDT Corporation Class B | 78 | 1.8B | 23% | 17% | -2% | 99% | 21% | 0? | 38% | 20.8 | 4.3% | 6.2 | slow grower |
-| [SCCO](https://finance.yahoo.com/quote/SCCO) | Southern Copper Corporation | 75 | 119.0B | 37% | 33% | 23% | 93% | 26% | 1.8 |  | 18.7 | 2.6% | 8.0 | cyclical |
 | [GWW](https://finance.yahoo.com/quote/GWW) | W.W. Grainger Inc. | 75 | 66.3B | 56% | 46% | 20% | 82% | 27% | 1.4 | 39% | 30.7 | 2.3% | 12.2 | slow grower |
-| [FIX](https://finance.yahoo.com/quote/FIX) | Comfort Systems USA Inc. | 75 | 38.5B | 28% | 18% | 47% | 124% | 13% | 0.0 | 22% | 23.6 | 2.0% | 4.5 | cyclical |
 | [FTNT](https://finance.yahoo.com/quote/FTNT) | Fortinet Inc. | 75 | 99.2B | 115% | 78% | 31% | 123% | 14% | 0.3 | 80% | 43.4 | 2.0% | 7.5 | fast grower |
 | [CTAS](https://finance.yahoo.com/quote/CTAS) | Cintas Corporation | 75 | 90.4B | 37% | 35% | 12% | 98% | 19% | 0.7 | 51% | 43.9 | 2.0% | 13.7 | stalwart |
 | [IDXX](https://finance.yahoo.com/quote/IDXX) | IDEXX Laboratories Inc. | 75 | 55.9B | 80% | 56% | 13% | 94% | 13% | 0.3 | 62% | 47.3 | 1.6% | 23.5 | stalwart |
-| [ROK](https://finance.yahoo.com/quote/ROK) | Rockwell Automation Inc. | 73 | 42.2B | 33% | 24% | 1% | 114% | 15% | 1.8 | 50% | 30.0 | 2.9% |  | cyclical |
+| [TER](https://finance.yahoo.com/quote/TER) | Teradyne Inc. | 73 | 33.1B | 25% | 18% | -7% | 87% | 30% | 0? | 58% | 24.1 | 1.4% | 13.3 | slow grower |
+| [EXPO](https://finance.yahoo.com/quote/EXPO) | Exponent Inc. | 71 | 4.4B | 27% | 24% | 5% | 118% | 8% | 0? |  | 38.1 | 2.8% | 9.9 | slow grower |
+| [AAPL](https://finance.yahoo.com/quote/AAPL) | Apple Inc. | 71 | 5.2T | 157% | 118% | 7% | 102% | 8% | 0.5 | 49% | 39.1 | 2.2% | 13.1 | slow grower |
+| [MANH](https://finance.yahoo.com/quote/MANH) | Manhattan Associates Inc. | 70 | 14.6B | 61% | 44% | 20% | 147% | 3% | 0? |  | 68.7 | 2.1% | 19.1 | stalwart |
+| [FAST](https://finance.yahoo.com/quote/FAST) | Fastenal Company | 70 | 60.7B | 33% | 30% | 8% | 91% | 17% | 0.0 | 45% | 42.8 | 1.8% | 31.3 | slow grower |
+| [UI](https://finance.yahoo.com/quote/UI) | Ubiquiti Inc. | 70 | 38.6B | 180% | 67% | 9% | 102% | 2% | 0? | 46% | 36.0 | 1.8% | 32.9 | slow grower |
+| [CDNS](https://finance.yahoo.com/quote/CDNS) | Cadence Design Systems Inc. | 70 | 80.9B | 26% | 20% | 13% | 123% | 9% | 1.8 |  | 58.6 | 1.6% | 10.9 | slow grower |
+| [VLTO](https://finance.yahoo.com/quote/VLTO) | Veralto Corp | 69 | 29.2B | 39% | 26% |  | 105% | 6% | 2.8 | 60% | 29.2 | 3.1% | 5.3 | slow grower |
 
 ## How it works
 

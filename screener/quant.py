@@ -11,7 +11,10 @@
 - Edward Altman's Z-score (1968): a bankruptcy-risk score from five balance-sheet ratios. Under 1.81 is the
   distress zone, over 2.99 safe. Built on manufacturers; read it loosely for others, and not at all for financials.
 """
+from .fetch import get_json
 from .screen import MIN_MCAP, _latest
+
+SUBMISSIONS_URL = "https://data.sec.gov/submissions/CIK{cik:010d}.json"
 
 NETNET_MIN_MCAP = 20e6  # net-nets are nearly all small; screened down to $20M
 MAGIC_TOP = 30
@@ -80,6 +83,9 @@ def analyze(r, f):
 
     # Net current asset value.
     r["ncav"] = (ac - liab) if ac is not None and liab is not None else None
+    r["working_capital"] = (ac - lc) if ac is not None and lc is not None else None
+    # Graham warned that losses eat the current assets a net-net's value rests on: count a year of the current loss.
+    r["ncav_after_burn"] = r["ncav"] + min(r["earnings"], 0) if r["ncav"] is not None else None
     r["price_to_ncav"] = mcap / r["ncav"] if r["ncav"] and r["ncav"] > 0 else None
 
     # Altman Z (original). Needs every piece; financials don't fit it.
@@ -169,8 +175,49 @@ def piotroski_pick(r, cutoff):
             and (r["book_to_price"] or 0) >= cutoff and "check data" not in r["flags"])
 
 
+CHINA = ("China", "Hong Kong", "Macau")
+
+
+def netnet_problem(r):
+    """Why a company that looks cheap against its current assets isn't a Graham net-net, or None.
+
+    Graham bought going businesses selling below what their current assets would fetch, by the dozen. Today the same
+    arithmetic mostly finds companies whose current assets won't reach shareholders: cash about to be spent on
+    research, cash held in China, IPO money in a company with no record, or a lender's loan book."""
+    if r["financial"] or r["reit"]:
+        return "financial or REIT"
+    if "check data" in r["flags"]:
+        return "check data"
+    if r.get("country") in CHINA or r.get("hq_country") in CHINA:
+        # Capital controls and offshore holding structures: the cash often can't reach US shareholders.
+        return "China-based"
+    if r["years_of_data"] < 4:
+        return "under 4 years of annual reports"
+    if (r.get("revenue") or 0) < 10e6:
+        return "under $10M of sales: not an operating business"
+    if r["ncav_after_burn"] is None or r["ncav_after_burn"] <= 0:
+        return "a year of losses would use up net current assets"
+    wc = r["working_capital"]
+    if (r["debt"] or 0) > 1.1 * max(wc or 0, 0):
+        # The Intelligent Investor's rule for enterprising investors: debt no more than 110% of working capital.
+        return "debt over 110% of working capital"
+    return None
+
+
+def add_headquarters(allres):
+    """Nasdaq's country field is often the listing's, not the company's (iHuman shows as US; it's in Beijing). For
+    net-net candidates only, read the business address from the company's SEC filings."""
+    for r in allres:
+        if r["price_to_ncav"] is None or r["price_to_ncav"] > 1.2 or r["mcap"] < NETNET_MIN_MCAP or r["financial"]:
+            continue
+        try:
+            doc = get_json(SUBMISSIONS_URL.format(cik=r["cik"]), max_age_hours=24 * 30, sec=True)
+            r["hq_country"] = (doc.get("addresses", {}).get("business") or {}).get("country") or ""
+        except Exception:  # noqa: BLE001 - fall back to Nasdaq's country
+            pass
+
+
 def netnet_pick(r):
-    """Graham's rule: price at most two thirds of net current asset value. Losses are allowed (most net-nets have
-    them), but not a mislabelled currency."""
-    return (r["price_to_ncav"] is not None and r["price_to_ncav"] <= 2 / 3 and not r["financial"]
-            and r["mcap"] >= NETNET_MIN_MCAP and "check data" not in r["flags"])
+    """Price at most two thirds of net current asset value after a year of current losses, and no problem above."""
+    return (r["price_to_ncav"] is not None and r["mcap"] >= NETNET_MIN_MCAP and netnet_problem(r) is None
+            and r["mcap"] <= 2 / 3 * r["ncav_after_burn"])

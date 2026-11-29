@@ -92,6 +92,12 @@ def analyze(company, f):
     rev = {y: fr[cik]["val"] for y, fr in f["revenue"].items() if cik in fr}
     r["sales_growth"] = (rev[Y] / rev[Y - 1] - 1) if rev.get(Y) and rev.get(Y - 1) and rev[Y - 1] > 0 else None
     r["revenue"] = rev.get(Y)
+    r["sales_cagr3"] = _cagr(rev.get(Y - 3), rev.get(Y), 3)
+    # Lynch asked where growth comes from. Profit can outgrow sales for a while (wider margins, buybacks, a rebound
+    # from a bad year) but not for long, so the growth rate used is capped at three-year sales growth + 10 points.
+    r["earnings_growth"] = r["growth"]
+    if r["growth"] is not None and r["sales_cagr3"] is not None:
+        r["growth"] = min(r["growth"], r["sales_cagr3"] + 0.10)
 
     div = f["dividends"].get(Y, {}).get(cik)
     r["yield"] = abs(div["val"]) / mcap if div else 0.0
@@ -101,7 +107,12 @@ def analyze(company, f):
     ind = (company["industry"] + " " + company["sector"]).lower()
     r["reit"] = "real estate investment trust" in ind
     r["financial"] = company["sector"] == "Finance"
-    r["cyclical"] = any(w in ind for w in CYCLICAL_WORDS)
+    # Cyclical = in a cyclical industry AND earnings that behave like it: a loss or a 30%+ fall in one year, or
+    # growth of 20%+ a year (the upswing; a shipping line in a five-year boom never had a down year). The industry
+    # names alone mislabel steady companies (Altria is in "Medicinal Chemicals", AutoZone sells auto parts).
+    swung = (any(v <= 0 for v in window) or any(a > 0 and b < 0.7 * a for a, b in zip(window, window[1:]))
+             or any(g is not None and g >= 0.20 for g in (g5, g3)))
+    r["cyclical"] = any(w in ind.replace("medicinal chemicals", "") for w in CYCLICAL_WORDS) and swung
 
     eq = _latest(f["equity"], cik)
     debt = _latest(f["debt"], cik)
@@ -165,6 +176,8 @@ def flags(r):
         out.append("earnings falling")
     if r["g5"] is not None and r["g3"] is not None and r["g3"] < r["g5"] - 0.05:
         out.append("slowing")
+    if r["earnings_growth"] is not None and r["growth"] is not None and r["earnings_growth"] - r["growth"] > 0.05:
+        out.append("growth > sales")
     return out
 
 

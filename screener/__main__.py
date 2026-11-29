@@ -16,6 +16,7 @@ def compute(market, f, treasury):
     for r in allres:
         buffett.analyze(r, f, treasury[0])
         quant.analyze(r, f)
+    quant.add_headquarters(allres)
     results = [r for r in allres if r["mcap"] >= screen.MIN_MCAP]
     quant.rank_magic(results)
     for r in allres:

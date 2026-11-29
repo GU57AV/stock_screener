@@ -128,7 +128,7 @@ screener's prices and market values. Figures are company-wide dollars, never per
 | Column | Meaning |
 |---|---|
 | P/E | Market value ÷ net income over the last twelve months (last fiscal year if the quarters don't line up) |
-| Growth | Net income growth per year: the lower of the 3- and 5-year rates, to fiscal year end |
+| Growth | Net income growth per year: the lower of the 3- and 5-year rates, to fiscal year end, capped at three-year sales growth + 10 points (flag **growth > sales** when the cap bites by 5+ points). Profit can't outrun sales for long |
 | PEG | P/E ÷ growth (in %), with growth capped at 50%. Lynch: 1 is fair, 0.5 a bargain, 2 expensive |
 | (G+Y)/PE | Growth % plus dividend yield %, ÷ P/E. Under 1 poor, 1.5 okay, 2+ very good |
 | Yield | Common dividends paid last fiscal year ÷ market value |
@@ -136,6 +136,9 @@ screener's prices and market values. Figures are company-wide dollars, never per
 | Z | Altman Z-score, bankruptcy risk: under 1.81 distress, 1.81–2.99 grey zone, over 2.99 safe. Blank for financials |
 | Net cash | (Cash + short-term investments − long-term debt) ÷ market value. Blank for financials |
 | Score | 0–100: (G+Y)/PE 30, growth in the 15–30% sweet spot 15, low debt 15 (financials get the 15), net cash 10, profitable every year 10, buybacks 5, inventories in line 5; minus points for the red flags |
+
+Cyclicals are companies in a boom-and-bust industry whose earnings behave like it: a loss, a 30%+ fall in a year, or
+growth of 20%+ a year (an upswing). Steady companies in those industries aren't labelled cyclical.
 
 Flags: **growth >50%** (Lynch was wary of hot growth), **inventory > sales** (inventories up 10 points more than sales,
 year on year), **earnings falling** (last twelve months 15%+ below the last fiscal year), **slowing** (3-year growth
