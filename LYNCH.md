@@ -1,6 +1,6 @@
 # Peter Lynch-style stock screen
 
-Updated 2026-11-29 14:17 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened, 19 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
+Updated 2026-11-29 14:21 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened, 19 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · [Stalwarts](#stalwarts) · [Slow growers](#slow-growers) · [Asset plays](#asset-plays) · [Turnarounds](#turnarounds) · [Insider buying](#insider-buying) · [Cyclicals](#cyclicals) · [How it works](#how-it-works)
 
@@ -183,35 +183,35 @@ Lost money in one of the last two fiscal years, profitable over the last twelve 
 
 ## Insider buying
 
-Profitable companies where two or more officers or directors bought shares on the open market in the last four published quarters of Form 4 filings. Lynch: insiders sell for many reasons but buy for one. Ranked by purchases as a share of market value; not a pick list on its own, but worth knowing about anything on the lists above.
+Profitable companies where two or more officers or directors bought shares on the open market in the last four published quarters of Form 4 filings. Lynch: insiders sell for many reasons but buy for one. Ranked by how many insiders bought, then by purchases as a share of market value; not a pick list on its own, but worth knowing about anything on the lists above.
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags | Bought | Bought / mkt cap |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [BRCB](https://finance.yahoo.com/quote/BRCB) | Black Rock Coffee Bar Inc. | 0 | 518.0M | 174.5 |  |  | 0.0% |  | 0.56 | -4% | 1.4 | 4 bought $73.4M | distress (Z) | $73.4M | 14.16% |
-| [QTTB](https://finance.yahoo.com/quote/QTTB) | Q32 Bio Inc. | 20 | 281.9M | 8.7 |  |  | 0.0% |  | 0? | 103% | 18.2 | 2 bought $30.0M |  | $30.0M | 10.64% |
-| [LAB](https://finance.yahoo.com/quote/LAB) | Standard BioTools Inc. | 25 | 250.3M | 1.9 |  |  | 0.0% |  | 0? | 184% | -0.2 | 4 bought $14.4M | check data, distress (Z) | $14.4M | 5.76% |
-| [BGC](https://finance.yahoo.com/quote/BGC) | BGC Group Inc. | 57 | 5.4B | 23.1 | 24% | 0.98 | 0.7% | 1.05 |  |  |  | 3 bought $247.9M |  | $247.9M | 4.59% |
-| [LSAK](https://finance.yahoo.com/quote/LSAK) | Lesaka Technologies Inc. | 5 | 276.1M | 85.4 |  |  | 0.0% |  |  |  |  | 2 bought $9.9M | inventory > sales | $9.9M | 3.57% |
-| [CDNL](https://finance.yahoo.com/quote/CDNL) | Cardinal Infrastructure Gro… | 0 | 299.0M | 45.0 |  |  | 0.0% |  | 0.76 |  | 1.5 | 8 bought $10.7M | earnings falling, distress (Z) | $10.7M | 3.57% |
-| [UTI](https://finance.yahoo.com/quote/UTI) | Universal Technical Institu… | 65 | 1.0B | 16.6 | 35% | 0.48 | 0.0% | 2.09 | 0.46 | 1% | 2.6 | 2 bought $31.1M | slowing | $31.1M | 2.98% |
-| [BORR](https://finance.yahoo.com/quote/BORR) | Borr Drilling Limited | 0 | 1.3B | 27.8 |  |  | 0.4% | 0.01 | 2.58 | -181% | 0.4 | 4 bought $28.9M | high debt, distress (Z) | $28.9M | 2.31% |
-| [KBDC](https://finance.yahoo.com/quote/KBDC) | Kayne Anderson BDC Inc. | 72 | 799.9M | 14.1 | 27% | 0.52 | 15.4% | 3.00 | 0? | 3% |  | 2 bought $12.7M | earnings falling | $12.7M | 1.59% |
-| [PSEC](https://finance.yahoo.com/quote/PSEC) | Prospect Capital Corporation | 45 | 796.6M | 6.0 | -21% |  | 31.3% | 5.19 |  |  |  | 2 bought $12.1M |  | $12.1M | 1.53% |
-| [GLIBK](https://finance.yahoo.com/quote/GLIBK) | Liberty Capital Corporation… | 4 | 1.1B | 14.2 |  |  | 0.0% |  | 0.62 | -65% | 0.3 | 3 bought $15.6M | distress (Z) | $15.6M | 1.43% |
-| [AVO](https://finance.yahoo.com/quote/AVO) | Mission Produce Inc. | 0 | 953.1M | 25.3 | 6% | 4.57 | 0.0% | 0.22 | 0.51 | -36% | 2.1 | 2 bought $12.8M | inventory > sales | $12.8M | 1.34% |
-| [PMTS](https://finance.yahoo.com/quote/PMTS) | CPI Card Group Inc. | 7 | 284.6M | 17.3 | -26% |  | 0.0% |  |  | -83% | 3.0 | 4 bought $3.7M | negative equity, slowing | $3.7M | 1.30% |
-| [NSP](https://finance.yahoo.com/quote/NSP) | Insperity Inc. | 0 | 1.9B | 625.9 |  |  | 4.8% | 0.01 | 9.52 | 14% | 4.0 | 5 bought $15.9M | high debt | $15.9M | 0.84% |
-| [NPB](https://finance.yahoo.com/quote/NPB) | Northpointe Bancshares Inc. | 15 | 512.8M | 6.3 |  |  | 0.6% | 0.10 |  |  |  | 2 bought $4.3M |  | $4.3M | 0.83% |
-| [BWFG](https://finance.yahoo.com/quote/BWFG) | Bankwell Financial Group In… | 25 | 545.8M | 12.0 | -2% |  | 1.1% | 0.10 |  |  |  | 5 bought $4.4M | slowing | $4.4M | 0.81% |
-| [SLRC](https://finance.yahoo.com/quote/SLRC) | SLR Investment Corp. | 43 | 595.2M | 10.3 | 72% | 0.21 | 0.0% | 4.88 |  |  |  | 2 bought $4.1M | growth >50%, earnings falling | $4.1M | 0.69% |
-| [UPST](https://finance.yahoo.com/quote/UPST) | Upstart Holdings Inc. Commo… | 30 | 1.7B | 26.2 | 17% | 1.51 | 0.0% | 0.66 |  |  |  | 2 bought $11.6M | growth > sales | $11.6M | 0.68% |
-| [TSLX](https://finance.yahoo.com/quote/TSLX) | Sixth Street Specialty Lend… | 17 | 1.7B | 21.2 | -1% |  | 10.2% | 0.48 |  |  |  | 8 bought $11.2M | earnings falling | $11.2M | 0.67% |
-| [FSBC](https://finance.yahoo.com/quote/FSBC) | Five Star Bancorp | 39 | 1.0B | 13.3 | 11% | 1.18 | 1.7% | 0.97 |  |  |  | 6 bought $6.3M |  | $6.3M | 0.61% |
-| [GME](https://finance.yahoo.com/quote/GME) | GameStop Corporation | 14 | 13.6B | 15.2 |  |  | 0.0% |  | 0.68 | 7% | 2.7 | 4 bought $81.1M |  | $81.1M | 0.60% |
+| [CBC](https://finance.yahoo.com/quote/CBC) | Central Bancompany Inc. | 15 | 8.9B | 19.9 |  |  | 2.8% | 0.14 |  |  |  | 17 bought $6.1M |  | $6.1M | 0.07% |
+| [MTDR](https://finance.yahoo.com/quote/MTDR) | Matador Resources Company | 4 | 5.9B | 8.2 | -14% |  | 2.7% | 0.33 | 0.71 | -73% | 1.2 | 14 bought $3.5M | distress (Z) | $3.5M | 0.06% |
+| [NCLH](https://finance.yahoo.com/quote/NCLH) | Norwegian Cruise Line Holdi… | 0 | 7.8B | 9.4 |  |  | 0.0% |  | 4.43 | -175% | 0.3 | 13 bought $30.9M | inventory > sales, high debt, distress (Z) | $30.9M | 0.40% |
+| [EFOR](https://finance.yahoo.com/quote/EFOR) | Everforth Inc. | 11 | 1.4B | 20.4 | -25% |  | 0.0% |  | 0.75 | -90% | 2.1 | 13 bought $1.9M | earnings falling, slowing | $1.9M | 0.14% |
+| [AMRZ](https://finance.yahoo.com/quote/AMRZ) | Amrize Ltd | 15 | 23.1B | 18.5 |  |  | 0.0% |  | 0.33 | -17% | 2.0 | 13 bought $16.2M |  | $16.2M | 0.07% |
 | [AVBC](https://finance.yahoo.com/quote/AVBC) | Avidia Bancorp Inc. | 15 | 410.8M | 15.2 |  |  | 0.0% |  |  |  |  | 12 bought $2.3M |  | $2.3M | 0.56% |
-| [MNR](https://finance.yahoo.com/quote/MNR) | Mach Natural Resources LP C… | 10 | 1.3B | 9.0 | -35% |  | 0.0% |  |  | -85% |  | 3 bought $6.9M |  | $6.9M | 0.52% |
-| [FBIN](https://finance.yahoo.com/quote/FBIN) | Fortune Brands Innovations … | 2 | 5.9B | 46.1 | -24% |  | 2.0% | 0.04 | 1.00 | -35% | 2.8 | 2 bought $30.7M | high debt, earnings falling, slowing | $30.7M | 0.52% |
-| [CNS](https://finance.yahoo.com/quote/CNS) | Cohen & Steers Inc | 25 | 3.5B | 20.6 | -4% |  | 3.6% | 0.18 |  |  |  | 2 bought $17.2M | slowing | $17.2M | 0.49% |
+| [CMTV](https://finance.yahoo.com/quote/CMTV) | Community Bancorp. | 29 | 263.3M | 14.0 | 7% | 1.92 | 1.5% | 0.63 |  |  |  | 11 bought $521K |  | $521K | 0.20% |
+| [HTGC](https://finance.yahoo.com/quote/HTGC) | Hercules Capital Inc. | 59 | 3.0B | 8.4 | 8% | 1.01 | 10.8% | 2.28 |  |  |  | 11 bought $3.0M |  | $3.0M | 0.10% |
+| [NWBI](https://finance.yahoo.com/quote/NWBI) | Northwest Bancshares Inc. | 25 | 2.2B | 10.7 | -2% |  | 5.1% | 0.48 |  |  |  | 11 bought $552K | slowing | $552K | 0.03% |
+| [ISBA](https://finance.yahoo.com/quote/ISBA) | Isabella Bank Corporation C… | 25 | 279.6M | 13.1 | -5% |  | 2.9% | 0.22 |  |  |  | 10 bought $127K | slowing | $127K | 0.05% |
+| [MPB](https://finance.yahoo.com/quote/MPB) | Mid Penn Bancorp | 25 | 856.8M | 12.0 | 1% | 13.79 | 2.1% | 0.25 |  |  |  | 9 bought $446K | slowing | $446K | 0.05% |
+| [CWBC](https://finance.yahoo.com/quote/CWBC) | Community West Bancshares | 35 | 659.7M | 19.7 | 13% | 1.55 | 1.4% | 0.72 |  |  |  | 9 bought $241K |  | $241K | 0.04% |
+| [FFIN](https://finance.yahoo.com/quote/FFIN) | First Financial Bankshares … | 25 | 4.2B | 14.4 | 3% | 5.44 | 2.5% | 0.36 |  |  |  | 9 bought $1.2M |  | $1.2M | 0.03% |
+| [YORW](https://finance.yahoo.com/quote/YORW) | York Water Company (The) | 14 | 512.6M | 20.2 | 1% | 24.99 | 2.5% | 0.16 | 0.65 | -38% | 1.2 | 9 bought $119K | distress (Z) | $119K | 0.02% |
+| [HEI](https://finance.yahoo.com/quote/HEI) | Heico Corporation | 24 | 47.0B | 68.1 | 17% | 3.99 | 0.1% | 0.25 | 0.51 | -5% | 8.2 | 9 bought $2.4M |  | $2.4M | 0.01% |
+| [CDNL](https://finance.yahoo.com/quote/CDNL) | Cardinal Infrastructure Gro… | 0 | 299.0M | 45.0 |  |  | 0.0% |  | 0.76 |  | 1.5 | 8 bought $10.7M | earnings falling, distress (Z) | $10.7M | 3.57% |
+| [TSLX](https://finance.yahoo.com/quote/TSLX) | Sixth Street Specialty Lend… | 17 | 1.7B | 21.2 | -1% |  | 10.2% | 0.48 |  |  |  | 8 bought $11.2M | earnings falling | $11.2M | 0.67% |
+| [XZO](https://finance.yahoo.com/quote/XZO) | Exzeo Group Inc. | 20 | 1.3B | 14.9 |  |  | 0.0% |  | 0? | 9% | 9.8 | 8 bought $4.1M |  | $4.1M | 0.31% |
+| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne Inc. | 70 | 303.2M | 5.2 | 23% | 0.22 | 9.2% | 6.25 |  |  |  | 8 bought $547K |  | $547K | 0.18% |
+| [GCBC](https://finance.yahoo.com/quote/GCBC) | Greene Bancorp Inc. | 39 | 589.8M | 13.2 | 10% | 1.32 | 0.7% | 0.81 |  |  |  | 8 bought $670K |  | $670K | 0.11% |
+| [AEBI](https://finance.yahoo.com/quote/AEBI) | Aebi Schmidt Holding AG | 9 | 740.1M | 24.0 |  |  | 1.8% | 0.08 | 0.65 | -62% | 1.6 | 8 bought $589K | distress (Z) | $589K | 0.08% |
+| [GEHC](https://finance.yahoo.com/quote/GEHC) | GE HealthCare Technologies … | 19 | 37.7B | 17.5 | 3% | 6.16 | 0.2% | 0.17 | 0.86 | -19% | 2.0 | 8 bought $6.4M |  | $6.4M | 0.02% |
+| [EPAM](https://finance.yahoo.com/quote/EPAM) | EPAM Systems Inc. | 35 | 8.4B | 19.7 | -3% |  | 0.0% |  | 0.01 | 11% |  | 8 bought $157K | slowing | $157K | 0.00% |
+| [MRP](https://finance.yahoo.com/quote/MRP) | Millrose Properties Inc. | 19 | 4.3B | 8.6 |  |  | 6.9% | 0.80 |  |  |  | 7 bought $7.2M |  | $7.2M | 0.17% |
+| [NWFL](https://finance.yahoo.com/quote/NWFL) | Norwood Financial Corp. | 15 | 378.3M | 11.7 | -2% |  | 3.0% | 0.26 |  |  |  | 7 bought $599K | slowing | $599K | 0.16% |
 
 ## Cyclicals
 
