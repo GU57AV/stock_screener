@@ -5,7 +5,11 @@ Lynch bought well-run savings banks and small commercial banks that traded below
 is mostly loans and securities that are worth roughly what the books say, unlike a factory's. His checks: price
 below book, equity at least 5.5% of assets (he liked 7%+), return on assets around 1%, a low P/E, and few bad loans.
 Here "book" is tangible book: equity minus goodwill, other intangibles and preferred stock, the part common
-shareholders could actually claim. Bad-loan figures aren't reliably tagged in SEC data, so that check is left to you.
+shareholders could actually claim.
+
+Bad loans: non-performing assets (loans no longer accruing interest, loans 90+ days past due, foreclosed real estate)
+as a share of total assets, and the Texas ratio, non-performing assets / (tangible equity + loan-loss allowance), the
+measure that flagged failing Texas banks in the 1980s: near 100% means the bad assets could wipe out the cushion.
 """
 from .screen import _latest
 
@@ -25,6 +29,7 @@ def is_bank(r):
 def analyze(r, f):
     r["bank"] = is_bank(r)
     r["tbv"] = r["p_tbv"] = r["tce_ratio"] = r["roa"] = r["rotce"] = None
+    r["npa"] = r["npa_ratio"] = r["texas"] = None
     if not r["bank"] or not r["equity"]:
         return r
     cik = r["cik"]
@@ -51,6 +56,14 @@ def analyze(r, f):
     r["tce_ratio"] = tce / tangible_assets
     r["roa"] = r["earnings"] / assets["val"]
     r["rotce"] = r["earnings"] / tce
+
+    # Non-accrual loans must be reported; 90-day past-due loans and foreclosed property count as zero when absent
+    # (banks often leave out a zero line, or report it only by loan type).
+    nonaccrual = _latest(f["nonaccrual"], cik)
+    if nonaccrual:
+        r["npa"] = nonaccrual["val"] + _val(f["past_due_90"], cik) + _val(f["foreclosed"], cik)
+        r["npa_ratio"] = r["npa"] / assets["val"]
+        r["texas"] = r["npa"] / (tce + _val(f["loan_allowance"], cik))
     return r
 
 
@@ -58,6 +71,12 @@ def problem(r):
     """Why a bank selling cheaply against tangible book fails Lynch's other checks, or None."""
     if r.get("pref_unknown"):
         return "pays preferred dividends but reports no preferred balance: check tangible book by hand"
+    if r["npa"] is None:
+        return "no non-accrual loan total reported: check bad loans by hand"
+    if r["npa_ratio"] > 0.02:
+        return "non-performing assets over 2% of assets"
+    if r["texas"] > 0.5:
+        return "Texas ratio over 50%"
     if r["tce_ratio"] < 0.07:
         return "thin capital (tangible equity under 7% of assets)"
     if r["roa"] < 0.008:

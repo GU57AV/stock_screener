@@ -1,13 +1,13 @@
 # Stock screens
 
-Updated 2026-11-29 14:48 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-29 14:50 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
 - [**Peter Lynch**](LYNCH.md): 76 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 138 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
 - [**Greenblatt Magic Formula**](MAGIC.md): 30 picks. Greenblatt's top 30: high return on capital and a high earnings yield, ranked together.
 - [**Piotroski F-score**](PIOTROSKI.md): 25 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
 - [**Graham net-nets**](NETNETS.md): 4 picks. Graham's bargains: priced at two thirds of current assets minus all debts, or less.
-- [**Banks below tangible book**](BANKS.md): 6 picks. Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.
+- [**Banks below tangible book**](BANKS.md): 4 picks. Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.
 
 **A starting list for research, not advice.** Every screen here reads the numbers a company reports; none can tell you whether its products will still sell in five years. Passing several screens means the numbers agree from several angles, which is worth a closer look, and worth asking why the market disagrees.
 
@@ -38,7 +38,6 @@ Companies on two or more of the six pick lists, most first. P/TBV (price to tang
 | [AX](https://finance.yahoo.com/quote/AX) | Axos Financial Inc. | Lynch, Buffett | 4.9B | 9.7 | 0.58 | 16% |  |  |  | 1.64 | sold $6.7M | Finance |  |
 | [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | Lynch, Buffett | 4.4B | 20.3 | 0.42 | 16% |  |  |  |  | 1 bought $0K | Finance | slowing, growth > sales |
 | [UNTY](https://finance.yahoo.com/quote/UNTY) | Unity Bancorp Inc. | Lynch, Buffett | 572.7M | 9.3 | 0.63 | 16% |  |  |  | 1.48 | sold $1.8M | Finance |  |
-| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne Inc. | Lynch, Bank | 303.2M | 5.2 | 0.22 | 16% |  |  |  | 0.79 | 8 bought $547K | Finance |  |
 | [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | Lynch, Buffett | 244.0B | 16.5 | 0.73 | 31% | 3.2% | 6/8 | 7.8 |  | sold $18.5M | Consumer Discretionary | growth > sales |
 | [PRI](https://finance.yahoo.com/quote/PRI) | Primerica Inc. | Lynch, Buffett | 9.0B | 11.2 | 0.79 | 31% |  |  |  |  | sold $315K | Finance |  |
 | [HLNE](https://finance.yahoo.com/quote/HLNE) | Hamilton Lane Incorporated | Lynch, Buffett | 4.8B | 16.8 | 0.82 | 31% |  |  |  |  | 6 bought $19.5M | Finance |  |
@@ -136,14 +135,12 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 
 | Ticker | Company | Mkt cap | P/E | P/TBV | Z | Flags |
 |---|---|---|---|---|---|---|
-| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne Inc. | 303.2M | 5.2 | 0.79 |  |  |
 | [OPBK](https://finance.yahoo.com/quote/OPBK) | OP Bancorp | 209.7M | 7.0 | 0.87 |  | slowing |
-| [WAFD](https://finance.yahoo.com/quote/WAFD) | WaFd Inc. | 2.0B | 7.8 | 0.89 |  | slowing |
 | [RBB](https://finance.yahoo.com/quote/RBB) | RBB Bancorp | 414.6M | 9.4 | 0.90 |  | slowing |
 | [FINW](https://finance.yahoo.com/quote/FINW) | FinWise Bancorp | 191.3M | 10.2 | 0.92 |  |  |
 | [WSBF](https://finance.yahoo.com/quote/WSBF) | Waterstone Financial Inc. | 327.9M | 11.6 | 0.95 |  |  |
 
-[All 6 →](BANKS.md)
+[All 4 →](BANKS.md)
 
 ## Pass both
 

@@ -26,12 +26,14 @@ def banks_page(allres, treasury, as_of=None):
         ("Tangible equity / assets", lambda r: fmt_pct(r["tce_ratio"], 1)),
         ("ROA", lambda r: fmt_pct(r["roa"], 2)),
         ("ROTCE", lambda r: fmt_pct(r["rotce"], 1)),
+        ("NPA / assets", lambda r: fmt_pct(r["npa_ratio"], 2)),
+        ("Texas ratio", lambda r: fmt_pct(r["texas"])),
         ("P/E", lambda r: _num(r["pe"])),
         ("Yield", lambda r: fmt_pct(r["yield"], 1)),
         ("Insiders", insiders.label),
         ("Flags", lambda r: ", ".join(r["flags"])),
     ]
-    out_cols = cols[:8] + [("Left out because", banks.problem)]
+    out_cols = cols[:10] + [("Left out because", banks.problem)]
     n_banks = sum(1 for r in allres if r.get("bank") and r["mcap"] >= banks.BANK_MIN_MCAP)
     median = sorted(r["p_tbv"] for r in pool)[len(pool) // 2] if pool else None
     parts = _head("Banks below tangible book", allres, treasury, as_of, len(picks),
@@ -43,7 +45,8 @@ def banks_page(allres, treasury, as_of=None):
                   f"{median:.2f}× tangible book.", ""]
     parts += [
         _section("Picks", "Price at or below tangible book, tangible equity at least 7% of tangible assets, return on "
-                 "assets 0.8%+ over the last twelve months, no loss in the last 4–6 years, P/E 15 or less.",
+                 "assets 0.8%+ over the last twelve months, non-performing assets at most 2% of assets, Texas ratio "
+                 "at most 50%, no loss in the last 4–6 years, P/E 15 or less.",
                  picks, cols),
         _section("Close", "Pass the same checks at 1.0–1.25× tangible book.", near, cols, 25),
         _section("Below tangible book, left out", "Cheap against tangible book but failing one of the checks. Thin "
@@ -63,8 +66,13 @@ Banks are companies Nasdaq lists under Major Banks, Savings Institutions, Banks 
 | Tangible equity / assets | Tangible book ÷ (total assets − goodwill − intangibles). Lynch wanted equity at least 5.5% of assets and liked 7%+; this uses the stricter tangible version at 7% |
 | ROA | Net income over the last twelve months ÷ total assets. Around 1% is a good bank |
 | ROTCE | Net income ÷ tangible book: return on tangible common equity |
+| NPA / assets | Non-performing assets ÷ total assets. Non-performing = loans no longer accruing interest + loans 90+ days past due and still accruing + foreclosed real estate, at the latest quarter. Under 1% is clean; over 2% is trouble |
+| Texas ratio | Non-performing assets ÷ (tangible equity + loan-loss allowance). Under 25% is comfortable, over 50% worrying, near 100% dangerous |
 | Yield | Common dividends paid last fiscal year ÷ market value |
 
-Not checked, and the most important for a bank: non-performing loans, loan losses, commercial real estate and
-construction exposure, and unrealised losses on securities held to maturity. All are in the 10-Q.
+Bad-loan figures come from the totals banks tag in their filings. Non-accrual loans must be reported for a pick; loans
+90+ days past due and foreclosed property count as zero when a bank doesn't report a total (often because it's zero,
+sometimes because it's reported only by loan type, which this can't add up). Still not checked, and worth reading in
+the 10-Q: commercial real estate and construction exposure, loans recently restructured for borrowers in trouble, and
+unrealised losses on securities held to maturity.
 """

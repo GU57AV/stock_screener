@@ -137,6 +137,18 @@ def load_fundamentals(log=print, as_of=None):
                         for p in recent5]
     f["intangibles_all"] = [merged(["IntangibleAssetsNetIncludingGoodwill", "GoodwillAndIntangibleAssetsNet"], p)
                             for p in recent5]
+    # Bad loans (the bank screen): non-accrual loans, loans 90+ days past due still accruing, foreclosed real estate,
+    # and the loan-loss allowance. Two tag generations each: the "ExcludingAccruedInterest" names came with the
+    # 2020 credit-loss accounting standard (CECL).
+    f["nonaccrual"] = [merged(["FinancingReceivableExcludingAccruedInterestNonaccrual",
+                               "FinancingReceivableRecordedInvestmentNonaccrualStatus"], p) for p in recent5]
+    f["past_due_90"] = [merged(["FinancingReceivableExcludingAccruedInterest90DaysOrMorePastDueStillAccruing",
+                                "FinancingReceivableRecordedInvestment90DaysPastDueAndStillAccruing"], p)
+                        for p in recent5]
+    f["foreclosed"] = [merged(["OtherRealEstateAndForeclosedAssets", "RealEstateAcquiredThroughForeclosure",
+                               "OtherRealEstate", "ForeclosedAssets"], p) for p in recent5]
+    f["loan_allowance"] = [merged(["FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest",
+                                   "FinancingReceivableAllowanceForCreditLosses"], p) for p in recent5]
     f["preferred"] = [merged(["PreferredStockValue", "PreferredStockValueOutstanding",
                               "PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount"], p) for p in inst]
     # Preferred dividends paid: a sign of preferred stock even where its balance isn't reported as a figure.
