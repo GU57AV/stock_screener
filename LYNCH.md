@@ -1,6 +1,6 @@
 # Peter Lynch-style stock screen
 
-Updated 2026-11-29 14:50 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened, 19 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
+Updated 2026-11-29 15:03 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened, 19 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · [Stalwarts](#stalwarts) · [Slow growers](#slow-growers) · [Asset plays](#asset-plays) · [Turnarounds](#turnarounds) · [Insider buying](#insider-buying) · [Cyclicals](#cyclicals) · [How it works](#how-it-works)
 

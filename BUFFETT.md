@@ -1,6 +1,6 @@
 # Buffett-Munger-style stock screen
 
-Updated 2026-11-29 14:50 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 138 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
+Updated 2026-11-29 15:03 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 138 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Cyclicals that pass](#cyclicals-that-pass) · [Wonderful, not cheap](#wonderful-not-cheap) · [How it works](#how-it-works)
 
