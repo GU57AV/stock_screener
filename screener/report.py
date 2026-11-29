@@ -2,7 +2,7 @@
 import csv
 import datetime as dt
 
-from . import buffett
+from . import buffett, insiders
 from .screen import MIN_MCAP, fmt_pct, is_pick
 
 CSV_FIELDS = ["ticker", "name", "category", "score", "pick", "mcap", "price", "pe", "peg", "div_adj", "growth",
@@ -10,7 +10,8 @@ CSV_FIELDS = ["ticker", "name", "category", "score", "pick", "mcap", "price", "p
               "inventory_growth", "earnings", "ttm_end", "fiscal_year", "sector", "industry", "flags",
               "bm_score", "bm_pick", "roe_avg", "roe_min", "roc", "fcf_conversion", "capex_ratio", "debt_years",
               "gross_margin", "margin_range", "owner_earnings", "oe_yield", "down_years",
-              "mf_rank", "mf_ey", "mf_roc", "f_score", "f_tests", "ncav", "price_to_ncav", "z", "cik"]
+              "mf_rank", "mf_ey", "mf_roc", "f_score", "f_tests", "ncav", "price_to_ncav", "z",
+              "ins_buyers", "ins_buy", "ins_sell", "cik"]
 
 
 def _money(x):
@@ -48,6 +49,7 @@ COLUMNS = [
     ("Debt/Eq", lambda r: "" if r["financial"] else (_num(r["de"], 2) if r["debt_known"] else "0?")),
     ("Net cash", lambda r: fmt_pct(r["net_cash_pct"])),
     ("Z", lambda r: _num(r.get("z"))),
+    ("Insiders", lambda r: insiders.label(r)),
     ("Flags", lambda r: ", ".join(r["flags"])),
 ]
 
@@ -84,7 +86,7 @@ def page(results, as_of=None):
         "",
         "Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · "
         "[Stalwarts](#stalwarts) · [Slow growers](#slow-growers) · [Asset plays](#asset-plays) · [Turnarounds](#turnarounds) · "
-        "[Cyclicals](#cyclicals) · [How it works](#how-it-works)",
+        "[Insider buying](#insider-buying) · [Cyclicals](#cyclicals) · [How it works](#how-it-works)",
         "",
         section("Picks",
                 "PEG ≤ 1, earnings growth 10–50% a year, profitable in each of the last 4–6 years, debt under half of "
@@ -111,6 +113,15 @@ def page(results, as_of=None):
         section("Turnarounds", "Lost money in one of the last two fiscal years, profitable over the last twelve months. "
                 "Check the balance sheet: survival comes first.", cat("turnaround"), 15,
                 lambda r: (r["de"] if r["de"] is not None else 9, r["pe"])),
+        section("Insider buying", "Profitable companies where two or more officers or directors bought shares "
+                "on the open market in the last four published quarters of Form 4 filings. Lynch: insiders sell "
+                "for many reasons but buy for one. Ranked by how many insiders bought, then by purchases as a share "
+                "of market value; not a pick list "
+                "on its own, but worth knowing about anything on the lists above.",
+                [r for r in results if r.get("ins_buyers", 0) >= 2 and r["pe"] and not r["reit"]], 25,
+                lambda r: (-r["ins_buyers"], -(r["ins_buy"] / r["mcap"])),
+                [("Bought", lambda r: f"${insiders._m(r['ins_buy'])}"),
+                 ("Bought / mkt cap", lambda r: fmt_pct(r["ins_buy"] / r["mcap"], 2))]),
         section("Cyclicals", "Autos, steel, chemicals, energy, airlines, homebuilders, chips and similar. A low P/E here "
                 "often means earnings are at their peak; Lynch bought cyclicals when P/Es were high and earnings "
                 "depressed. Shown by PEG for reference, never picked.",
@@ -134,6 +145,7 @@ screener's prices and market values. Figures are company-wide dollars, never per
 | Yield | Common dividends paid last fiscal year ÷ market value |
 | Debt/Eq | Long-term debt ÷ shareholders' equity at the latest quarter. "0?" = no debt figure reported. Blank for financials |
 | Z | Altman Z-score, bankruptcy risk: under 1.81 distress, 1.81–2.99 grey zone, over 2.99 safe. Blank for financials |
+| Insiders | Officers and directors who bought shares on the open market in the last four published quarters of Form 4 filings, and how much they spent ("3 bought $1.2M"). If none bought, total open-market sales ("sold $5M"), leaving out sales under pre-arranged 10b5-1 plans. Grants, option exercises and large outside holders are ignored |
 | Net cash | (Cash + short-term investments − long-term debt) ÷ market value. Blank for financials |
 | Score | 0–100: (G+Y)/PE 30, growth in the 15–30% sweet spot 15, low debt 15 (financials get the 15), net cash 10, profitable every year 10, buybacks 5, inventories in line 5; minus points for the red flags |
 

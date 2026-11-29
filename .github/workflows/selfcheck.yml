@@ -38,7 +38,7 @@ jobs:
 
       - name: Self-check
         env:
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'stock_screener research@example.com' }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT || 'stock_screener research@example.com' }}
         run: |
           python -m screener.selfcheck
           sed -n '/^## Backtest/,/^By date/p' SELFCHECK.md >> "$GITHUB_STEP_SUMMARY"

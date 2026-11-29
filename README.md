@@ -1,6 +1,6 @@
 # Stock screens
 
-Updated 2026-11-29 13:51 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-29 14:17 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
 - [**Peter Lynch**](LYNCH.md): 76 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 138 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
@@ -18,34 +18,34 @@ Jump to: [Most screens](#most-screens) · [Top 10 of each screen](#top-10-of-eac
 
 Companies on two or more of the five pick lists, most first.
 
-| Ticker | Company | Passes | Mkt cap | P/E | PEG | ROE 5y | Owner yield | F | Z | Sector | Flags |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| [DECK](https://finance.yahoo.com/quote/DECK) | Deckers Outdoor Corporation | Lynch, Buffett, Magic | 11.4B | 10.8 | 0.50 | 35% | 8.7% | 5/9 | 7.9 | Consumer Discretionary |  |
-| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | Lynch, Buffett, Magic | 11.3B | 8.0 | 0.38 | 35% | 12.2% | 6/9 | 5.0 | Consumer Discretionary |  |
-| [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market Inc. | Lynch, Buffett, Magic | 4.9B | 9.9 | 0.78 | 28% | 7.6% | 8/9 | 3.7 | Consumer Staples |  |
-| [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | Lynch, Buffett, Magic | 71.7B | 14.9 | 0.86 | 17% | 9.1% | 6/8 | 4.5 | Technology |  |
-| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | Lynch, Buffett | 3.4B | 10.0 | 0.48 | 17% | 11.3% | 6/9 | 5.1 | Real Estate | growth > sales |
-| [TBBK](https://finance.yahoo.com/quote/TBBK) | The Bancorp Inc | Lynch, Buffett | 1.9B | 7.7 | 0.38 | 24% |  |  |  | Finance |  |
-| [ACGL](https://finance.yahoo.com/quote/ACGL) | Arch Capital Group Ltd. | Lynch, Buffett | 35.9B | 8.2 | 0.32 | 18% |  |  |  | Finance |  |
-| [HIG](https://finance.yahoo.com/quote/HIG) | The Hartford Insurance Grou… | Lynch, Buffett | 37.4B | 8.1 | 0.47 | 16% |  |  |  | Finance |  |
-| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | Lynch, Buffett | 8.0B | 14.3 | 0.65 | 24% | 5.0% | 7/9 | 4.1 | Industrials | slowing, growth > sales |
-| [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | Lynch, Buffett | 25.2B | 20.4 | 0.97 | 16% | 3.8% | 8/9 | 23.3 | Health Care |  |
-| [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | Buffett, Magic | 2.2B | 13.0 | 0.44 | 27% | 6.9% | 5/9 | 4.1 | Consumer Discretionary | inventory > sales |
-| [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | Lynch, Buffett | 9.4B | 17.8 | 0.44 | 25% |  |  |  | Finance |  |
-| [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | Lynch, Buffett | 5.4B | 12.2 | 0.45 | 16% |  |  |  | Finance | slowing |
-| [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp Inc. | Lynch, Buffett | 516.1M | 10.4 | 0.53 | 15% |  |  |  | Finance | slowing |
-| [AX](https://finance.yahoo.com/quote/AX) | Axos Financial Inc. | Lynch, Buffett | 4.9B | 9.7 | 0.58 | 16% |  |  |  | Finance |  |
-| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | Lynch, Buffett | 4.4B | 20.3 | 0.42 | 16% |  |  |  | Finance | slowing, growth > sales |
-| [UNTY](https://finance.yahoo.com/quote/UNTY) | Unity Bancorp Inc. | Lynch, Buffett | 572.7M | 9.3 | 0.63 | 16% |  |  |  | Finance |  |
-| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | Lynch, Buffett | 244.0B | 16.5 | 0.73 | 31% | 3.2% | 6/8 | 7.8 | Consumer Discretionary | growth > sales |
-| [PRI](https://finance.yahoo.com/quote/PRI) | Primerica Inc. | Lynch, Buffett | 9.0B | 11.2 | 0.79 | 31% |  |  |  | Finance |  |
-| [HLNE](https://finance.yahoo.com/quote/HLNE) | Hamilton Lane Incorporated | Lynch, Buffett | 4.8B | 16.8 | 0.82 | 31% |  |  |  | Finance |  |
-| [JPM](https://finance.yahoo.com/quote/JPM) | JP Morgan Chase & Co. | Lynch, Buffett | 841.4B | 12.8 | 0.89 | 15% |  |  |  | Finance |  |
-| [BKE](https://finance.yahoo.com/quote/BKE) | Buckle Inc. (The) | Buffett, Magic | 2.2B | 10.2 |  | 60% | 9.2% | 8/9 | 4.8 | Consumer Discretionary | slowing |
-| [ADBE](https://finance.yahoo.com/quote/ADBE) | Adobe Inc. | Buffett, Magic | 90.6B | 12.4 | 1.98 | 40% | 9.1% | 7/9 | 7.0 | Technology |  |
-| [ACN](https://finance.yahoo.com/quote/ACN) | Accenture plc | Buffett, Magic | 160.8B | 19.2 | 2.83 | 27% | 6.4% | 5/8 | 4.4 | Consumer Discretionary |  |
-| [BKNG](https://finance.yahoo.com/quote/BKNG) | Booking Holdings Inc. | Buffett, Magic | 111.2B | 15.5 | 0.74 | 70%ᶜ | 7.2% | 5/8 | 6.1 | Consumer Discretionary | negative equity, slowing |
-| [MO](https://finance.yahoo.com/quote/MO) | Altria Group Inc. | Buffett, Magic | 126.8B | 15.6 | 2.43 | 34%ᶜ | 7.0% | 7/9 | 5.1 | Health Care | negative equity |
+| Ticker | Company | Passes | Mkt cap | P/E | PEG | ROE 5y | Owner yield | F | Z | Insiders | Sector | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [DECK](https://finance.yahoo.com/quote/DECK) | Deckers Outdoor Corporation | Lynch, Buffett, Magic | 11.4B | 10.8 | 0.50 | 35% | 8.7% | 5/9 | 7.9 | sold $1.0M | Consumer Discretionary |  |
+| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | Lynch, Buffett, Magic | 11.3B | 8.0 | 0.38 | 35% | 12.2% | 6/9 | 5.0 | 2 bought $2.0M | Consumer Discretionary |  |
+| [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market Inc. | Lynch, Buffett, Magic | 4.9B | 9.9 | 0.78 | 28% | 7.6% | 8/9 | 3.7 | 2 bought $440K | Consumer Staples |  |
+| [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | Lynch, Buffett, Magic | 71.7B | 14.9 | 0.86 | 17% | 9.1% | 6/8 | 4.5 | 1 bought $542K | Technology |  |
+| [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | Lynch, Buffett | 3.4B | 10.0 | 0.48 | 17% | 11.3% | 6/9 | 5.1 |  | Real Estate | growth > sales |
+| [TBBK](https://finance.yahoo.com/quote/TBBK) | The Bancorp Inc | Lynch, Buffett | 1.9B | 7.7 | 0.38 | 24% |  |  |  | 3 bought $1.3M | Finance |  |
+| [ACGL](https://finance.yahoo.com/quote/ACGL) | Arch Capital Group Ltd. | Lynch, Buffett | 35.9B | 8.2 | 0.32 | 18% |  |  |  | 1 bought $499K | Finance |  |
+| [HIG](https://finance.yahoo.com/quote/HIG) | The Hartford Insurance Grou… | Lynch, Buffett | 37.4B | 8.1 | 0.47 | 16% |  |  |  | sold $7.5M | Finance |  |
+| [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | Lynch, Buffett | 8.0B | 14.3 | 0.65 | 24% | 5.0% | 7/9 | 4.1 | sold $3.2M | Industrials | slowing, growth > sales |
+| [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | Lynch, Buffett | 25.2B | 20.4 | 0.97 | 16% | 3.8% | 8/9 | 23.3 | 1 bought $864K | Health Care |  |
+| [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | Buffett, Magic | 2.2B | 13.0 | 0.44 | 27% | 6.9% | 5/9 | 4.1 | sold $11.3M | Consumer Discretionary | inventory > sales |
+| [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | Lynch, Buffett | 9.4B | 17.8 | 0.44 | 25% |  |  |  | 2 bought $1.1M | Finance |  |
+| [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | Lynch, Buffett | 5.4B | 12.2 | 0.45 | 16% |  |  |  | 1 bought $151K | Finance | slowing |
+| [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp Inc. | Lynch, Buffett | 516.1M | 10.4 | 0.53 | 15% |  |  |  | 1 bought $46K | Finance | slowing |
+| [AX](https://finance.yahoo.com/quote/AX) | Axos Financial Inc. | Lynch, Buffett | 4.9B | 9.7 | 0.58 | 16% |  |  |  | sold $6.7M | Finance |  |
+| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | Lynch, Buffett | 4.4B | 20.3 | 0.42 | 16% |  |  |  | 1 bought $0K | Finance | slowing, growth > sales |
+| [UNTY](https://finance.yahoo.com/quote/UNTY) | Unity Bancorp Inc. | Lynch, Buffett | 572.7M | 9.3 | 0.63 | 16% |  |  |  | sold $1.8M | Finance |  |
+| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | Lynch, Buffett | 244.0B | 16.5 | 0.73 | 31% | 3.2% | 6/8 | 7.8 | sold $18.5M | Consumer Discretionary | growth > sales |
+| [PRI](https://finance.yahoo.com/quote/PRI) | Primerica Inc. | Lynch, Buffett | 9.0B | 11.2 | 0.79 | 31% |  |  |  | sold $315K | Finance |  |
+| [HLNE](https://finance.yahoo.com/quote/HLNE) | Hamilton Lane Incorporated | Lynch, Buffett | 4.8B | 16.8 | 0.82 | 31% |  |  |  | 6 bought $19.5M | Finance |  |
+| [JPM](https://finance.yahoo.com/quote/JPM) | JP Morgan Chase & Co. | Lynch, Buffett | 841.4B | 12.8 | 0.89 | 15% |  |  |  |  | Finance |  |
+| [BKE](https://finance.yahoo.com/quote/BKE) | Buckle Inc. (The) | Buffett, Magic | 2.2B | 10.2 |  | 60% | 9.2% | 8/9 | 4.8 | sold $6.6M | Consumer Discretionary | slowing |
+| [ADBE](https://finance.yahoo.com/quote/ADBE) | Adobe Inc. | Buffett, Magic | 90.6B | 12.4 | 1.98 | 40% | 9.1% | 7/9 | 7.0 | 1 bought $1.9M | Technology |  |
+| [ACN](https://finance.yahoo.com/quote/ACN) | Accenture plc | Buffett, Magic | 160.8B | 19.2 | 2.83 | 27% | 6.4% | 5/8 | 4.4 | sold $12K | Consumer Discretionary |  |
+| [BKNG](https://finance.yahoo.com/quote/BKNG) | Booking Holdings Inc. | Buffett, Magic | 111.2B | 15.5 | 0.74 | 70%ᶜ | 7.2% | 5/8 | 6.1 | sold $1.0M | Consumer Discretionary | negative equity, slowing |
+| [MO](https://finance.yahoo.com/quote/MO) | Altria Group Inc. | Buffett, Magic | 126.8B | 15.6 | 2.43 | 34%ᶜ | 7.0% | 7/9 | 5.1 | 1 bought $101K | Health Care | negative equity |
 
 ## Top 10 of each screen
 

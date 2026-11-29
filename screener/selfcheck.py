@@ -118,7 +118,7 @@ def run_backtest(market, hist, log):
         assert latest_end <= d, f"backtest {d} sees a fiscal year ending {latest_end}"
         treasury = data.treasury_10y(log, as_of=d)
         mkt = market_as_of(market, hist, d)
-        allres, results, cutoff = compute(mkt, f, treasury)
+        allres, results, cutoff = compute(mkt, f, treasury, as_of=d)
         for r in allres:
             r["fwd"] = forward(hist, r["ticker"], d)
         allres = [r for r in allres if r["fwd"] is not None]
@@ -259,6 +259,8 @@ def page(periods, live, coverage):
              ["1–30", "31–100", "101–300", "301–1000", "1001+"], lambda r: True),
             ("PEG (Lynch)", "peg", [0, 0.5, 1, 1.5, 2.5, 999], ["under 0.5", "0.5–1", "1–1.5", "1.5–2.5", "2.5+"],
              lambda r: True),
+            ("Officers and directors buying on the open market, last 12 months", "ins_buyers", [0, 1, 2, 3, 999],
+             ["none", "1 insider", "2 insiders", "3 or more"], lambda r: True),
             ("Altman Z (non-financials)", "z", [-999, 1.81, 2.99, 999], ["distress (<1.81)", "grey", "safe (>2.99)"],
              lambda r: True),
         ]

@@ -79,3 +79,47 @@ def _write(path, doc):
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(doc, f)
     os.replace(tmp, path)
+
+
+def get_bytes(url, max_age_hours=20.0, sec=False, retries=4):
+    """GET a binary file (a ZIP), cached on disk like get_json. 404 raises NotFound (cached for max_age_hours)."""
+    global _last_sec_call
+    path = os.path.join(CACHE_DIR, hashlib.sha1(url.encode()).hexdigest() + ".bin")
+    missing = path + ".404"
+    for p in (path, missing):
+        if os.path.exists(p) and time.time() - os.path.getmtime(p) < max_age_hours * 3600:
+            if p == missing:
+                raise NotFound(url)
+            with open(path, "rb") as fh:
+                return fh.read()
+    headers = {"User-Agent": SEC_UA if sec else BROWSER_UA}
+    delay = 2.0
+    for attempt in range(retries + 1):
+        if sec:
+            wait = 0.15 - (time.time() - _last_sec_call)
+            if wait > 0:
+                time.sleep(wait)
+            _last_sec_call = time.time()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=120) as resp:
+                raw = resp.read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                os.makedirs(CACHE_DIR, exist_ok=True)
+                open(missing, "w").close()
+                raise NotFound(url) from None
+            if attempt == retries or e.code not in (403, 429, 500, 502, 503, 504):
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == retries:
+                raise
+        time.sleep(delay)
+        delay *= 2
+    os.makedirs(CACHE_DIR, exist_ok=True)
+    with open(path + ".tmp", "wb") as fh:
+        fh.write(raw)
+    os.replace(path + ".tmp", path)
+    if os.path.exists(missing):
+        os.remove(missing)
+    return raw

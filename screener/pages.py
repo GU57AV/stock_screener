@@ -1,7 +1,7 @@
 """The Buffett-Munger page (BUFFETT.md) and the overview with companies that do well on both screens (README.md)."""
 import datetime as dt
 
-from . import buffett, quant, screen
+from . import buffett, insiders, quant, screen
 from .report import _link, _money, _name, _num, fmt_pct
 from .screen import MIN_MCAP
 
@@ -155,6 +155,7 @@ MULTI_COLS = [
     ("Owner yield", lambda r: "" if r["financial"] else fmt_pct(r["oe_yield"], 1)),
     ("F", lambda r: "" if r["f_score"] is None else f"{r['f_score']}/{r['f_tests']}"),
     ("Z", lambda r: _num(r["z"])),
+    ("Insiders", lambda r: insiders.label(r)),
     ("Sector", lambda r: r["sector"] or ""),
     ("Flags", lambda r: ", ".join(r["flags"])),
 ]

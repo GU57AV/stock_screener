@@ -6,10 +6,10 @@ import argparse
 import os
 import sys
 
-from . import buffett, data, pages, quant, quant_pages, report, screen, selfcheck
+from . import buffett, data, insiders, pages, quant, quant_pages, report, screen, selfcheck
 
 
-def compute(market, f, treasury):
+def compute(market, f, treasury, as_of=None, log=lambda m: None):
     """Run every screen. Returns (all companies down to $20M, those over $250M, Piotroski's book/price cutoff)."""
     # Everything down to $20M for the net-nets; the other screens use companies over $250M.
     allres = screen.run(market, f, min_mcap=quant.NETNET_MIN_MCAP)
@@ -17,6 +17,7 @@ def compute(market, f, treasury):
         buffett.analyze(r, f, treasury[0])
         quant.analyze(r, f)
     quant.add_headquarters(allres)
+    insiders.add(allres, as_of, log)
     results = [r for r in allres if r["mcap"] >= screen.MIN_MCAP]
     quant.rank_magic(results)
     for r in allres:
@@ -37,7 +38,7 @@ def main(argv=None):
     market = data.load_market(log)
     f = data.load_fundamentals(log)
     treasury = data.treasury_10y(log)
-    allres, results, cutoff = compute(market, f, treasury)
+    allres, results, cutoff = compute(market, f, treasury, log=log)
 
     counts = {short: sum(test(r) for r in allres) for short, _, _, test in pages.screens(cutoff)}
     log(f"screened {len(results)} companies (+{len(allres) - len(results)} smaller for net-nets); "

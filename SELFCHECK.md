@@ -1,6 +1,6 @@
 # Self-check: how the screens have done
 
-Updated 2026-11-29 13:49 UTC. Back to the [overview](README.md). Past results, measured with known biases (below), say little about the future; use this to find which rules help and which don't, not to predict returns.
+Updated 2026-11-29 14:20 UTC. Back to the [overview](README.md). Past results, measured with known biases (below), say little about the future; use this to find which rules help and which don't, not to predict returns.
 
 ## Backtest
 
@@ -80,6 +80,15 @@ Average and median excess return by score, all dates pooled. A score that works 
 | 1–1.5 | 1197 | +3.4% | +0.6% |
 | 1.5–2.5 | 1425 | +1.7% | +0.1% |
 | 2.5+ | 3049 | +2.0% | +0.8% |
+
+**Officers and directors buying on the open market, last 12 months**
+
+| Bucket | Stock-dates | Avg excess | Median excess |
+|---|---|---|---|
+| none | 15318 | -1.1% | -6.1% |
+| 1 insider | 4715 | +1.7% | -2.8% |
+| 2 insiders | 2182 | +3.8% | -2.1% |
+| 3 or more | 3246 | +0.3% | -3.5% |
 
 **Altman Z (non-financials)**
 

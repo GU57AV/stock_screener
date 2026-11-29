@@ -3,8 +3,8 @@
 # Nasdaq's screener has closing prices by about 5 pm Eastern. 22:17 UTC is 5:17 pm EST / 6:17 pm EDT; it's set off
 # the top of the hour because GitHub delays or drops scheduled runs at :00 when it is busy.
 #
-# SEC asks for a User-Agent that identifies the caller. Set a repository variable SEC_USER_AGENT
-# (Settings > Secrets and variables > Actions > Variables), e.g. "stock_screener you@example.com".
+# SEC asks for a User-Agent that identifies the caller. It's the repository secret SEC_USER_AGENT (a secret, not a
+# variable, so the address is masked in the public run logs), e.g. "stock_screener you@example.com".
 name: Daily screen
 
 on:
@@ -39,7 +39,7 @@ jobs:
 
       - name: Run the screens
         env:
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'stock_screener research@example.com' }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT || 'stock_screener research@example.com' }}
         run: |
           python -m screener --csv screen.csv
           sed -n '/^## Most screens/,/^## Pass both/p' README.md >> "$GITHUB_STEP_SUMMARY"
