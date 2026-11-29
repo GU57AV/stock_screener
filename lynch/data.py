@@ -1,0 +1,138 @@
+"""Load fundamentals from SEC XBRL "frames" and prices from the Nasdaq stock screener.
+
+A frame is one reported value per company for one calendar period (CY2025 = a fiscal year that mostly falls in 2025,
+CY2026Q3 = a quarter, CY2026Q3I = a balance-sheet date). About 60 frame requests cover every US-GAAP filer, so there is
+no per-company crawling. Foreign companies that file under IFRS don't appear and drop out of the screen.
+
+Everything is in dollars (net income, market cap, dividends paid), never per share, so stock splits can't distort it.
+"""
+import datetime as dt
+
+from .fetch import NotFound, get_json
+
+FRAME_URL = "https://data.sec.gov/api/xbrl/frames/us-gaap/{tag}/USD/{period}.json"
+TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
+NASDAQ_URL = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true"
+
+# First tag that has a value wins, per company and period.
+NET_INCOME = ["NetIncomeLoss", "NetIncomeLossAvailableToCommonStockholdersBasic", "ProfitLoss"]
+REVENUE = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
+           "RevenueFromContractWithCustomerIncludingAssessedTax"]
+DIVIDENDS = ["PaymentsOfDividendsCommonStock", "PaymentsOfDividends"]
+BUYBACKS = ["PaymentsForRepurchaseOfCommonStock"]
+EQUITY = ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
+LT_DEBT = ["LongTermDebtNoncurrent", "LongTermDebtAndCapitalLeaseObligations", "LongTermDebt",
+           "LongTermNotesPayable", "ConvertibleNotesPayable"]
+CASH = ["CashAndCashEquivalentsAtCarryingValue",
+        "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
+ST_INVEST = ["ShortTermInvestments", "MarketableSecuritiesCurrent", "AvailableForSaleSecuritiesDebtSecuritiesCurrent"]
+INVENTORY = ["InventoryNet"]
+
+
+def _parse_date(s):
+    return dt.date.fromisoformat(s)
+
+
+def frame(tag, period):
+    """{cik: {"val", "start", "end"}} for one tag and period; {} if SEC has no such frame (yet)."""
+    this_year = dt.date.today().year
+    year = int(period[2:6])
+    # Frames for periods two or more years back hardly change; keep them a month.
+    max_age = 24 * 30 if year <= this_year - 2 else 20
+    try:
+        doc = get_json(FRAME_URL.format(tag=tag, period=period), max_age_hours=max_age, sec=True)
+    except NotFound:
+        return {}
+    out = {}
+    for d in doc.get("data", []):
+        out[d["cik"]] = {
+            "val": d["val"],
+            "start": _parse_date(d["start"]) if d.get("start") else None,
+            "end": _parse_date(d["end"]),
+        }
+    return out
+
+
+def merged(tags, period):
+    out = {}
+    for tag in tags:
+        for cik, v in frame(tag, period).items():
+            out.setdefault(cik, v)
+    return out
+
+
+def periods(today=None):
+    """The calendar years and quarters to ask for, given today's date."""
+    today = today or dt.date.today()
+    # By April nearly every calendar-year company has filed last year's 10-K.
+    latest = today.year - 1 if today.month >= 4 else today.year - 2
+    years = list(range(latest - 5, latest + 2))  # +1 catches fiscal years that already ended this year
+    quarters = []
+    y, q = latest, 1
+    while True:
+        q_end = dt.date(y, 3 * q, 1) + dt.timedelta(days=31)
+        q_end = q_end.replace(day=1) - dt.timedelta(days=1)
+        if (today - q_end).days < 25:  # nothing filed yet
+            break
+        quarters.append((y, q))
+        y, q = (y + 1, 1) if q == 4 else (y, q + 1)
+    return latest, years, quarters
+
+
+def load_fundamentals(log=print):
+    latest, years, quarters = periods()
+    log(f"SEC frames: years {years[0]}-{years[-1]}, quarters {quarters[0]}..{quarters[-1]}")
+    f = {"latest_year": latest}
+    f["ni_annual"] = {y: merged(NET_INCOME, f"CY{y}") for y in years}
+    f["ni_quarter"] = {yq: merged(NET_INCOME, f"CY{yq[0]}Q{yq[1]}") for yq in quarters}
+    f["revenue"] = {y: merged(REVENUE, f"CY{y}") for y in years[-3:]}
+    f["dividends"] = {y: merged(DIVIDENDS, f"CY{y}") for y in years[-3:]}
+    f["buybacks"] = {y: merged(BUYBACKS, f"CY{y}") for y in years[-3:]}
+    inst = [f"CY{y}Q{q}I" for y, q in quarters]
+    f["inventory"] = [merged(INVENTORY, p) for p in inst]
+    recent = inst[-3:]  # latest balance sheet: newest of the last three quarter-ends
+    f["equity"] = [merged(EQUITY, p) for p in recent]
+    f["debt"] = [merged(LT_DEBT, p) for p in recent]
+    f["cash"] = [merged(CASH, p) for p in recent]
+    f["st_invest"] = [merged(ST_INVEST, p) for p in recent]
+    return f
+
+
+def load_market(log=print):
+    """One row per company: {cik: {ticker, name, price, mcap, sector, industry, volume}}."""
+    tick = get_json(TICKERS_URL, max_age_hours=20, sec=True)
+    cik_of = {}
+    for cik, name, ticker, exchange in tick["data"]:
+        if exchange in ("NYSE", "Nasdaq", "CBOE") and ticker:
+            cik_of[ticker.upper().replace(".", "-").replace("/", "-")] = cik
+
+    doc = get_json(NASDAQ_URL, max_age_hours=1)
+    rows = doc["data"]["rows"]
+    log(f"Nasdaq screener: {len(rows)} listings; SEC tickers: {len(cik_of)}")
+    best = {}
+    for r in rows:
+        sym = r["symbol"].strip().upper().replace("/", "-").replace(".", "-")
+        cik = cik_of.get(sym)
+        try:
+            mcap = float(r["marketCap"] or 0)
+            price = float(r["lastsale"].replace("$", "").replace(",", ""))
+            vol = int(r["volume"] or 0)
+        except (ValueError, AttributeError):
+            continue
+        if not cik or mcap <= 0:
+            continue
+        row = {"ticker": r["symbol"].strip(), "name": _clean_name(r["name"]), "price": price, "mcap": mcap,
+               "sector": r.get("sector") or "", "industry": r.get("industry") or "", "volume": vol, "cik": cik}
+        # Several share classes per company: keep the most traded one (market cap is company-wide either way).
+        if cik not in best or vol > best[cik]["volume"]:
+            best[cik] = row
+    return best
+
+
+def _clean_name(name):
+    for suffix in (" Class A Common Stock", " Class A Ordinary Shares", " Common Stock", " Ordinary Shares",
+                   " Common Shares", " Class A"):
+        i = name.find(suffix)
+        if i > 0:
+            name = name[:i]
+    return name.strip()

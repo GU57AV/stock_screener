@@ -1,0 +1,63 @@
+# Rerun the screen after each US trading day and commit README.md if it changed.
+#
+# Nasdaq's screener has closing prices by about 5 pm Eastern. 22:17 UTC is 5:17 pm EST / 6:17 pm EDT; it's set off
+# the top of the hour because GitHub delays or drops scheduled runs at :00 when it is busy.
+#
+# SEC asks for a User-Agent that identifies the caller. Set a repository variable SEC_USER_AGENT
+# (Settings > Secrets and variables > Actions > Variables), e.g. "lynch-screen you@example.com".
+name: Daily screen
+
+on:
+  schedule:
+    - cron: "17 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-screen
+  cancel-in-progress: false
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Older SEC frames barely change; reuse them between runs (the code refreshes them after a month).
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: sec-${{ github.run_id }}
+          restore-keys: sec-
+
+      - name: Run the screen
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'lynch-screen stock screener research@example.com' }}
+        run: |
+          python -m lynch --out README.md --csv screen.csv
+          sed -n '/^## Picks/,/^## Financials/p' README.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screen-csv
+          path: screen.csv
+          retention-days: 90
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Daily screen $(date -u +%Y-%m-%d)"
+            git push
+          fi
