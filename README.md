@@ -1,19 +1,19 @@
 # Stock screens
 
-Updated 2026-11-29 15:03 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-29 23:03 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
 - [**Peter Lynch**](LYNCH.md): 76 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 138 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
 - [**Greenblatt Magic Formula**](MAGIC.md): 30 picks. Greenblatt's top 30: high return on capital and a high earnings yield, ranked together.
 - [**Piotroski F-score**](PIOTROSKI.md): 25 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
 - [**Graham net-nets**](NETNETS.md): 4 picks. Graham's bargains: priced at two thirds of current assets minus all debts, or less.
-- [**Banks below tangible book**](BANKS.md): 4 picks. Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.
+- [**Banks below tangible book**](BANKS.md): 3 picks. Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.
 
 **A starting list for research, not advice.** Every screen here reads the numbers a company reports; none can tell you whether its products will still sell in five years. Passing several screens means the numbers agree from several angles, which is worth a closer look, and worth asking why the market disagrees.
 
 How have the screens done? See the [self-check](SELFCHECK.md): a backtest and a live record, updated weekly.
 
-Jump to: [Most screens](#most-screens) · [Top 10 of each screen](#top-10-of-each-screen) · [Lynch and Buffett-Munger](#pass-both) · [Altman Z-score](#altman-z-score)
+Jump to: [Most screens](#most-screens) · [Top 10 of each screen](#top-10-of-each-screen) · [Lynch and Buffett-Munger](#pass-both) · [Bank stress alerts](#bank-stress-alerts) · [Altman Z-score](#altman-z-score)
 
 ## Most screens
 
@@ -138,9 +138,8 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 | [OPBK](https://finance.yahoo.com/quote/OPBK) | OP Bancorp | 209.7M | 7.0 | 0.87 |  | slowing |
 | [RBB](https://finance.yahoo.com/quote/RBB) | RBB Bancorp | 414.6M | 9.4 | 0.90 |  | slowing |
 | [FINW](https://finance.yahoo.com/quote/FINW) | FinWise Bancorp | 191.3M | 10.2 | 0.92 |  |  |
-| [WSBF](https://finance.yahoo.com/quote/WSBF) | Waterstone Financial Inc. | 327.9M | 11.6 | 0.95 |  |  |
 
-[All 4 →](BANKS.md)
+[All 3 →](BANKS.md)
 
 ## Pass both
 
@@ -205,6 +204,23 @@ Score 50 or more on both of those screens without passing both. Usually one test
 | [GAIN](https://finance.yahoo.com/quote/GAIN) | Gladstone Investment Corpor… | 57 | 60 | 555.5M | 3.6 | 34% | 0.11 | 18% |  |  | Finance | earnings falling |
 | [NRIM](https://finance.yahoo.com/quote/NRIM) | Northrim BanCorp Inc | 57 | 58 | 515.0M | 9.2 | 14% | 0.64 | 15% |  |  | Finance |  |
 | [VRTS](https://finance.yahoo.com/quote/VRTS) | Virtus Investment Partners … | 56 | 70 | 720.3M | 6.7 | 8% | 0.79 | 19% |  |  | Finance | earnings falling |
+
+## Bank stress alerts
+
+FDIC-insured banks over $250M, listed or private, whose call report for 2026-09-30 shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, capital falling while losing money, or deposits running off. 41 today; the ten largest warnings below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). A new alert opens a GitHub issue on this repository.
+
+| Bank | Where | Owned by | Assets | NPA / assets | Texas ratio | CRE / capital | What changed |
+|---|---|---|---|---|---|---|---|
+| United Fidelity Bank, fsb | Evansville, IN | PEDCOR FINANCIAL LLC | 5.9B | 36.5% | 550% | 698% | bad loans 0.3% to 36.5% of assets; Texas ratio 2% to 550%; write-offs 0.0% to 14.3% of loans (annualised); losing 5.3% of assets a year; tangible capital 10.0% to 6.5% |
+| Midwest Regional Bank | Clayton, MO | MIDWEST REGIONAL BCORP INC | 920.4M | 6.7% | 59% | 311% | bad loans 5.4% to 6.7% of assets; Texas ratio 46% to 59%; losing 1.0% of assets a year |
+| SMBC MANUBANK | Los Angeles, CA | SUMITOMO MITSUI FINL GROUP INC | 3.4B | 0.2% | 1% | 146% | losing 3.5% of assets a year; deposits down 53% in a quarter |
+| BCB Community Bank | Bayonne, NJ | BCB BCORP INC | 3.0B | 1.5% | 13% | 372% | write-offs 0.8% to 5.1% of loans (annualised); losing 5.8% of assets a year |
+| Newtek Bank, National Association | Miami, FL | NEWTEKONE INC | 2.8B | 10.1% | 110% | 191% | bad loans 6.1% to 10.1% of assets; Texas ratio 65% to 110% |
+| Union County Savings Bank | Elizabeth, NJ |  | 1.4B | 0.3% |  |  | losing 1.9% of assets a year; tangible capital -1.6% to -5.0% |
+| Blue Sky Bank | Pawhuska, OK | N B C BANCSHARES PAWHUSKA INC | 1.4B | 4.6% | 51% | 277% | bad loans 2.5% to 4.6% of assets; Texas ratio 28% to 51% |
+| First Arkansas Bank and Trust | Jacksonville, AR | FIRST ARKANSAS BANCSHARES INC | 1.1B | 3.1% | 47% | 222% | bad loans 1.2% to 3.1% of assets; Texas ratio 15% to 47% |
+| Central Bank | Little Rock, AR | CROSS COUNTY BANCSHARES INC | 981.7M | 5.6% | 54% | 245% | bad loans 4.5% to 5.6% of assets; Texas ratio 43% to 54% |
+| FDIC #4048 |  |  | 862.9M | 0.6% | 7% | 343% | write-offs 0.3% to 2.9% of loans (annualised); losing 1.8% of assets a year |
 
 ## Altman Z-score
 

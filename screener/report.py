@@ -11,7 +11,8 @@ CSV_FIELDS = ["ticker", "name", "category", "score", "pick", "mcap", "price", "p
               "bm_score", "bm_pick", "roe_avg", "roe_min", "roc", "fcf_conversion", "capex_ratio", "debt_years",
               "gross_margin", "margin_range", "owner_earnings", "oe_yield", "down_years",
               "mf_rank", "mf_ey", "mf_roc", "f_score", "f_tests", "ncav", "price_to_ncav", "z",
-              "ins_buyers", "ins_buy", "ins_sell", "cik"]
+              "ins_buyers", "ins_buy", "ins_sell", "p_tbv", "tce_ratio", "roa", "npa_ratio", "texas", "cre_conc",
+              "fdic_alerts", "cik"]
 
 
 def _money(x):
@@ -171,6 +172,7 @@ def write_csv(results, path):
         for r in sorted(results, key=lambda r: -r["score"]):
             row = dict(r)
             row["flags"] = "; ".join(r["flags"])
+            row["fdic_alerts"] = "; ".join(r.get("fdic_alerts") or [])
             row["pick"] = is_pick(r) or is_pick(r, financials=True)
             row["bm_pick"] = buffett.is_pick(r)
             for k in ("pe", "peg", "div_adj", "growth", "g3", "g5", "yield", "buyback_yield", "de", "net_cash_pct",

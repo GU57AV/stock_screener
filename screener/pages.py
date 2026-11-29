@@ -163,7 +163,7 @@ MULTI_COLS = [
 ]
 
 
-def overview(allres, results, treasury, cutoff, as_of=None):
+def overview(allres, results, treasury, cutoff, stress=None, as_of=None):
     as_of = as_of or dt.datetime.now(dt.timezone.utc)
     scr = screens(cutoff)
     for r in allres:
@@ -189,7 +189,8 @@ def overview(allres, results, treasury, cutoff, as_of=None):
         "How have the screens done? See the [self-check](SELFCHECK.md): a backtest and a live record, updated weekly.",
         "",
         "Jump to: [Most screens](#most-screens) · [Top 10 of each screen](#top-10-of-each-screen) · "
-        "[Lynch and Buffett-Munger](#pass-both) · [Altman Z-score](#altman-z-score)",
+        "[Lynch and Buffett-Munger](#pass-both) · [Bank stress alerts](#bank-stress-alerts) · "
+        "[Altman Z-score](#altman-z-score)",
         "",
         _section("Most screens", "Companies on two or more of the six pick lists, most first. P/TBV (price to "
                  "tangible book) is shown for banks.", multi, MULTI_COLS),
@@ -200,6 +201,7 @@ def overview(allres, results, treasury, cutoff, as_of=None):
         _section("Close on both", "Score 50 or more on both of those screens without passing both. Usually one test "
                  "fails (often debt, a cyclical label, or price); the flags and the two pages say which.",
                  near, BOTH_COLS, 30),
+        stress_section(stress),
         Z_HOW,
         "Code and how to run it: [USAGE.md](USAGE.md). The full table of every company and metric is the `screen-csv` "
         "artifact on each workflow run.",
@@ -238,6 +240,18 @@ def top10(allres, results, cutoff):
         out += [f"### [{name}]({page})", "", _table(rows[:10], cols) if rows else "None today.",
                 "", f"[All {len(rows)} →]({page})", ""]
     return "\n".join(out)
+
+
+def stress_section(stress):
+    from .bank_page import stress_table
+    if not stress or not stress.get("date"):
+        return "## Bank stress alerts\n\nFDIC call-report data unavailable this run.\n"
+    banks = stress["banks"]
+    return (f"## Bank stress alerts\n\nFDIC-insured banks over $250M, listed or private, whose call report for "
+            f"{stress['date']} shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, "
+            f"capital falling while losing money, or deposits running off. {len(banks)} today; the ten with the most "
+            f"warning signs below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). "
+            f"A new alert opens a GitHub issue on this repository.\n\n" + stress_table(banks[:10]) + "\n")
 
 
 BLURB = {

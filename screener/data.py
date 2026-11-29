@@ -207,8 +207,9 @@ def treasury_10y(log=print, as_of=None):
 def load_market(log=print):
     """One row per company: {cik: {ticker, name, price, mcap, sector, industry, volume}}."""
     tick = get_json(TICKERS_URL, max_age_hours=20, sec=True)
-    cik_of = {}
+    cik_of, sec_names = {}, {}
     for cik, name, ticker, exchange in tick["data"]:
+        sec_names.setdefault(cik, name or "")
         if exchange in ("NYSE", "Nasdaq", "CBOE") and ticker:
             cik_of[ticker.upper().replace(".", "-").replace("/", "-")] = cik
 
@@ -229,7 +230,7 @@ def load_market(log=print):
             continue
         row = {"ticker": r["symbol"].strip(), "name": _clean_name(r["name"]), "price": price, "mcap": mcap,
                "sector": r.get("sector") or "", "industry": r.get("industry") or "", "volume": vol, "cik": cik,
-               "country": r.get("country") or ""}
+               "country": r.get("country") or "", "sec_name": sec_names.get(cik, "")}
         # Several share classes per company: keep the most traded one (market cap is company-wide either way).
         if cik not in best or vol > best[cik]["volume"]:
             best[cik] = row

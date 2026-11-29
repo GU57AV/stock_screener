@@ -118,7 +118,7 @@ def run_backtest(market, hist, log):
         assert latest_end <= d, f"backtest {d} sees a fiscal year ending {latest_end}"
         treasury = data.treasury_10y(log, as_of=d)
         mkt = market_as_of(market, hist, d)
-        allres, results, cutoff = compute(mkt, f, treasury, as_of=d)
+        allres, results, cutoff, _ = compute(mkt, f, treasury, as_of=d)
         for r in allres:
             r["fwd"] = forward(hist, r["ticker"], d)
         allres = [r for r in allres if r["fwd"] is not None]
@@ -324,7 +324,7 @@ def main(argv=None):
     market = data.load_market(log)
     f = data.load_fundamentals(log)
     treasury = data.treasury_10y(log)
-    _, results, _ = compute(market, f, treasury)
+    _, results, _, _ = compute(market, f, treasury)
     periods = []
     if not args.no_backtest:
         hist = load_prices(market, log)

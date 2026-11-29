@@ -10,6 +10,9 @@ shareholders could actually claim.
 Bad loans: non-performing assets (loans no longer accruing interest, loans 90+ days past due, foreclosed real estate)
 as a share of total assets, and the Texas ratio, non-performing assets / (tangible equity + loan-loss allowance), the
 measure that flagged failing Texas banks in the 1980s: near 100% means the bad assets could wipe out the cushion.
+
+From the banks' own FDIC call reports (see fdic.py): commercial real estate concentration, over 300% of capital is
+out (regulators' threshold for closer scrutiny), and quarter-on-quarter stress alerts, any of which rule a bank out.
 """
 from .screen import _latest
 
@@ -69,6 +72,12 @@ def analyze(r, f):
 
 def problem(r):
     """Why a bank selling cheaply against tangible book fails Lynch's other checks, or None."""
+    if r.get("fdic_alerts"):
+        return "stress alert: " + "; ".join(r["fdic_alerts"])
+    if (r.get("cre_conc") or 0) > 3:
+        return f"commercial real estate loans {r['cre_conc']:.0%} of capital (over 300%)"
+    if (r.get("cons_conc") or 0) > 1:
+        return f"construction loans {r['cons_conc']:.0%} of capital (over 100%)"
     if r.get("pref_unknown"):
         return "pays preferred dividends but reports no preferred balance: check tangible book by hand"
     if r["npa"] is None:

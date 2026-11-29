@@ -6,11 +6,12 @@ import argparse
 import os
 import sys
 
-from . import bank_page, banks, buffett, data, insiders, pages, quant, quant_pages, report, screen, selfcheck
+from . import bank_page, banks, buffett, data, fdic, insiders, pages, quant, quant_pages, report, screen, selfcheck
 
 
 def compute(market, f, treasury, as_of=None, log=lambda m: None):
-    """Run every screen. Returns (all companies down to $20M, those over $250M, Piotroski's book/price cutoff)."""
+    """Run every screen. Returns (all companies down to $20M, those over $250M, Piotroski's book/price cutoff,
+    FDIC stress alerts for every insured bank)."""
     # Everything down to $20M for the net-nets; the other screens use companies over $250M.
     allres = screen.run(market, f, min_mcap=quant.NETNET_MIN_MCAP)
     for r in allres:
@@ -19,12 +20,13 @@ def compute(market, f, treasury, as_of=None, log=lambda m: None):
         banks.analyze(r, f)
     quant.add_headquarters(allres)
     insiders.add(allres, as_of, log)
+    stress = fdic.analyze(allres, as_of, log)
     results = [r for r in allres if r["mcap"] >= screen.MIN_MCAP]
     quant.rank_magic(results)
     for r in allres:
         r.setdefault("mf_rank", None)
     cutoff = quant.cheap_fifth(results)
-    return allres, results, cutoff
+    return allres, results, cutoff, stress
 
 
 def main(argv=None):
@@ -39,7 +41,7 @@ def main(argv=None):
     market = data.load_market(log)
     f = data.load_fundamentals(log)
     treasury = data.treasury_10y(log)
-    allres, results, cutoff = compute(market, f, treasury, log=log)
+    allres, results, cutoff, stress = compute(market, f, treasury, log=log)
 
     counts = {short: sum(test(r) for r in allres) for short, _, _, test in pages.screens(cutoff)}
     log(f"screened {len(results)} companies (+{len(allres) - len(results)} smaller for net-nets); "
@@ -61,8 +63,8 @@ def main(argv=None):
         "MAGIC.md": quant_pages.magic_page(results, treasury),
         "PIOTROSKI.md": quant_pages.piotroski_page(results, treasury, cutoff),
         "NETNETS.md": quant_pages.netnet_page(allres, treasury),
-        "BANKS.md": bank_page.banks_page(allres, treasury),
-        "README.md": pages.overview(allres, results, treasury, cutoff),
+        "BANKS.md": bank_page.banks_page(allres, treasury, stress),
+        "README.md": pages.overview(allres, results, treasury, cutoff, stress),
     }
     for name, text in out.items():
         with open(os.path.join(args.dir, name), "w", encoding="utf-8") as fh:
@@ -70,6 +72,7 @@ def main(argv=None):
     if args.csv:
         report.write_csv(allres, args.csv)
     selfcheck.snapshot(allres, cutoff, args.dir, log)
+    bank_page.record_alerts(stress, args.dir, log)
 
 
 if __name__ == "__main__":
