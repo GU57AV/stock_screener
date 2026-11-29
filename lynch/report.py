@@ -2,11 +2,14 @@
 import csv
 import datetime as dt
 
+from . import buffett
 from .screen import MIN_MCAP, fmt_pct, is_pick
 
 CSV_FIELDS = ["ticker", "name", "category", "score", "pick", "mcap", "price", "pe", "peg", "div_adj", "growth",
               "g3", "g5", "yield", "buyback_yield", "de", "net_cash_pct", "book_to_price", "sales_growth",
-              "inventory_growth", "earnings", "ttm_end", "fiscal_year", "sector", "industry", "flags", "cik"]
+              "inventory_growth", "earnings", "ttm_end", "fiscal_year", "sector", "industry", "flags",
+              "bm_score", "bm_pick", "roe_avg", "roe_min", "roc", "fcf_conversion", "capex_ratio", "debt_years",
+              "gross_margin", "margin_range", "owner_earnings", "oe_yield", "down_years", "cik"]
 
 
 def _money(x):
@@ -74,6 +77,7 @@ def page(results, as_of=None):
         "",
         f"Updated {as_of:%Y-%m-%d %H:%M} UTC from SEC EDGAR filings and Nasdaq closing prices. "
         f"{len(results):,} US-listed companies over ${MIN_MCAP / 1e6:.0f}M screened, {len(picks)} pass the core screen. "
+        "Back to the [overview](README.md) · [Buffett-Munger screen](BUFFETT.md). "
         "**A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.",
         "",
         "Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · "
@@ -116,7 +120,7 @@ def page(results, as_of=None):
 
 HOW = """## How it works
 
-Each run pulls about 60 SEC XBRL "frames" (one reported figure for every US-GAAP filer per period) and the Nasdaq
+Each run pulls about 150 SEC XBRL "frames" (one reported figure for every US-GAAP filer per period) and the Nasdaq
 screener's prices and market values. Figures are company-wide dollars, never per share, so splits can't distort them.
 
 | Column | Meaning |
@@ -132,7 +136,8 @@ screener's prices and market values. Figures are company-wide dollars, never per
 
 Flags: **growth >50%** (Lynch was wary of hot growth), **inventory > sales** (inventories up 10 points more than sales,
 year on year), **earnings falling** (last twelve months 15%+ below the last fiscal year), **slowing** (3-year growth
-5+ points below 5-year), **high debt**, **negative equity**.
+5+ points below 5-year), **high debt**, **negative equity**, **check data** (P/E under 2.5: almost always results in another currency
+tagged as dollars; never picked).
 
 Code and how to run it: [USAGE.md](USAGE.md). Known gaps: net income growth flatters companies that issue lots of shares; one-off gains and write-downs aren't
 removed; banks and insurers don't fit the debt test; Lynch's insider-buying and institutional-ownership checks aren't
@@ -147,9 +152,11 @@ def write_csv(results, path):
         for r in sorted(results, key=lambda r: -r["score"]):
             row = dict(r)
             row["flags"] = "; ".join(r["flags"])
-            row["pick"] = is_pick(r)
+            row["pick"] = is_pick(r) or is_pick(r, financials=True)
+            row["bm_pick"] = buffett.is_pick(r)
             for k in ("pe", "peg", "div_adj", "growth", "g3", "g5", "yield", "buyback_yield", "de", "net_cash_pct",
-                      "book_to_price", "sales_growth", "inventory_growth"):
+                      "book_to_price", "sales_growth", "inventory_growth", "roe_avg", "roe_min", "roc",
+                      "fcf_conversion", "capex_ratio", "debt_years", "gross_margin", "margin_range", "oe_yield"):
                 if isinstance(row.get(k), float):
                     row[k] = round(row[k], 4)
             w.writerow(row)

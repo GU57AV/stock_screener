@@ -1,4 +1,4 @@
-# Rerun the screen after each US trading day and commit README.md if it changed.
+# Rerun the screens after each US trading day and commit the pages if they changed.
 #
 # Nasdaq's screener has closing prices by about 5 pm Eastern. 22:17 UTC is 5:17 pm EST / 6:17 pm EDT; it's set off
 # the top of the hour because GitHub delays or drops scheduled runs at :00 when it is busy.
@@ -37,12 +37,12 @@ jobs:
           key: sec-${{ github.run_id }}
           restore-keys: sec-
 
-      - name: Run the screen
+      - name: Run the screens
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'lynch-screen stock screener research@example.com' }}
         run: |
-          python -m lynch --out README.md --csv screen.csv
-          sed -n '/^## Picks/,/^## Financials/p' README.md >> "$GITHUB_STEP_SUMMARY"
+          python -m lynch --csv screen.csv
+          sed -n '/^## Pass both/,/^## Close on both/p' README.md >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md LYNCH.md BUFFETT.md
           if git diff --cached --quiet; then
             echo "No changes."
           else

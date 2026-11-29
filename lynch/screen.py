@@ -149,6 +149,9 @@ def analyze(company, f):
 
 def flags(r):
     out = []
+    if r["pe"] is not None and r["pe"] < 2.5:
+        # Almost always a currency mix-up (results in yuan or another currency tagged as dollars).
+        out.append("check data")
     if r["growth"] is not None and r["growth"] > 0.5:
         out.append("growth >50%")
     if r["inventory_growth"] is not None and r["sales_growth"] is not None \
@@ -223,7 +226,7 @@ def is_pick(r, financials=False):
     """The core Lynch screen: a growing, consistently profitable, lightly indebted company at a PEG of 1 or less.
     Banks, insurers and other financials are screened separately (financials=True): debt and cash mean something
     else there."""
-    if r["financial"] != financials:
+    if r["financial"] != financials or "check data" in r["flags"]:
         return False
     return (r["mcap"] >= MIN_MCAP and r["peg"] is not None and r["peg"] <= 1.0
             and r["growth"] is not None and 0.10 <= r["growth"] <= 0.50

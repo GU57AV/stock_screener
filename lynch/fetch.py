@@ -26,8 +26,9 @@ def _cache_path(url):
     return os.path.join(CACHE_DIR, hashlib.sha1(url.encode()).hexdigest() + ".json")
 
 
-def get_json(url, max_age_hours=20.0, sec=False, retries=4):
-    """GET a JSON document, reusing a cached copy younger than max_age_hours. 404 raises NotFound (and is cached)."""
+def get_json(url, max_age_hours=20.0, sec=False, retries=4, text=False):
+    """GET a JSON document (or, with text=True, plain text), reusing a cached copy younger than max_age_hours.
+    404 raises NotFound (and is cached)."""
     global _last_sec_call
     path = _cache_path(url)
     if os.path.exists(path) and time.time() - os.path.getmtime(path) < max_age_hours * 3600:
@@ -35,11 +36,11 @@ def get_json(url, max_age_hours=20.0, sec=False, retries=4):
             doc = json.load(f)
         if doc == {"__notfound__": True}:
             raise NotFound(url)
-        return doc
+        return doc["__text__"] if text else doc
 
     headers = {
         "User-Agent": SEC_UA if sec else BROWSER_UA,
-        "Accept": "application/json",
+        "Accept": "text/csv, text/plain, */*" if text else "application/json",
         "Accept-Encoding": "gzip",
     }
     delay = 2.0
@@ -55,7 +56,7 @@ def get_json(url, max_age_hours=20.0, sec=False, retries=4):
                 raw = resp.read()
                 if resp.headers.get("Content-Encoding") == "gzip":
                     raw = gzip.decompress(raw)
-            doc = json.loads(raw)
+            doc = {"__text__": raw.decode("utf-8-sig")} if text else json.loads(raw)
             break
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -69,7 +70,7 @@ def get_json(url, max_age_hours=20.0, sec=False, retries=4):
         time.sleep(delay)
         delay *= 2
     _write(path, doc)
-    return doc
+    return doc["__text__"] if text else doc
 
 
 def _write(path, doc):

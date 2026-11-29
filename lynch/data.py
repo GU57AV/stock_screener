@@ -27,6 +27,14 @@ CASH = ["CashAndCashEquivalentsAtCarryingValue",
         "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
 ST_INVEST = ["ShortTermInvestments", "MarketableSecuritiesCurrent", "AvailableForSaleSecuritiesDebtSecuritiesCurrent"]
 INVENTORY = ["InventoryNet"]
+OP_CASH = ["NetCashProvidedByUsedInOperatingActivities",
+           "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
+CAPEX = ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"]
+GROSS_PROFIT = ["GrossProfit"]
+
+TREASURY_URL = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+                "{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
+TREASURY_FALLBACK = 0.045
 
 
 def _parse_date(s):
@@ -68,7 +76,7 @@ def periods(today=None):
     latest = today.year - 1 if today.month >= 4 else today.year - 2
     years = list(range(latest - 5, latest + 2))  # +1 catches fiscal years that already ended this year
     quarters = []
-    y, q = latest, 1
+    y, q = latest - 5, 1
     while True:
         q_end = dt.date(y, 3 * q, 1) + dt.timedelta(days=31)
         q_end = q_end.replace(day=1) - dt.timedelta(days=1)
@@ -84,18 +92,47 @@ def load_fundamentals(log=print):
     log(f"SEC frames: years {years[0]}-{years[-1]}, quarters {quarters[0]}..{quarters[-1]}")
     f = {"latest_year": latest}
     f["ni_annual"] = {y: merged(NET_INCOME, f"CY{y}") for y in years}
-    f["ni_quarter"] = {yq: merged(NET_INCOME, f"CY{yq[0]}Q{yq[1]}") for yq in quarters}
-    f["revenue"] = {y: merged(REVENUE, f"CY{y}") for y in years[-3:]}
+    f["ni_quarter"] = {yq: merged(NET_INCOME, f"CY{yq[0]}Q{yq[1]}") for yq in quarters if yq[0] >= latest}
+    f["revenue"] = {y: merged(REVENUE, f"CY{y}") for y in years}
+    f["op_cash"] = {y: merged(OP_CASH, f"CY{y}") for y in years}
+    f["capex"] = {y: merged(CAPEX, f"CY{y}") for y in years}
+    f["gross_profit"] = {y: merged(GROSS_PROFIT, f"CY{y}") for y in years}
     f["dividends"] = {y: merged(DIVIDENDS, f"CY{y}") for y in years[-3:]}
     f["buybacks"] = {y: merged(BUYBACKS, f"CY{y}") for y in years[-3:]}
-    inst = [f"CY{y}Q{q}I" for y, q in quarters]
+    all_inst = [f"CY{y}Q{q}I" for y, q in quarters]
+    inst = [f"CY{y}Q{q}I" for y, q in quarters if y >= latest]
     f["inventory"] = [merged(INVENTORY, p) for p in inst]
+    # Equity at every quarter-end back six years, for return on equity at each fiscal year end.
+    f["equity_history"] = [merged(EQUITY, p) for p in all_inst]
     recent = inst[-3:]  # latest balance sheet: newest of the last three quarter-ends
     f["equity"] = [merged(EQUITY, p) for p in recent]
     f["debt"] = [merged(LT_DEBT, p) for p in recent]
     f["cash"] = [merged(CASH, p) for p in recent]
     f["st_invest"] = [merged(ST_INVEST, p) for p in recent]
     return f
+
+
+def treasury_10y(log=print):
+    """Latest 10-year Treasury yield (a fraction), or a fallback if the Treasury site doesn't answer."""
+    today = dt.date.today()
+    for y in (today.year, today.year - 1):
+        try:
+            text = get_json(TREASURY_URL.format(y=y), max_age_hours=6, text=True)
+        except NotFound:
+            continue
+        except Exception as e:  # noqa: BLE001 - any failure means use the fallback
+            log(f"Treasury yield unavailable ({e})")
+            break
+        lines = text.strip().splitlines()
+        if len(lines) < 2:
+            continue
+        head = [h.strip('"') for h in lines[0].split(",")]
+        row = lines[1].split(",")
+        try:
+            return float(row[head.index("10 Yr")]) / 100, row[0]
+        except (ValueError, IndexError):
+            break
+    return TREASURY_FALLBACK, "fallback"
 
 
 def load_market(log=print):
