@@ -1,6 +1,6 @@
 # Piotroski F-score
 
-Updated 2026-11-29 14:44 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 25 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Piotroski's finding was that most cheap stocks are cheap for good reason, but the ones whose accounts are improving on most fronts beat the rest by a wide margin.
+Updated 2026-11-29 14:48 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 25 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Piotroski's finding was that most cheap stocks are cheap for good reason, but the ones whose accounts are improving on most fronts beat the rest by a wide margin.
 
 ## Picks
 
