@@ -10,7 +10,7 @@ import datetime as dt
 
 from .fetch import NotFound, get_json
 
-FRAME_URL = "https://data.sec.gov/api/xbrl/frames/us-gaap/{tag}/USD/{period}.json"
+FRAME_URL = "https://data.sec.gov/api/xbrl/frames/us-gaap/{tag}/{unit}/{period}.json"
 TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
 NASDAQ_URL = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true"
 
@@ -31,6 +31,15 @@ OP_CASH = ["NetCashProvidedByUsedInOperatingActivities",
            "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
 CAPEX = ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"]
 GROSS_PROFIT = ["GrossProfit"]
+OPER_INCOME = ["OperatingIncomeLoss"]
+SHARES_DILUTED = ["WeightedAverageNumberOfDilutedSharesOutstanding"]
+ASSETS = ["Assets"]
+ASSETS_CURRENT = ["AssetsCurrent"]
+LIAB_CURRENT = ["LiabilitiesCurrent"]
+LIABILITIES = ["Liabilities"]
+PPE = ["PropertyPlantAndEquipmentNet"]
+RETAINED = ["RetainedEarningsAccumulatedDeficit"]
+LT_DEBT_HISTORY = ["LongTermDebtNoncurrent", "LongTermDebtAndCapitalLeaseObligations", "LongTermDebt"]
 
 TREASURY_URL = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
                 "{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
@@ -41,14 +50,14 @@ def _parse_date(s):
     return dt.date.fromisoformat(s)
 
 
-def frame(tag, period):
+def frame(tag, period, unit="USD"):
     """{cik: {"val", "start", "end"}} for one tag and period; {} if SEC has no such frame (yet)."""
     this_year = dt.date.today().year
     year = int(period[2:6])
     # Frames for periods two or more years back hardly change; keep them a month.
     max_age = 24 * 30 if year <= this_year - 2 else 20
     try:
-        doc = get_json(FRAME_URL.format(tag=tag, period=period), max_age_hours=max_age, sec=True)
+        doc = get_json(FRAME_URL.format(tag=tag, unit=unit, period=period), max_age_hours=max_age, sec=True)
     except NotFound:
         return {}
     out = {}
@@ -61,10 +70,10 @@ def frame(tag, period):
     return out
 
 
-def merged(tags, period):
+def merged(tags, period, unit="USD"):
     out = {}
     for tag in tags:
-        for cik, v in frame(tag, period).items():
+        for cik, v in frame(tag, period, unit).items():
             out.setdefault(cik, v)
     return out
 
@@ -87,8 +96,10 @@ def periods(today=None):
     return latest, years, quarters
 
 
-def load_fundamentals(log=print):
-    latest, years, quarters = periods()
+def load_fundamentals(log=print, as_of=None):
+    """All the frames the screens use. With as_of (a past date, for the backtest), only figures a reader could have
+    had by then: fiscal years that ended 75+ days before, quarters 50+ days before (the SEC filing deadlines)."""
+    latest, years, quarters = periods(as_of)
     log(f"SEC frames: years {years[0]}-{years[-1]}, quarters {quarters[0]}..{quarters[-1]}")
     f = {"latest_year": latest}
     f["ni_annual"] = {y: merged(NET_INCOME, f"CY{y}") for y in years}
@@ -104,17 +115,48 @@ def load_fundamentals(log=print):
     f["inventory"] = [merged(INVENTORY, p) for p in inst]
     # Equity at every quarter-end back six years, for return on equity at each fiscal year end.
     f["equity_history"] = [merged(EQUITY, p) for p in all_inst]
+    # Balance sheets at every quarter-end of the last three years: the latest one for the Magic Formula, net-nets
+    # and Altman Z, and the last two fiscal year ends for the Piotroski score.
+    recent3 = [f"CY{y}Q{q}I" for y, q in quarters if y >= latest - 2]
+    for key, tags in (("assets", ASSETS), ("assets_current", ASSETS_CURRENT), ("liab_current", LIAB_CURRENT),
+                      ("liabilities", LIABILITIES), ("ppe", PPE), ("retained", RETAINED),
+                      ("debt_history", LT_DEBT_HISTORY)):
+        f[key] = [merged(tags, p) for p in recent3]
+    f["oper_income"] = {y: merged(OPER_INCOME, f"CY{y}") for y in years[-4:]}
+    f["shares_diluted"] = {y: merged(SHARES_DILUTED, f"CY{y}", unit="shares") for y in years[-4:]}
     recent = inst[-3:]  # latest balance sheet: newest of the last three quarter-ends
     f["equity"] = [merged(EQUITY, p) for p in recent]
     f["debt"] = [merged(LT_DEBT, p) for p in recent]
     f["cash"] = [merged(CASH, p) for p in recent]
     f["st_invest"] = [merged(ST_INVEST, p) for p in recent]
+    if as_of:
+        _cut(f, as_of)
     return f
 
 
-def treasury_10y(log=print):
-    """Latest 10-year Treasury yield (a fraction), or a fallback if the Treasury site doesn't answer."""
-    today = dt.date.today()
+ANNUAL_KEYS = ("ni_annual", "revenue", "dividends", "buybacks", "op_cash", "capex", "gross_profit", "oper_income",
+               "shares_diluted")
+
+
+def _cut(f, as_of):
+    """Drop anything not yet filed by as_of. Frames give period end dates, not filing dates, so this goes by the
+    deadlines; restated figures from later filings can still slip through."""
+    annual_cut = as_of - dt.timedelta(days=75)
+    quarter_cut = as_of - dt.timedelta(days=50)
+    keep = lambda fr, cut: {c: v for c, v in fr.items() if v["end"] <= cut}
+    for key in list(f):
+        val = f[key]
+        if isinstance(val, dict):
+            cut = annual_cut if key in ANNUAL_KEYS else quarter_cut
+            f[key] = {k: keep(fr, cut) for k, fr in val.items()}
+        elif isinstance(val, list):
+            f[key] = [keep(fr, quarter_cut) for fr in val]
+
+
+def treasury_10y(log=print, as_of=None):
+    """10-year Treasury yield (a fraction) on the latest day up to as_of (default: today), or a fallback if the
+    Treasury site doesn't answer."""
+    today = as_of or dt.date.today()
     for y in (today.year, today.year - 1):
         try:
             text = get_json(TREASURY_URL.format(y=y), max_age_hours=6, text=True)
@@ -124,10 +166,12 @@ def treasury_10y(log=print):
             log(f"Treasury yield unavailable ({e})")
             break
         lines = text.strip().splitlines()
-        if len(lines) < 2:
-            continue
         head = [h.strip('"') for h in lines[0].split(",")]
-        row = lines[1].split(",")
+        rows = [ln.split(",") for ln in lines[1:]]
+        rows = [r for r in rows if dt.datetime.strptime(r[0], "%m/%d/%Y").date() <= today]
+        if not rows:
+            continue
+        row = rows[0]
         try:
             return float(row[head.index("10 Yr")]) / 100, row[0]
         except (ValueError, IndexError):

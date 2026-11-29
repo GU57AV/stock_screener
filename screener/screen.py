@@ -235,10 +235,10 @@ def is_pick(r, financials=False):
             and "inventory > sales" not in r["flags"] and "earnings falling" not in r["flags"])
 
 
-def run(market, f):
+def run(market, f, min_mcap=MIN_MCAP):
     out = []
     for c in market.values():
-        if c["mcap"] < MIN_MCAP:
+        if c["mcap"] < min_mcap:
             continue
         r = analyze(c, f)
         if r:

@@ -1,0 +1,57 @@
+# Grade the screens once a week (Sunday morning UTC): rerun them as of past dates, measure how their picks did, and
+# compare the weekly snapshots in history/ with today's prices. Writes SELFCHECK.md.
+#
+# Price history comes from Yahoo Finance's chart API. If Yahoo refuses GitHub's servers, the backtest is skipped and
+# SELFCHECK.md still gets the live record and data coverage; run `python -m screener.selfcheck` on a PC instead.
+name: Weekly self-check
+
+on:
+  schedule:
+    - cron: "41 9 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-screen
+  cancel-in-progress: false
+
+jobs:
+  selfcheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: selfcheck-${{ github.run_id }}
+          restore-keys: |
+            selfcheck-
+            sec-
+
+      - name: Self-check
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'stock_screener research@example.com' }}
+        run: |
+          python -m screener.selfcheck
+          sed -n '/^## Backtest/,/^By date/p' SELFCHECK.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SELFCHECK.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Weekly self-check $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

@@ -1,7 +1,7 @@
 """HTTP with a small on-disk cache. Standard library only.
 
 SEC asks automated clients to send a User-Agent that identifies them and to stay under 10 requests a second
-(https://www.sec.gov/os/accessing-edgar-data). Set SEC_USER_AGENT to something like "lynch-screen you@example.com".
+(https://www.sec.gov/os/accessing-edgar-data). Set SEC_USER_AGENT to something like "stock_screener you@example.com".
 """
 import gzip
 import hashlib
@@ -12,7 +12,7 @@ import urllib.error
 import urllib.request
 
 CACHE_DIR = os.environ.get("LYNCH_CACHE", ".cache")
-SEC_UA = os.environ.get("SEC_USER_AGENT", "lynch-screen stock screener research@example.com")
+SEC_UA = os.environ.get("SEC_USER_AGENT", "stock_screener research@example.com")
 BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
 _last_sec_call = 0.0

@@ -3,24 +3,34 @@
 Standard-library Python 3.10+, nothing to install.
 
 ```
-python -m lynch --csv screen.csv         # writes README.md, LYNCH.md, BUFFETT.md (--dir to put them elsewhere)
-python -m lynch --ticker AAPL LULU       # every metric for a few tickers
+python -m screener --csv screen.csv         # writes the six pages (--dir to put them elsewhere)
+python -m screener --ticker AAPL LULU       # every metric for a few tickers
+python -m screener.selfcheck                # backtest + live record + data coverage, writes SELFCHECK.md
 ```
 
-Data: SEC EDGAR XBRL frames (fundamentals), the Nasdaq stock screener (prices, market values, sectors) and the
-US Treasury's daily yield curve (10-year yield, for the Buffett-Munger price test). Downloads
-are cached in `.cache/` (`LYNCH_CACHE` to move it). SEC wants a User-Agent naming the caller: set `SEC_USER_AGENT`,
-e.g. `lynch-screen you@example.com`. A full run takes under a minute.
+Data: SEC EDGAR XBRL frames (fundamentals), the Nasdaq stock screener (prices, market values, sectors), the
+US Treasury's daily yield curve (10-year yield, for the Buffett-Munger price test) and, for the self-check only,
+monthly price history from Yahoo Finance's chart API. Downloads are cached in `.cache/` (`LYNCH_CACHE` to move it).
+SEC wants a User-Agent naming the caller: set `SEC_USER_AGENT`, e.g. `stock_screener you@example.com`. A screen
+run takes about a minute; the first self-check run about ten (later ones reuse the cache).
 
-`.github/workflows/screen.yml` reruns it after every US trading day and commits the three pages; the full table is
-the `screen-csv` artifact on each run. The method and each column are explained at the bottom of
-[LYNCH.md](LYNCH.md) and [BUFFETT.md](BUFFETT.md).
+Workflows:
+- `.github/workflows/screen.yml`, after every US trading day: reruns the screens, commits the pages and, once a
+  week, a snapshot of the pick lists in `history/` (for the live record). The full table is the `screen-csv`
+  artifact on each run.
+- `.github/workflows/selfcheck.yml`, Sunday mornings: writes [SELFCHECK.md](SELFCHECK.md).
+
+Each page explains its method and columns at the bottom.
 
 | File | Does |
 |---|---|
-| `lynch/fetch.py` | HTTP with an on-disk cache, SEC rate limit, retries |
-| `lynch/data.py` | which SEC frames to fetch, Nasdaq prices, CIK ↔ ticker |
-| `lynch/screen.py` | the Lynch metrics, categories, score and the pick rule |
-| `lynch/buffett.py` | the Buffett-Munger metrics, score and pick rule |
-| `lynch/report.py` | the Lynch page (LYNCH.md) and the CSV |
-| `lynch/pages.py` | the Buffett-Munger page (BUFFETT.md) and the overview with both lists (README.md) |
+| `screener/fetch.py` | HTTP with an on-disk cache, SEC rate limit, retries |
+| `screener/data.py` | which SEC frames to fetch (and, for the backtest, which were filed by a past date), Nasdaq prices, CIK ↔ ticker, Treasury yield |
+| `screener/screen.py` | Lynch metrics, categories, score and pick rule |
+| `screener/buffett.py` | Buffett-Munger metrics, score and pick rule |
+| `screener/quant.py` | Magic Formula, Piotroski F-score, net-nets, Altman Z |
+| `screener/report.py` | LYNCH.md and the CSV |
+| `screener/pages.py` | BUFFETT.md and the overview (README.md) |
+| `screener/quant_pages.py` | MAGIC.md, PIOTROSKI.md, NETNETS.md |
+| `screener/selfcheck.py` | the self-check: backtest, live record, score diagnostics, SELFCHECK.md |
+| `screener/__main__.py` | runs everything, writes the pages and the weekly snapshot |

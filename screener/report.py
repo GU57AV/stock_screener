@@ -9,7 +9,8 @@ CSV_FIELDS = ["ticker", "name", "category", "score", "pick", "mcap", "price", "p
               "g3", "g5", "yield", "buyback_yield", "de", "net_cash_pct", "book_to_price", "sales_growth",
               "inventory_growth", "earnings", "ttm_end", "fiscal_year", "sector", "industry", "flags",
               "bm_score", "bm_pick", "roe_avg", "roe_min", "roc", "fcf_conversion", "capex_ratio", "debt_years",
-              "gross_margin", "margin_range", "owner_earnings", "oe_yield", "down_years", "cik"]
+              "gross_margin", "margin_range", "owner_earnings", "oe_yield", "down_years",
+              "mf_rank", "mf_ey", "mf_roc", "f_score", "f_tests", "ncav", "price_to_ncav", "z", "cik"]
 
 
 def _money(x):
@@ -46,6 +47,7 @@ COLUMNS = [
     ("(G+Y)/PE", lambda r: _num(r["div_adj"], 2)),
     ("Debt/Eq", lambda r: "" if r["financial"] else (_num(r["de"], 2) if r["debt_known"] else "0?")),
     ("Net cash", lambda r: fmt_pct(r["net_cash_pct"])),
+    ("Z", lambda r: _num(r.get("z"))),
     ("Flags", lambda r: ", ".join(r["flags"])),
 ]
 
@@ -77,7 +79,7 @@ def page(results, as_of=None):
         "",
         f"Updated {as_of:%Y-%m-%d %H:%M} UTC from SEC EDGAR filings and Nasdaq closing prices. "
         f"{len(results):,} US-listed companies over ${MIN_MCAP / 1e6:.0f}M screened, {len(picks)} pass the core screen. "
-        "Back to the [overview](README.md) · [Buffett-Munger screen](BUFFETT.md). "
+        "Back to the [overview](README.md). "
         "**A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.",
         "",
         "Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · "
@@ -131,12 +133,14 @@ screener's prices and market values. Figures are company-wide dollars, never per
 | (G+Y)/PE | Growth % plus dividend yield %, ÷ P/E. Under 1 poor, 1.5 okay, 2+ very good |
 | Yield | Common dividends paid last fiscal year ÷ market value |
 | Debt/Eq | Long-term debt ÷ shareholders' equity at the latest quarter. "0?" = no debt figure reported. Blank for financials |
+| Z | Altman Z-score, bankruptcy risk: under 1.81 distress, 1.81–2.99 grey zone, over 2.99 safe. Blank for financials |
 | Net cash | (Cash + short-term investments − long-term debt) ÷ market value. Blank for financials |
 | Score | 0–100: (G+Y)/PE 30, growth in the 15–30% sweet spot 15, low debt 15 (financials get the 15), net cash 10, profitable every year 10, buybacks 5, inventories in line 5; minus points for the red flags |
 
 Flags: **growth >50%** (Lynch was wary of hot growth), **inventory > sales** (inventories up 10 points more than sales,
 year on year), **earnings falling** (last twelve months 15%+ below the last fiscal year), **slowing** (3-year growth
-5+ points below 5-year), **high debt**, **negative equity**, **check data** (P/E under 2.5: almost always results in another currency
+5+ points below 5-year), **high debt**, **negative equity**, **distress (Z)** (Altman Z-score under 1.81, see the
+[overview](README.md#altman-z-score)), **check data** (P/E under 2.5: almost always results in another currency
 tagged as dollars; never picked).
 
 Code and how to run it: [USAGE.md](USAGE.md). Known gaps: net income growth flatters companies that issue lots of shares; one-off gains and write-downs aren't
@@ -156,7 +160,8 @@ def write_csv(results, path):
             row["bm_pick"] = buffett.is_pick(r)
             for k in ("pe", "peg", "div_adj", "growth", "g3", "g5", "yield", "buyback_yield", "de", "net_cash_pct",
                       "book_to_price", "sales_growth", "inventory_growth", "roe_avg", "roe_min", "roc",
-                      "fcf_conversion", "capex_ratio", "debt_years", "gross_margin", "margin_range", "oe_yield"):
+                      "fcf_conversion", "capex_ratio", "debt_years", "gross_margin", "margin_range", "oe_yield",
+                      "mf_ey", "mf_roc", "price_to_ncav", "z"):
                 if isinstance(row.get(k), float):
                     row[k] = round(row[k], 4)
             w.writerow(row)

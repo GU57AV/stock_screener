@@ -1,7 +1,7 @@
 """The Buffett-Munger page (BUFFETT.md) and the overview with companies that do well on both screens (README.md)."""
 import datetime as dt
 
-from . import buffett, screen
+from . import buffett, quant, screen
 from .report import _link, _money, _name, _num, fmt_pct
 from .screen import MIN_MCAP
 
@@ -46,6 +46,7 @@ BM_COLS = [
     ("Gross mgn", lambda r: fmt_pct(r["gross_margin"])),
     ("P/E", lambda r: _num(r["pe"])),
     ("Owner yield", lambda r: "" if r["financial"] else fmt_pct(r["oe_yield"], 1)),
+    ("Z", lambda r: _num(r["z"])),
     ("Lynch type", lambda r: r["category"]),
 ]
 
@@ -60,6 +61,7 @@ BOTH_COLS = [
     ("PEG", lambda r: _num(r["peg"], 2)),
     ("ROE 5y", _returns),
     ("Owner yield", lambda r: "" if r["financial"] else fmt_pct(r["oe_yield"], 1)),
+    ("Z", lambda r: _num(r["z"])),
     ("Sector", lambda r: r["sector"] or ""),
     ("Flags", lambda r: ", ".join(r["flags"])),
 ]
@@ -97,7 +99,7 @@ def buffett_page(results, treasury, as_of=None):
         "# Buffett-Munger-style stock screen",
         "",
         _updated(results, treasury, as_of) + f" {len(picks) + len(fin)} pass the core screen. "
-        "Back to the [overview](README.md) · [Lynch screen](LYNCH.md). "
+        "Back to the [overview](README.md). "
         "**A starting list for research, not advice.** The checks below find the numbers a great business leaves "
         "behind; whether its moat lasts and its managers are able and honest is the part you have to judge. "
         "Watch the Lynch type column: five good years for a shipping line or homebuilder (\"cyclical\") can be a "
@@ -122,39 +124,92 @@ def buffett_page(results, treasury, as_of=None):
     return "\n".join(parts) + "\n"
 
 
-def overview(results, treasury, as_of=None):
+def screens(cutoff):
+    """(short, name, page, test) for every screen, in the order the overview lists them."""
+    return [
+        ("Lynch", "Peter Lynch", "LYNCH.md", lynch_pick),
+        ("Buffett", "Buffett-Munger", "BUFFETT.md", buffett.is_pick),
+        ("Magic", "Greenblatt Magic Formula", "MAGIC.md", quant.magic_pick),
+        ("Piotroski", "Piotroski F-score", "PIOTROSKI.md", lambda r: quant.piotroski_pick(r, cutoff)),
+        ("Net-net", "Graham net-nets", "NETNETS.md", quant.netnet_pick),
+    ]
+
+
+MULTI_COLS = [
+    ("Ticker", _link),
+    ("Company", _name),
+    ("Passes", lambda r: ", ".join(r["passes"])),
+    ("Mkt cap", lambda r: _money(r["mcap"])),
+    ("P/E", lambda r: _num(r["pe"])),
+    ("PEG", lambda r: _num(r["peg"], 2)),
+    ("ROE 5y", _returns),
+    ("Owner yield", lambda r: "" if r["financial"] else fmt_pct(r["oe_yield"], 1)),
+    ("F", lambda r: "" if r["f_score"] is None else f"{r['f_score']}/{r['f_tests']}"),
+    ("Z", lambda r: _num(r["z"])),
+    ("Sector", lambda r: r["sector"] or ""),
+    ("Flags", lambda r: ", ".join(r["flags"])),
+]
+
+
+def overview(allres, results, treasury, cutoff, as_of=None):
     as_of = as_of or dt.datetime.now(dt.timezone.utc)
-    lynch_n = sum(screen.is_pick(r) for r in results)
-    lynch_f = sum(screen.is_pick(r, financials=True) for r in results)
-    bm_n = sum(buffett.is_pick(r) and not r["financial"] for r in results)
-    bm_f = sum(buffett.is_pick(r) and r["financial"] for r in results)
+    scr = screens(cutoff)
+    for r in allres:
+        r["passes"] = [short for short, _, _, test in scr if test(r)]
+    multi = sorted([r for r in allres if len(r["passes"]) >= 2],
+                   key=lambda r: (-len(r["passes"]), -min(r["score"], r["bm_score"]), -r["bm_score"]))
     both = sorted([r for r in results if lynch_pick(r) and buffett.is_pick(r)], key=both_rank)
     near = sorted([r for r in results if r not in both and min(r["score"], r["bm_score"]) >= 50
                    and "check data" not in r["flags"]], key=both_rank)
+    lines = [f"- [**{name}**]({page}): {sum(test(r) for r in allres)} picks. {BLURB[short]}"
+             for short, name, page, test in scr]
     parts = [
-        "# Lynch and Buffett-Munger stock screens",
+        "# Stock screens",
         "",
         _updated(results, treasury, as_of),
         "",
-        f"- [**Peter Lynch screen**](LYNCH.md): growth at a reasonable price. {lynch_n} picks, plus {lynch_f} financials.",
-        f"- [**Buffett-Munger screen**](BUFFETT.md): wonderful businesses at fair prices. {bm_n} picks, plus {bm_f} financials.",
+        *lines,
         "",
-        "The two investors look for different things. Lynch wants earnings growing faster than the P/E (PEG under 1), "
-        "with little debt. Buffett and Munger want high, steady returns on capital, cash that doesn't have to go back "
-        "into the business, and a price that pays a decent yield on those owner earnings. A company that passes both is "
-        "a high-quality business, still growing, that the market isn't charging much for. That is rare, and "
-        "worth asking why: sometimes the market knows something the numbers don't show yet.",
+        "**A starting list for research, not advice.** Every screen here reads the numbers a company reports; none "
+        "can tell you whether its products will still sell in five years. Passing several screens means the numbers "
+        "agree from several angles, which is worth a closer look, and worth asking why the market disagrees.",
         "",
-        "**A starting list for research, not advice.**",
+        "How have the screens done? See the [self-check](SELFCHECK.md): a backtest and a live record, updated weekly.",
         "",
-        _section("Pass both", "Picks on both screens, ranked by the weaker of the two scores.", both, BOTH_COLS),
-        _section("Close on both", "Score 50 or more on both screens without passing both. Usually one test fails "
-                 "(often debt, a cyclical label, or price); the flags and the two pages say which.",
+        "Jump to: [Most screens](#most-screens) · [Lynch and Buffett-Munger](#pass-both) · "
+        "[Altman Z-score](#altman-z-score)",
+        "",
+        _section("Most screens", "Companies on two or more of the five pick lists, most first.", multi, MULTI_COLS),
+        _section("Pass both", "On both the Lynch and the Buffett-Munger pick lists: a high-quality business, still "
+                 "growing, that the market isn't charging much for. Ranked by the weaker of the two scores.",
+                 both, BOTH_COLS),
+        _section("Close on both", "Score 50 or more on both of those screens without passing both. Usually one test "
+                 "fails (often debt, a cyclical label, or price); the flags and the two pages say which.",
                  near, BOTH_COLS, 30),
+        Z_HOW,
         "Code and how to run it: [USAGE.md](USAGE.md). The full table of every company and metric is the `screen-csv` "
         "artifact on each workflow run.",
     ]
     return "\n".join(parts) + "\n"
+
+
+BLURB = {
+    "Lynch": "Growth at a reasonable price: PEG under 1, little debt.",
+    "Buffett": "Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.",
+    "Magic": f"Greenblatt's top {quant.MAGIC_TOP}: high return on capital and a high earnings yield, ranked together.",
+    "Piotroski": "Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.",
+    "Net-net": "Graham's bargains: priced at two thirds of current assets minus all debts, or less.",
+}
+
+Z_HOW = """## Altman Z-score
+
+The **Z** column on every page is Edward Altman's 1968 bankruptcy-risk score:
+1.2 × working capital / assets + 1.4 × retained earnings / assets + 3.3 × operating profit / assets
++ 0.6 × market value / liabilities + 1.0 × sales / assets.
+Under 1.81 is the distress zone (flagged **distress (Z)**), 1.81–2.99 grey, over 2.99 safe. It was fitted to
+manufacturers, so read it loosely for service and software companies (whose low assets push it up) and companies
+that have bought back a lot of stock (whose low retained earnings push it down). Blank for financials.
+"""
 
 
 BM_HOW = """## How it works
