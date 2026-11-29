@@ -1,6 +1,6 @@
 # Lynch and Buffett-Munger stock screens
 
-Updated 2026-11-29 03:05 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-29 03:07 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
 - [**Peter Lynch screen**](LYNCH.md): growth at a reasonable price. 23 picks, plus 57 financials.
 - [**Buffett-Munger screen**](BUFFETT.md): wonderful businesses at fair prices. 114 picks, plus 57 financials.
