@@ -1,11 +1,40 @@
 {
  "banks": {
+  "10120": {
+   "alerts": [
+    "write-offs -0.1% to 6.8% of loans (annualised)",
+    "losing 1.2% of assets a year"
+   ],
+   "name": "American Trust and Savings Bank",
+   "state": "IA"
+  },
+  "10571": {
+   "alerts": [
+    "bad loans 2.7% to 5.2% of assets"
+   ],
+   "name": "Farmers and Merchants State Bank of Alpha",
+   "state": "MN"
+  },
+  "10816": {
+   "alerts": [
+    "losing 3.8% of assets a year"
+   ],
+   "name": "Grand Rivers Community Bank",
+   "state": "IL"
+  },
   "10988": {
    "alerts": [
     "bad loans 3.4% to 4.8% of assets"
    ],
    "name": "Stearns Bank National Association",
    "state": "MN"
+  },
+  "11317": {
+   "alerts": [
+    "bad loans 6.9% to 9.3% of assets"
+   ],
+   "name": "The Iuka State Bank",
+   "state": "IL"
   },
   "11785": {
    "alerts": [
@@ -22,12 +51,29 @@
    "name": "Union County Savings Bank",
    "state": "NJ"
   },
+  "12417": {
+   "alerts": [
+    "bad loans 2.5% to 3.6% of assets",
+    "Texas ratio 33% to 51%"
+   ],
+   "name": "Tri-Valley Bank",
+   "state": "IA"
+  },
   "13058": {
    "alerts": [
     "bad loans 3.9% to 5.0% of assets"
    ],
    "name": "Hiawatha National Bank",
    "state": "WI"
+  },
+  "13551": {
+   "alerts": [
+    "bad loans 4.8% to 8.4% of assets",
+    "Texas ratio 37% to 59%",
+    "deposits down 17% in a quarter"
+   ],
+   "name": "The State Exchange Bank",
+   "state": "OK"
   },
   "14185": {
    "alerts": [
@@ -52,6 +98,52 @@
    "name": "Blue Sky Bank",
    "state": "OK"
   },
+  "1556": {
+   "alerts": [
+    "bad loans 3.5% to 5.8% of assets",
+    "losing 3.8% of assets a year"
+   ],
+   "name": "Twin Cedars Bank",
+   "state": "IA"
+  },
+  "15930": {
+   "alerts": [
+    "losing 4.4% of assets a year"
+   ],
+   "name": "Maxwell State Bank",
+   "state": "IA"
+  },
+  "16126": {
+   "alerts": [
+    "bad loans 2.6% to 3.9% of assets",
+    "Texas ratio 38% to 59%"
+   ],
+   "name": "Citizens Bank of the Midwest",
+   "state": "MO"
+  },
+  "16247": {
+   "alerts": [
+    "losing 4.0% of assets a year"
+   ],
+   "name": "Neighbors Bank",
+   "state": "MO"
+  },
+  "16417": {
+   "alerts": [
+    "bad loans 4.9% to 6.7% of assets",
+    "Texas ratio 43% to 57%"
+   ],
+   "name": "Citizens Bank & Trust Company",
+   "state": "LA"
+  },
+  "16473": {
+   "alerts": [
+    "write-offs -0.0% to 6.9% of loans (annualised)",
+    "losing 1.5% of assets a year"
+   ],
+   "name": "First Bank",
+   "state": "KS"
+  },
   "16849": {
    "alerts": [
     "bad loans 1.2% to 3.1% of assets",
@@ -68,20 +160,20 @@
    "name": "Pilgrim Bank",
    "state": "TX"
   },
+  "16906": {
+   "alerts": [
+    "losing 2.0% of assets a year",
+    "tangible capital 10.5% to 7.9%"
+   ],
+   "name": "State Bank of Taunton",
+   "state": "MN"
+  },
   "16970": {
    "alerts": [
     "bad loans 2.2% to 3.3% of assets"
    ],
    "name": "Peoples Bank of  Kentucky, Inc.",
    "state": "KY"
-  },
-  "17388": {
-   "alerts": [
-    "losing 3.4% of assets a year",
-    "tangible capital 27.3% to 22.1%"
-   ],
-   "name": "M C Bank & Trust Company",
-   "state": "LA"
   },
   "1756": {
    "alerts": [
@@ -91,6 +183,13 @@
    "name": "Central Bank",
    "state": "AR"
   },
+  "17621": {
+   "alerts": [
+    "bad loans 2.1% to 3.2% of assets"
+   ],
+   "name": "Basile State Bank",
+   "state": "LA"
+  },
   "17739": {
    "alerts": [
     "bad loans 3.4% to 4.6% of assets"
@@ -98,13 +197,12 @@
    "name": "Plains State Bank",
    "state": "TX"
   },
-  "18463": {
+  "17878": {
    "alerts": [
-    "losing 4.6% of assets a year",
-    "tangible capital 56.0% to 29.0%"
+    "bad loans 3.0% to 4.2% of assets"
    ],
-   "name": "GreatAmerica Bank National Association",
-   "state": "IA"
+   "name": "Bank of Louisiana",
+   "state": "LA"
   },
   "18618": {
    "alerts": [
@@ -129,6 +227,27 @@
    "name": "Old Glory Bank",
    "state": "OK"
   },
+  "19689": {
+   "alerts": [
+    "bad loans 3.0% to 4.1% of assets"
+   ],
+   "name": "State Bank of Whittington",
+   "state": "IL"
+  },
+  "20026": {
+   "alerts": [
+    "losing 6.9% of assets a year"
+   ],
+   "name": "Eastern National Bank",
+   "state": "FL"
+  },
+  "2157": {
+   "alerts": [
+    "Texas ratio 90% to 128%"
+   ],
+   "name": "First State Bank of Randolph County",
+   "state": "GA"
+  },
   "22536": {
    "alerts": [
     "bad loans 4.8% to 6.7% of assets",
@@ -144,6 +263,13 @@
    "name": "Mauch Chunk Trust Company",
    "state": "PA"
   },
+  "25054": {
+   "alerts": [
+    "losing 2.6% of assets a year"
+   ],
+   "name": "Summit National Bank",
+   "state": "WY"
+  },
   "26451": {
    "alerts": [
     "bad loans 3.3% to 4.3% of assets"
@@ -158,6 +284,39 @@
    "name": "EvaBank",
    "state": "AL"
   },
+  "27010": {
+   "alerts": [
+    "write-offs 0.0% to 16.2% of loans (annualised)",
+    "losing 12.6% of assets a year",
+    "tangible capital 11.8% to 9.2%"
+   ],
+   "name": "Young Americans Bank",
+   "state": "CO"
+  },
+  "27015": {
+   "alerts": [
+    "losing 3.6% of assets a year"
+   ],
+   "name": "42 North Private Bank",
+   "state": "MA"
+  },
+  "27556": {
+   "alerts": [
+    "bad loans 3.1% to 4.1% of assets"
+   ],
+   "name": "Burling Bank",
+   "state": "IL"
+  },
+  "28480": {
+   "alerts": [
+    "bad loans 15.5% to 17.6% of assets",
+    "Texas ratio 231% to 288%",
+    "losing 3.6% of assets a year",
+    "tangible capital 5.5% to 4.7%"
+   ],
+   "name": "Columbia Savings and Loan Association",
+   "state": "WI"
+  },
   "29566": {
    "alerts": [
     "bad loans 0.3% to 36.5% of assets",
@@ -169,12 +328,35 @@
    "name": "United Fidelity Bank, fsb",
    "state": "IN"
   },
+  "29627": {
+   "alerts": [
+    "bad loans 0.0% to 4.4% of assets",
+    "Texas ratio 0% to 59%",
+    "tangible capital 15.9% to 6.4%"
+   ],
+   "name": "Second Federal Savings and Loan Association of Philadelphia",
+   "state": "PA"
+  },
   "29744": {
    "alerts": [
     "losing 4.4% of assets a year"
    ],
    "name": "FDIC #29744",
    "state": ""
+  },
+  "29980": {
+   "alerts": [
+    "losing 3.6% of assets a year"
+   ],
+   "name": "Midland Federal Savings and Loan Association",
+   "state": "IL"
+  },
+  "30152": {
+   "alerts": [
+    "bad loans 2.0% to 3.5% of assets"
+   ],
+   "name": "Milford Building and Loan Association",
+   "state": "IL"
   },
   "30996": {
    "alerts": [
@@ -206,6 +388,13 @@
    "name": "Monet Bank",
    "state": "TX"
   },
+  "32968": {
+   "alerts": [
+    "losing 3.8% of assets a year"
+   ],
+   "name": "Bank47",
+   "state": "AL"
+  },
   "33753": {
    "alerts": [
     "bad loans 3.5% to 5.1% of assets",
@@ -220,6 +409,14 @@
    ],
    "name": "BayFirst National Bank",
    "state": "FL"
+  },
+  "35314": {
+   "alerts": [
+    "write-offs 0.5% to 4.4% of loans (annualised)",
+    "losing 4.7% of assets a year"
+   ],
+   "name": "BHM Bank",
+   "state": "AL"
   },
   "35541": {
    "alerts": [
@@ -237,6 +434,29 @@
    "name": "FDIC #4048",
    "state": ""
   },
+  "4061": {
+   "alerts": [
+    "bad loans 1.3% to 4.6% of assets",
+    "Texas ratio 10% to 36%"
+   ],
+   "name": "ACB Bank",
+   "state": "OK"
+  },
+  "420": {
+   "alerts": [
+    "losing 8.2% of assets a year"
+   ],
+   "name": "Bank of Vici",
+   "state": "OK"
+  },
+  "57031": {
+   "alerts": [
+    "bad loans 0.4% to 1.8% of assets",
+    "losing 1.9% of assets a year"
+   ],
+   "name": "Champion Bank",
+   "state": "CO"
+  },
   "57576": {
    "alerts": [
     "bad loans 2.2% to 3.9% of assets"
@@ -250,6 +470,13 @@
    ],
    "name": "MainStreet Bank",
    "state": "VA"
+  },
+  "57884": {
+   "alerts": [
+    "losing 4.2% of assets a year"
+   ],
+   "name": "Paramount Bank",
+   "state": "MO"
   },
   "58063": {
    "alerts": [
@@ -281,12 +508,21 @@
    "name": "Varo Bank, National Association",
    "state": "UT"
   },
-  "59286": {
+  "59204": {
    "alerts": [
+    "bad loans 1.1% to 3.2% of assets",
     "losing 2.1% of assets a year"
    ],
-   "name": "Thrivent Bank",
-   "state": "UT"
+   "name": "Legacy Bank",
+   "state": "CA"
+  },
+  "59314": {
+   "alerts": [
+    "losing 1.3% of assets a year",
+    "tangible capital 11.9% to 9.8%"
+   ],
+   "name": "Icon Business Bank",
+   "state": "CA"
   },
   "6078": {
    "alerts": [
@@ -294,6 +530,28 @@
    ],
    "name": "One American Bank",
    "state": "SD"
+  },
+  "6100": {
+   "alerts": [
+    "losing 3.7% of assets a year",
+    "tangible capital 12.7% to 10.0%"
+   ],
+   "name": "Harpeth Bank & Trust",
+   "state": "TN"
+  },
+  "8110": {
+   "alerts": [
+    "bad loans 3.0% to 4.4% of assets"
+   ],
+   "name": "Kendall Bank",
+   "state": "KS"
+  },
+  "8681": {
+   "alerts": [
+    "losing 3.7% of assets a year"
+   ],
+   "name": "Lamont Bank of St. John",
+   "state": "WA"
   },
   "8853": {
    "alerts": [

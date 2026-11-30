@@ -1,6 +1,6 @@
 # Banks below tangible book
 
-Updated 2026-11-30 00:31 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 3 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
+Updated 2026-11-30 00:32 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 3 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
 
 273 listed banks over $100M; the median trades at 1.52× tangible book.
 
