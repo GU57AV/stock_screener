@@ -84,7 +84,7 @@ def banks_page(allres, treasury, stress=None, as_of=None):
                  "stress (see below). Never picked while the alert stands.", listed_alerts, alert_cols),
     ]
     if stress and stress.get("date"):
-        parts += [f"## Stress alerts: all FDIC-insured banks\n\nEvery insured bank over $250M, listed or private, whose "
+        parts += [f"## Stress alerts: all FDIC-insured banks\n\nEvery insured bank, listed or private, of any size, whose "
                   f"call report for {stress['date']} shows sudden stress against the quarter before: two or more "
                   "warning signs, or one severe one (bad loans up to 3%+ of assets, a Texas ratio of 100%+, losses of "
                   "2%+ of assets a year). Private banks can't be bought, but this is how to check the bank that holds "

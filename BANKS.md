@@ -1,6 +1,6 @@
 # Banks below tangible book
 
-Updated 2026-11-30 00:13 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 3 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
+Updated 2026-11-30 00:31 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,786 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026). 3 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
 
 273 listed banks over $100M; the median trades at 1.52× tangible book.
 
@@ -83,12 +83,16 @@ Listed banks whose own banks' latest FDIC call report shows sudden stress (see b
 
 ## Stress alerts: all FDIC-insured banks
 
-Every insured bank over $250M, listed or private, whose call report for 2026-09-30 shows sudden stress against the quarter before: two or more warning signs, or one severe one (bad loans up to 3%+ of assets, a Texas ratio of 100%+, losses of 2%+ of assets a year). Private banks can't be bought, but this is how to check the bank that holds your deposits.
+Every insured bank, listed or private, of any size, whose call report for 2026-09-30 shows sudden stress against the quarter before: two or more warning signs, or one severe one (bad loans up to 3%+ of assets, a Texas ratio of 100%+, losses of 2%+ of assets a year). Private banks can't be bought, but this is how to check the bank that holds your deposits.
 
 | Bank | Where | Owned by | Assets | NPA / assets | Texas ratio | CRE / capital | What changed |
 |---|---|---|---|---|---|---|---|
 | United Fidelity Bank, fsb | Evansville, IN | PEDCOR FINANCIAL LLC | 5.9B | 36.5% | 550% | 698% | bad loans 0.3% to 36.5% of assets; Texas ratio 2% to 550%; write-offs 0.0% to 14.3% of loans (annualised); losing 5.3% of assets a year; tangible capital 10.0% to 6.5% |
+| Columbia Savings and Loan Association | Milwaukee, WI |  | 19.7M | 17.6% | 288% | 0% | bad loans 15.5% to 17.6% of assets; Texas ratio 231% to 288%; losing 3.6% of assets a year; tangible capital 5.5% to 4.7% |
 | Midwest Regional Bank | Clayton, MO | MIDWEST REGIONAL BCORP INC | 920.4M | 6.7% | 59% | 311% | bad loans 5.4% to 6.7% of assets; Texas ratio 46% to 59%; losing 1.0% of assets a year |
+| Second Federal Savings and Loan Associat | Philadelphia, PA |  | 104.9M | 4.4% | 59% | 288% | bad loans 0.0% to 4.4% of assets; Texas ratio 0% to 59%; tangible capital 15.9% to 6.4% |
+| The State Exchange Bank | Lamont, OK | STATE EXCHANGE BANCSHARES INC | 79.1M | 8.4% | 59% | 121% | bad loans 4.8% to 8.4% of assets; Texas ratio 37% to 59%; deposits down 17% in a quarter |
+| Young Americans Bank | Denver, CO | YOUNG AMERICANS EDUCATION FOUNDA | 14.1M | 0.0% | 0% | 0% | write-offs 0.0% to 16.2% of loans (annualised); losing 12.6% of assets a year; tangible capital 11.8% to 9.2% |
 | SMBC MANUBANK | Los Angeles, CA | SUMITOMO MITSUI FINL GROUP INC | 3.4B | 0.2% | 1% | 146% | losing 3.5% of assets a year; deposits down 53% in a quarter |
 | BCB Community Bank | Bayonne, NJ | BCB BCORP INC | 3.0B | 1.5% | 13% | 372% | write-offs 0.8% to 5.1% of loans (annualised); losing 5.8% of assets a year |
 | Newtek Bank, National Association | Miami, FL | NEWTEKONE INC | 2.8B | 10.1% | 110% | 191% | bad loans 6.1% to 10.1% of assets; Texas ratio 65% to 110% |
@@ -97,8 +101,6 @@ Every insured bank over $250M, listed or private, whose call report for 2026-09-
 | First Arkansas Bank and Trust | Jacksonville, AR | FIRST ARKANSAS BANCSHARES INC | 1.1B | 3.1% | 47% | 222% | bad loans 1.2% to 3.1% of assets; Texas ratio 15% to 47% |
 | Central Bank | Little Rock, AR | CROSS COUNTY BANCSHARES INC | 981.7M | 5.6% | 54% | 245% | bad loans 4.5% to 5.6% of assets; Texas ratio 43% to 54% |
 | FDIC #4048 |  |  | 862.9M | 0.6% | 7% | 343% | write-offs 0.3% to 2.9% of loans (annualised); losing 1.8% of assets a year |
-| GreatAmerica Bank National Association | Cedar Rapids, IA | GREATAMERICA HOLDINGS INC | 835.0M | 0.1% | 0% | 1% | losing 4.6% of assets a year; tangible capital 56.0% to 29.0% |
-| M C Bank & Trust Company | Morgan City, LA | DMMS MANAGEMENT LLC | 819.4M | 2.6% | 12% | 118% | losing 3.4% of assets a year; tangible capital 27.3% to 22.1% |
 | MRV Banks | Sainte Genevieve, MO | MRV FINANCIAL CORP | 786.9M | 9.1% | 61% | 221% | bad loans 6.4% to 9.1% of assets; Texas ratio 44% to 61% |
 | Pilgrim Bank | Pittsburg, TX | PILGRIM BCORP | 745.8M | 2.3% | 29% | 231% | bad loans 0.1% to 2.3% of assets; Texas ratio 1% to 29% |
 | First State Bank and Trust Company, Inc. | Caruthersville, MO | FIRST ST BCORP COMBINED RETIREME | 704.4M | 5.6% | 59% | 162% | bad loans 3.5% to 5.6% of assets; Texas ratio 29% to 59% |
@@ -107,12 +109,24 @@ Every insured bank over $250M, listed or private, whose call report for 2026-09-
 | The Commercial National Bank of Brady | Brady, TX | COMMERCIAL NATIONAL CORP | 422.3M | 3.6% | 37% | 163% | bad loans 0.0% to 3.6% of assets; Texas ratio 0% to 37% |
 | First Secure Bank and Trust Co. | Palos Hills, IL | FIRST SECURE BANK GROUP INC | 353.5M | 6.7% | 53% | 363% | bad loans 4.8% to 6.7% of assets; Texas ratio 43% to 53% |
 | Varo Bank, National Association | Draper, UT | VARO MONEY INC | 347.6M | 0.2% | 1% | 0% | losing 26.9% of assets a year; tangible capital 17.2% to 11.2% |
+| Harpeth Bank & Trust | Franklin, TN | RECAP FINANCIAL VENTURES LLC | 232.9M | 0.6% | 6% | 161% | losing 3.7% of assets a year; tangible capital 12.7% to 10.0% |
+| Citizens Bank of the Midwest | Rolla, MO | NEWBURG INSURANCE AGENCY INC | 226.4M | 3.9% | 59% | 309% | bad loans 2.6% to 3.9% of assets; Texas ratio 38% to 59% |
+| Citizens Bank & Trust Company | Covington, LA |  | 179.9M | 6.7% | 57% | 171% | bad loans 4.9% to 6.7% of assets; Texas ratio 43% to 57% |
+| Icon Business Bank | Riverside, CA | ICON BCORP | 178.4M | 0.2% | 2% | 93% | losing 1.3% of assets a year; tangible capital 11.9% to 9.8% |
+| First Bank | Sterling, KS | CORONADO INC | 161.8M | 0.1% | 0% | 91% | write-offs -0.0% to 6.9% of loans (annualised); losing 1.5% of assets a year |
+| ACB Bank | Cherokee, OK | ALFALFA COUNTY BANCSHARES INC | 133.6M | 4.6% | 36% | 120% | bad loans 1.3% to 4.6% of assets; Texas ratio 10% to 36% |
+| Twin Cedars Bank | Bussey, IA | TWIN CEDARS BCORP INC | 108.7M | 5.8% | 42% | 172% | bad loans 3.5% to 5.8% of assets; losing 3.8% of assets a year |
+| Legacy Bank | Murrieta, CA | LEGACY BCORP | 103.6M | 3.2% | 34% | 108% | bad loans 1.1% to 3.2% of assets; losing 2.1% of assets a year |
+| Tri-Valley Bank | Randolph, IA |  | 78.5M | 3.6% | 51% | 132% | bad loans 2.5% to 3.6% of assets; Texas ratio 33% to 51% |
+| State Bank of Taunton | Taunton, MN | TAUNTON BANCSHARES INC | 45.7M | 0.9% | 10% | 74% | losing 2.0% of assets a year; tangible capital 10.5% to 7.9% |
+| Champion Bank | Parker, CO |  | 41.2M | 1.8% | 5% | 10% | bad loans 0.4% to 1.8% of assets; losing 1.9% of assets a year |
+| American Trust and Savings Bank | Lowden, IA | LOWDEN BANCSHARES INC | 27.0M | 5.2% | 45% | 1% | write-offs -0.1% to 6.8% of loans (annualised); losing 1.2% of assets a year |
+| BHM Bank | Birmingham, AL | CARVER FINANCIAL CORP | 17.4M | 4.3% | 33% | 35% | write-offs 0.5% to 4.4% of loans (annualised); losing 4.7% of assets a year |
 | Stearns Bank National Association | Saint Cloud, MN | STEARNS FINL SERVICES EMPLOYEE S | 3.3B | 4.8% | 28% | 129% | bad loans 3.4% to 4.8% of assets |
 | Monet Bank | Plano, TX |  | 2.3B | 4.8% | 10% | 27% | bad loans 3.8% to 4.8% of assets |
 | MainStreet Bank | Fairfax, VA | MAINSTREET BANCSHARES INC | 2.2B | 4.2% | 31% | 381% | bad loans 2.8% to 4.2% of assets |
 | Fidelity Co-operative Bank | Leominster, MA | MUTUAL BCORP | 1.3B | 4.3% | 42% | 196% | bad loans 3.3% to 4.3% of assets |
 | BayFirst National Bank | Saint Petersburg, FL | BAYFIRST FINANCIAL CORP | 1.1B | 1.3% | 10% | 102% | losing 4.3% of assets a year |
-| Thrivent Bank | Salt Lake City, UT |  | 889.2M | 0.2% | 0% | 45% | losing 2.1% of assets a year |
 | Plains State Bank | Humble, TX | PLAINS ACQUISITION CORP | 806.3M | 4.6% | 25% | 198% | bad loans 3.4% to 4.6% of assets |
 | Hiawatha National Bank | Hager City, WI | LAKE SHORE III CORP | 790.0M | 5.0% | 48% | 177% | bad loans 3.9% to 5.0% of assets |
 | Mauch Chunk Trust Company | Jim Thorpe, PA | MAUCH CHUNK TR FINANCIAL CORP | 662.9M | 0.6% | 220% | 6181% | Texas ratio 33% to 220% |
@@ -128,6 +142,26 @@ Every insured bank over $250M, listed or private, whose call report for 2026-09-
 | Old Glory Bank | Elmore City, OK | OLD GLORY HOLDING CO | 284.1M | 0.6% | 18% | 100% | losing 5.7% of assets a year |
 | One American Bank | Centerville, SD | ONE AMERICAN FINANCIAL CORP | 263.5M | 1.1% | 10% | 36% | losing 3.3% of assets a year |
 | VisionBank | Saint Louis Park, MN | VISION BANCSHARES INC | 262.9M | 3.6% | 35% | 363% | bad loans 2.1% to 3.6% of assets |
+| Burling Bank | Chicago, IL | BURLING BCORP INC | 209.2M | 4.1% | 25% | 108% | bad loans 3.1% to 4.1% of assets |
+| Kendall Bank | Overland Park, KS | NORTHEAST KS BANCSHARES INC | 209.1M | 4.4% | 38% | 241% | bad loans 3.0% to 4.4% of assets |
+| 42 North Private Bank | Canton, MA | 42 NORTH PRIVATE HOLDINGS INC | 183.6M | 0.0% | 0% | 153% | losing 3.6% of assets a year |
+| State Bank of Whittington | Benton, IL | WHITTINGTON BCORP INC | 180.8M | 4.1% | 37% | 47% | bad loans 3.0% to 4.1% of assets |
+| The Iuka State Bank | Salem, IL | IUKA BANCSHARES INC | 124.0M | 9.3% | 72% | 36% | bad loans 6.9% to 9.3% of assets |
+| Neighbors Bank | Clarence, MO | COLUMBIA BANCSHARES INC | 119.5M | 1.1% | 10% | 0% | losing 4.0% of assets a year |
+| Bank of Louisiana | New Orleans, LA | BOL BANCSHARES INC | 111.1M | 4.2% | 22% | 98% | bad loans 3.0% to 4.2% of assets |
+| Midland Federal Savings and Loan Associa | Bridgeview, IL | MIDLAND CAPITAL HOLDINGS CORP | 110.8M | 0.6% | 6% | 179% | losing 3.6% of assets a year |
+| Bank47 | Huntsville, AL |  | 102.2M | 0.6% | 7% | 233% | losing 3.8% of assets a year |
+| Basile State Bank | Basile, LA | BASILE BANCSHARES INC | 82.9M | 3.2% | 27% | 53% | bad loans 2.1% to 3.2% of assets |
+| First State Bank of Randolph County | Cuthbert, GA |  | 82.5M | 1.6% | 128% | 46% | Texas ratio 90% to 128% |
+| Paramount Bank | Hazelwood, MO | PARAMOUNT FINANCIAL GROUP INC | 80.4M | 0.3% | 2% | 117% | losing 4.2% of assets a year |
+| Summit National Bank | Hulett, WY | MODE ELEVEN BCORP | 64.2M | 0.1% | 5% | 314% | losing 2.6% of assets a year |
+| Eastern National Bank | Miami, FL | CORPOFIN CA | 60.9M | 0.0% | 0% | 320% | losing 6.9% of assets a year |
+| Lamont Bank of St. John | Saint John, WA |  | 53.2M | 31.3% | 483% | 0% | losing 3.7% of assets a year |
+| Farmers and Merchants State Bank of Alph | Alpha, MN |  | 48.8M | 5.2% | 47% | 79% | bad loans 2.7% to 5.2% of assets |
+| Maxwell State Bank | Maxwell, IA | AGCOM HOLDINGS INC | 30.6M | 1.0% | 7% | 0% | losing 4.4% of assets a year |
+| Milford Building and Loan Association | Milford, IL |  | 27.4M | 3.5% | 26% | 6% | bad loans 2.0% to 3.5% of assets |
+| Bank of Vici | Vici, OK | VICI BCORP | 25.7M | 0.4% | 15% | 308% | losing 8.2% of assets a year |
+| Grand Rivers Community Bank | Grand Chain, IL | MAIN STREET BANCSHARES INC | 15.1M | 7.4% | 83% | 166% | losing 3.8% of assets a year |
 
 ## How it works
 

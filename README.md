@@ -1,6 +1,6 @@
 # Stock screens
 
-Updated 2026-11-30 00:13 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-30 00:31 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
 - [**Peter Lynch**](LYNCH.md): 76 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 138 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
@@ -213,20 +213,20 @@ Score 50 or more on both of those screens without passing both. Usually one test
 
 ## Bank stress alerts
 
-FDIC-insured banks over $250M, listed or private, whose call report for 2026-09-30 shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, capital falling while losing money, or deposits running off. 41 today; the ten with the most warning signs below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). A new alert opens a GitHub issue on this repository.
+FDIC-insured banks of every size, listed or private, whose call report for 2026-09-30 shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, capital falling while losing money, or deposits running off. 75 today; the ten with the most warning signs below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). A new alert opens a GitHub issue on this repository.
 
 | Bank | Where | Owned by | Assets | NPA / assets | Texas ratio | CRE / capital | What changed |
 |---|---|---|---|---|---|---|---|
 | United Fidelity Bank, fsb | Evansville, IN | PEDCOR FINANCIAL LLC | 5.9B | 36.5% | 550% | 698% | bad loans 0.3% to 36.5% of assets; Texas ratio 2% to 550%; write-offs 0.0% to 14.3% of loans (annualised); losing 5.3% of assets a year; tangible capital 10.0% to 6.5% |
+| Columbia Savings and Loan Association | Milwaukee, WI |  | 19.7M | 17.6% | 288% | 0% | bad loans 15.5% to 17.6% of assets; Texas ratio 231% to 288%; losing 3.6% of assets a year; tangible capital 5.5% to 4.7% |
 | Midwest Regional Bank | Clayton, MO | MIDWEST REGIONAL BCORP INC | 920.4M | 6.7% | 59% | 311% | bad loans 5.4% to 6.7% of assets; Texas ratio 46% to 59%; losing 1.0% of assets a year |
+| Second Federal Savings and Loan Associat | Philadelphia, PA |  | 104.9M | 4.4% | 59% | 288% | bad loans 0.0% to 4.4% of assets; Texas ratio 0% to 59%; tangible capital 15.9% to 6.4% |
+| The State Exchange Bank | Lamont, OK | STATE EXCHANGE BANCSHARES INC | 79.1M | 8.4% | 59% | 121% | bad loans 4.8% to 8.4% of assets; Texas ratio 37% to 59%; deposits down 17% in a quarter |
+| Young Americans Bank | Denver, CO | YOUNG AMERICANS EDUCATION FOUNDA | 14.1M | 0.0% | 0% | 0% | write-offs 0.0% to 16.2% of loans (annualised); losing 12.6% of assets a year; tangible capital 11.8% to 9.2% |
 | SMBC MANUBANK | Los Angeles, CA | SUMITOMO MITSUI FINL GROUP INC | 3.4B | 0.2% | 1% | 146% | losing 3.5% of assets a year; deposits down 53% in a quarter |
 | BCB Community Bank | Bayonne, NJ | BCB BCORP INC | 3.0B | 1.5% | 13% | 372% | write-offs 0.8% to 5.1% of loans (annualised); losing 5.8% of assets a year |
 | Newtek Bank, National Association | Miami, FL | NEWTEKONE INC | 2.8B | 10.1% | 110% | 191% | bad loans 6.1% to 10.1% of assets; Texas ratio 65% to 110% |
 | Union County Savings Bank | Elizabeth, NJ |  | 1.4B | 0.3% |  |  | losing 1.9% of assets a year; tangible capital -1.6% to -5.0% |
-| Blue Sky Bank | Pawhuska, OK | N B C BANCSHARES PAWHUSKA INC | 1.4B | 4.6% | 51% | 277% | bad loans 2.5% to 4.6% of assets; Texas ratio 28% to 51% |
-| First Arkansas Bank and Trust | Jacksonville, AR | FIRST ARKANSAS BANCSHARES INC | 1.1B | 3.1% | 47% | 222% | bad loans 1.2% to 3.1% of assets; Texas ratio 15% to 47% |
-| Central Bank | Little Rock, AR | CROSS COUNTY BANCSHARES INC | 981.7M | 5.6% | 54% | 245% | bad loans 4.5% to 5.6% of assets; Texas ratio 43% to 54% |
-| FDIC #4048 |  |  | 862.9M | 0.6% | 7% | 343% | write-offs 0.3% to 2.9% of loans (annualised); losing 1.8% of assets a year |
 
 ## Altman Z-score
 

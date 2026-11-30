@@ -23,7 +23,7 @@ FIN_FIELDS = ("CERT,REPDTE,ASSET,EQ,INTAN,LNATRES,LNLSNET,LNRECONS,LNREMULT,LNRE
 FIN_URL = "https://api.fdic.gov/banks/financials?filters=REPDTE:{d}&fields=" + FIN_FIELDS + "&limit=10000"
 DOLLARS = ("ASSET", "EQ", "INTAN", "LNATRES", "LNLSNET", "LNRECONS", "LNREMULT", "LNRENROT", "NCLNLS", "ORE",
            "NETINC", "DEP")
-ALERT_MIN_ASSETS = 250e6
+ALERT_MIN_ASSETS = 0  # every insured bank, however small
 
 # The FDIC abbreviates holding company names; bring both sides to the same short forms.
 CANON = {"BANCORP": "BCORP", "BANCORPORATION": "BCORP", "FINANCIAL": "FINL", "BANCSHARES": "BCSHS",
@@ -158,7 +158,11 @@ def alerts(now, prev, year_ago=None):
 
 
 def serious(now, a):
-    """Worth an alert: two or more signals, or one severe one."""
+    """Worth an alert: two or more signals, or one severe one. Not when the only trouble is losses at a bank with
+    15%+ tangible capital: that is nearly always a newly opened bank losing money by plan, with plenty of cushion."""
+    credit = any(x.startswith(("bad loans", "Texas ratio", "write-offs", "deposits")) for x in a)
+    if not credit and (now["tce_ratio"] or 0) >= 0.15:
+        return False
     if len(a) >= 2:
         return True
     return bool(a) and ((now["texas"] or 0) >= 1.0 or (now["roa"] or 0) <= -2.0

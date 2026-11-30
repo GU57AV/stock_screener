@@ -247,7 +247,7 @@ def stress_section(stress):
     if not stress or not stress.get("date"):
         return "## Bank stress alerts\n\nFDIC call-report data unavailable this run.\n"
     banks = stress["banks"]
-    return (f"## Bank stress alerts\n\nFDIC-insured banks over $250M, listed or private, whose call report for "
+    return (f"## Bank stress alerts\n\nFDIC-insured banks of every size, listed or private, whose call report for "
             f"{stress['date']} shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, "
             f"capital falling while losing money, or deposits running off. {len(banks)} today; the ten with the most "
             f"warning signs below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). "
