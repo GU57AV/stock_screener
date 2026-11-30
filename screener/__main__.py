@@ -1,12 +1,12 @@
 """python -m screener [--dir .] [--csv screen.csv] [--ticker AAPL ...]
 
-Writes README.md (overview), LYNCH.md, BUFFETT.md, MAGIC.md, PIOTROSKI.md, NETNETS.md and BANKS.md into --dir.
+Writes README.md (overview), LYNCH.md, BUFFETT.md, MAGIC.md, PIOTROSKI.md, GRAHAM.md and BANKS.md into --dir.
 """
 import argparse
 import os
 import sys
 
-from . import bank_page, banks, buffett, data, fdic, insiders, pages, quant, quant_pages, report, screen, selfcheck
+from . import bank_page, banks, buffett, data, fdic, graham, insiders, pages, quant, quant_pages, report, screen, selfcheck
 
 
 def compute(market, f, treasury, as_of=None, log=lambda m: None):
@@ -18,6 +18,7 @@ def compute(market, f, treasury, as_of=None, log=lambda m: None):
         buffett.analyze(r, f, treasury[0])
         quant.analyze(r, f)
         banks.analyze(r, f)
+        graham.analyze(r, f)
     quant.add_headquarters(allres)
     insiders.add(allres, as_of, log)
     stress = fdic.analyze(allres, as_of, log)
@@ -62,7 +63,7 @@ def main(argv=None):
         "BUFFETT.md": pages.buffett_page(results, treasury),
         "MAGIC.md": quant_pages.magic_page(results, treasury),
         "PIOTROSKI.md": quant_pages.piotroski_page(results, treasury, cutoff),
-        "NETNETS.md": quant_pages.netnet_page(allres, treasury),
+        "GRAHAM.md": graham.graham_page(allres, results, treasury),
         "BANKS.md": bank_page.banks_page(allres, treasury, stress),
         "README.md": pages.overview(allres, results, treasury, cutoff, stress),
     }

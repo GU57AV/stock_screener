@@ -30,11 +30,12 @@ Each page explains its method and columns at the bottom.
 | `screener/data.py` | which SEC frames to fetch (and, for the backtest, which were filed by a past date), Nasdaq prices, CIK ↔ ticker, Treasury yield |
 | `screener/screen.py` | Lynch metrics, categories, score and pick rule |
 | `screener/buffett.py` | Buffett-Munger metrics, score and pick rule |
-| `screener/quant.py` | Magic Formula, Piotroski F-score, net-nets, Altman Z |
+| `screener/quant.py` | Magic Formula, Piotroski F-score, net-net figures, Altman Z |
 | `screener/banks.py`, `screener/bank_page.py` | the bank screen (price to tangible book) and BANKS.md |
 | `screener/insiders.py` | insider open-market buying and selling from SEC's Form 4 data sets |
 | `screener/report.py` | LYNCH.md and the CSV |
 | `screener/pages.py` | BUFFETT.md and the overview (README.md) |
-| `screener/quant_pages.py` | MAGIC.md, PIOTROSKI.md, NETNETS.md |
+| `screener/quant_pages.py` | MAGIC.md, PIOTROSKI.md |
+| `screener/graham.py` | Graham's enterprising-investor screen and GRAHAM.md (with net-nets for reference) |
 | `screener/selfcheck.py` | the self-check: backtest, live record, score diagnostics, SELFCHECK.md |
 | `screener/__main__.py` | runs everything, writes the pages and the weekly snapshot |

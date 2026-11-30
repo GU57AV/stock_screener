@@ -1,7 +1,7 @@
 """The Buffett-Munger page (BUFFETT.md) and the overview with companies that do well on both screens (README.md)."""
 import datetime as dt
 
-from . import banks, buffett, insiders, quant, screen
+from . import banks, buffett, graham, insiders, quant, screen
 from .report import _link, _money, _name, _num, fmt_pct
 from .screen import MIN_MCAP
 
@@ -140,7 +140,7 @@ def screens(cutoff):
         ("Buffett", "Buffett-Munger", "BUFFETT.md", buffett.is_pick),
         ("Magic", "Greenblatt Magic Formula", "MAGIC.md", quant.magic_pick),
         ("Piotroski", "Piotroski F-score", "PIOTROSKI.md", lambda r: quant.piotroski_pick(r, cutoff)),
-        ("Net-net", "Graham net-nets", "NETNETS.md", quant.netnet_pick),
+        ("Graham", "Graham's enterprising investor", "GRAHAM.md", graham.pick),
         ("Bank", "Banks below tangible book", "BANKS.md", banks.pick),
     ]
 
@@ -224,8 +224,8 @@ def top10(allres, results, cutoff):
         ("Piotroski", sorted((r for r in results if scr["Piotroski"][2](r)),
                              key=lambda r: (-r["f_score"], -(r["book_to_price"] or 0))),
          "F", lambda r: f"{r['f_score']}/{r['f_tests']}"),
-        ("Net-net", sorted((r for r in allres if scr["Net-net"][2](r)), key=lambda r: r["price_to_ncav"]),
-         "Price/NCAV", lambda r: _num(r["price_to_ncav"], 2)),
+        ("Graham", sorted((r for r in results if scr["Graham"][2](r)), key=lambda r: r["price_to_ntb"]),
+         "Price / net tangible assets", lambda r: _num(r["price_to_ntb"], 2)),
         ("Bank", sorted((r for r in allres if scr["Bank"][2](r)), key=lambda r: r["p_tbv"]),
          "P/TBV", lambda r: _num(r["p_tbv"], 2)),
     ]
@@ -259,7 +259,7 @@ BLURB = {
     "Buffett": "Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.",
     "Magic": f"Greenblatt's top {quant.MAGIC_TOP}: high return on capital and a high earnings yield, ranked together.",
     "Piotroski": "Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.",
-    "Net-net": "Graham's bargains: priced at two thirds of current assets minus all debts, or less.",
+    "Graham": "Sound companies near the value of their tangible assets: strong balance sheet, steady earnings, a dividend.",
     "Bank": "Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.",
 }
 

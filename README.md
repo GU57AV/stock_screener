@@ -1,12 +1,12 @@
 # Stock screens
 
-Updated 2026-11-29 23:09 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
+Updated 2026-11-30 00:07 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,829 US-listed companies over $250M screened. 10-year Treasury 4.94% (from 11/27/2026).
 
 - [**Peter Lynch**](LYNCH.md): 76 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 138 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
 - [**Greenblatt Magic Formula**](MAGIC.md): 30 picks. Greenblatt's top 30: high return on capital and a high earnings yield, ranked together.
 - [**Piotroski F-score**](PIOTROSKI.md): 25 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
-- [**Graham net-nets**](NETNETS.md): 4 picks. Graham's bargains: priced at two thirds of current assets minus all debts, or less.
+- [**Graham's enterprising investor**](GRAHAM.md): 8 picks. Sound companies near the value of their tangible assets: strong balance sheet, steady earnings, a dividend.
 - [**Banks below tangible book**](BANKS.md): 3 picks. Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.
 
 **A starting list for research, not advice.** Every screen here reads the numbers a company reports; none can tell you whether its products will still sell in five years. Passing several screens means the numbers agree from several angles, which is worth a closer look, and worth asking why the market disagrees.
@@ -46,6 +46,8 @@ Companies on two or more of the six pick lists, most first. P/TBV (price to tang
 | [ADBE](https://finance.yahoo.com/quote/ADBE) | Adobe Inc. | Buffett, Magic | 90.6B | 12.4 | 1.98 | 40% | 9.1% | 7/9 | 7.0 |  | 1 bought $1.9M | Technology |  |
 | [ACN](https://finance.yahoo.com/quote/ACN) | Accenture plc | Buffett, Magic | 160.8B | 19.2 | 2.83 | 27% | 6.4% | 5/8 | 4.4 |  | sold $12K | Consumer Discretionary |  |
 | [BKNG](https://finance.yahoo.com/quote/BKNG) | Booking Holdings Inc. | Buffett, Magic | 111.2B | 15.5 | 0.74 | 70%ᶜ | 7.2% | 5/8 | 6.1 |  | sold $1.0M | Consumer Discretionary | negative equity, slowing |
+| [SD](https://finance.yahoo.com/quote/SD) | SandRidge Energy Inc. | Piotroski, Graham | 445.5M | 4.6 |  | 28% | 13.3% | 8/8 | 1.7 |  |  | Energy | distress (Z) |
+| [SEB](https://finance.yahoo.com/quote/SEB) | Seaboard Corporation | Piotroski, Graham | 3.5B | 6.4 |  | 8% | 2.1% | 8/9 | 3.1 |  |  | Industrials | inventory > sales, slowing |
 | [MO](https://finance.yahoo.com/quote/MO) | Altria Group Inc. | Buffett, Magic | 126.8B | 15.6 | 2.43 | 34%ᶜ | 7.0% | 7/9 | 5.1 |  | 1 bought $101K | Health Care | negative equity |
 
 ## Top 10 of each screen
@@ -120,16 +122,20 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 
 [All 25 →](PIOTROSKI.md)
 
-### [Graham net-nets](NETNETS.md)
+### [Graham's enterprising investor](GRAHAM.md)
 
-| Ticker | Company | Mkt cap | P/E | Price/NCAV | Z | Flags |
+| Ticker | Company | Mkt cap | P/E | Price / net tangible assets | Z | Flags |
 |---|---|---|---|---|---|---|
-| [LSF](https://finance.yahoo.com/quote/LSF) | Laird Superfood Inc. | 23.1M |  | 0.48 | 0.3 | inventory > sales, distress (Z) |
-| [AMRN](https://finance.yahoo.com/quote/AMRN) | Amarin Corporation plc | 230.1M |  | 0.54 | -2.2 | distress (Z) |
-| [MIND](https://finance.yahoo.com/quote/MIND) | MIND Technology Inc. | 21.2M |  | 0.58 | 0.7 | earnings falling, distress (Z) |
-| [LAES](https://finance.yahoo.com/quote/LAES) | SEALSQ Corp | 238.4M |  | 0.59 | 3.9 |  |
+| [SHOE](https://finance.yahoo.com/quote/SHOE) | Shoe Station Group Inc. | 303.4M | 12.5 | 0.49 | 2.9 | earnings falling, slowing |
+| [SEB](https://finance.yahoo.com/quote/SEB) | Seaboard Corporation | 3.5B | 6.4 | 0.66 | 3.1 | inventory > sales, slowing |
+| [SD](https://finance.yahoo.com/quote/SD) | SandRidge Energy Inc. | 445.5M | 4.6 | 0.78 | 1.7 | distress (Z) |
+| [ESEA](https://finance.yahoo.com/quote/ESEA) | Euroseas Ltd. | 425.9M | 3.1 | 0.82 | 2.8 | slowing |
+| [RNGR](https://finance.yahoo.com/quote/RNGR) | Ranger Energy Services Inc. | 259.3M | 16.6 | 0.87 | 2.8 |  |
+| [CTVA](https://finance.yahoo.com/quote/CTVA) | Corteva Inc. | 5.5B | 7.2 | 0.88 |  | earnings falling, slowing |
+| [HOG](https://finance.yahoo.com/quote/HOG) | Harley-Davidson Inc. | 3.5B |  | 1.16 | 2.4 | earnings falling, slowing |
+| [KMT](https://finance.yahoo.com/quote/KMT) | Kennametal Inc. | 1.7B | 2.9 | 1.16 | 2.7 | inventory > sales, growth > sales |
 
-[All 4 →](NETNETS.md)
+[All 8 →](GRAHAM.md)
 
 ### [Banks below tangible book](BANKS.md)
 

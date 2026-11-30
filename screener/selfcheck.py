@@ -201,7 +201,7 @@ def live_record(market, out_dir):
         if not big:
             continue
         row = {"date": d, "bench": statistics.mean(big), "missing": len(snap) - len(chg)}
-        for short in ("Lynch", "Buffett", "Magic", "Piotroski", "Net-net", "Bank"):
+        for short in ("Lynch", "Buffett", "Magic", "Piotroski", "Graham", "Bank"):
             xs = [v[0] for v in chg.values() if short in v[1]]
             row[short] = (statistics.mean(xs), len(xs)) if xs else None
         rows.append(row)
@@ -215,7 +215,7 @@ def pct(x, sign=True):
 
 
 def page(periods, live, coverage):
-    names = ["Lynch", "Buffett", "Magic", "Piotroski", "Net-net", "Bank"]
+    names = ["Lynch", "Buffett", "Magic", "Piotroski", "Graham", "Bank"]
     out = ["# Self-check: how the screens have done", "",
            f"Updated {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC. Back to the [overview](README.md). "
            "Past results, measured with known biases (below), say little about the future; use this to find which "
@@ -225,8 +225,8 @@ def page(periods, live, coverage):
         out += ["## Backtest", "",
                 f"Every screen rerun as of each date below with only the filings due by then, then held {HORIZON_MONTHS} "
                 "months (total return, dividends included). **Excess** = the pick list's average return minus the "
-                "average stock screened that day (equal weight, over $250M; over $20M for net-nets; the average bank "
-                "over $100M for banks). **Beat** = share "
+                "average stock screened that day (equal weight, over $250M; the average bank over $100M for banks). "
+                "**Beat** = share "
                 "of picks that did better than that average.", ""]
         out.append("| Screen | Dates | Avg picks | Avg return | Avg excess | Dates ahead | Beat |")
         out.append("|---|---|---|---|---|---|---|")

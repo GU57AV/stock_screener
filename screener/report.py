@@ -11,7 +11,7 @@ CSV_FIELDS = ["ticker", "name", "category", "score", "pick", "mcap", "price", "p
               "bm_score", "bm_pick", "roe_avg", "roe_min", "roc", "fcf_conversion", "capex_ratio", "debt_years",
               "gross_margin", "margin_range", "owner_earnings", "oe_yield", "down_years",
               "mf_rank", "mf_ey", "mf_roc", "f_score", "f_tests", "ncav", "price_to_ncav", "z",
-              "ins_buyers", "ins_buy", "ins_sell", "p_tbv", "tce_ratio", "roa", "npa_ratio", "texas", "cre_conc",
+              "ins_buyers", "ins_buy", "ins_sell", "p_tbv", "tce_ratio", "roa", "npa_ratio", "texas", "cre_conc", "price_to_ntb", "current_ratio",
               "fdic_alerts", "cik"]
 
 

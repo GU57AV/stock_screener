@@ -1,10 +1,10 @@
 # Self-check: how the screens have done
 
-Updated 2026-11-29 23:07 UTC. Back to the [overview](README.md). Past results, measured with known biases (below), say little about the future; use this to find which rules help and which don't, not to predict returns.
+Updated 2026-11-30 00:10 UTC. Back to the [overview](README.md). Past results, measured with known biases (below), say little about the future; use this to find which rules help and which don't, not to predict returns.
 
 ## Backtest
 
-Every screen rerun as of each date below with only the filings due by then, then held 12 months (total return, dividends included). **Excess** = the pick list's average return minus the average stock screened that day (equal weight, over $250M; over $20M for net-nets; the average bank over $100M for banks). **Beat** = share of picks that did better than that average.
+Every screen rerun as of each date below with only the filings due by then, then held 12 months (total return, dividends included). **Excess** = the pick list's average return minus the average stock screened that day (equal weight, over $250M; the average bank over $100M for banks). **Beat** = share of picks that did better than that average.
 
 | Screen | Dates | Avg picks | Avg return | Avg excess | Dates ahead | Beat |
 |---|---|---|---|---|---|---|
@@ -12,22 +12,22 @@ Every screen rerun as of each date below with only the filings due by then, then
 | Buffett | 9 | 111 | +9.6% | **+5.1%** | 7 of 9 | 56% |
 | Magic | 9 | 30 | +5.9% | **+1.4%** | 6 of 9 | 49% |
 | Piotroski | 9 | 24 | +8.4% | **+3.9%** | 5 of 9 | 48% |
-| Net-net | 6 | 2 | +16.3% | **-4.3%** | 1 of 6 | 32% |
+| Graham | 9 | 4 | +27.9% | **+23.5%** | 7 of 9 | 61% |
 | Bank | 9 | 9 | +15.3% | **+5.9%** | 8 of 9 | 52% |
 
 By date (pick list's return / average stock's return):
 
-| As of | Average stock | Lynch | Buffett | Magic | Piotroski | Net-net | Bank |
+| As of | Average stock | Lynch | Buffett | Magic | Piotroski | Graham | Bank |
 |---|---|---|---|---|---|---|---|
-| 2021-06-30 | -25.1% | -9.5% (83) | -9.9% (96) | -16.6% (30) | +3.6% (14) |  | +1.1% (7) |
-| 2021-12-31 | -22.4% | -11.7% (92) | -12.0% (87) | -11.3% (30) | -4.9% (20) |  | -4.5% (11) |
-| 2022-06-30 | +8.6% | -0.4% (158) | +14.7% (128) | +14.1% (30) | +13.8% (46) | +45.6% (2) | -7.9% (11) |
-| 2022-12-31 | +14.4% | +15.0% (114) | +22.0% (132) | +22.5% (30) | +12.1% (38) | +11.6% (3) | +9.9% (8) |
-| 2023-06-30 | +5.7% | +22.7% (130) | +19.0% (122) | +8.7% (30) | +6.6% (16) |  | +19.0% (16) |
-| 2023-12-31 | +10.3% | +20.6% (91) | +16.4% (109) | +15.7% (30) | -1.2% (16) | +13.5% (1) | +17.2% (7) |
-| 2024-06-30 | +9.2% | +22.9% (104) | +18.8% (112) | +8.9% (30) | -6.5% (25) | +2.6% (4) | +30.0% (9) |
-| 2024-12-31 | +8.1% | +10.2% (76) | +3.9% (100) | +4.7% (30) | +2.2% (26) | +2.3% (2) | +27.1% (3) |
-| 2025-06-30 | +31.7% | +17.8% (54) | +13.1% (117) | +6.4% (30) | +49.9% (18) | +22.0% (3) | +46.2% (6) |
+| 2021-06-30 | -25.1% | -9.5% (83) | -9.9% (96) | -16.6% (30) | +3.6% (14) | +8.7% (3) | +1.1% (7) |
+| 2021-12-31 | -22.4% | -11.7% (92) | -12.0% (87) | -11.3% (30) | -4.9% (20) | +13.0% (2) | -4.5% (11) |
+| 2022-06-30 | +8.6% | -0.4% (158) | +14.7% (128) | +14.1% (30) | +13.8% (46) | +47.1% (3) | -7.9% (11) |
+| 2022-12-31 | +14.4% | +15.0% (114) | +22.0% (132) | +22.5% (30) | +12.1% (38) | +20.2% (6) | +9.9% (8) |
+| 2023-06-30 | +5.7% | +22.7% (130) | +19.0% (122) | +8.7% (30) | +6.6% (16) | +2.7% (4) | +19.0% (16) |
+| 2023-12-31 | +10.3% | +20.6% (91) | +16.4% (109) | +15.7% (30) | -1.2% (16) | +9.2% (5) | +17.2% (7) |
+| 2024-06-30 | +9.2% | +22.9% (104) | +18.8% (112) | +8.9% (30) | -6.5% (25) | +19.6% (4) | +30.0% (9) |
+| 2024-12-31 | +8.1% | +10.2% (76) | +3.9% (100) | +4.7% (30) | +2.2% (26) | +35.4% (4) | +27.1% (3) |
+| 2025-06-30 | +31.7% | +17.8% (54) | +13.1% (117) | +6.4% (30) | +49.9% (18) | +95.5% (5) | +46.2% (6) |
 
 ## Do the scores sort stocks the right way?
 
