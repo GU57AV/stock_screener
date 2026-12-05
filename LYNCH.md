@@ -1,6 +1,6 @@
 # Peter Lynch-style stock screen
 
-Updated 2026-12-04 11:05 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,835 US-listed companies over $250M screened, 17 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
+Updated 2026-12-05 03:41 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,838 US-listed companies over $250M screened, 17 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · [Stalwarts](#stalwarts) · [Slow growers](#slow-growers) · [Asset plays](#asset-plays) · [Turnarounds](#turnarounds) · [Insider buying](#insider-buying) · [Cyclicals](#cyclicals) · [How it works](#how-it-works)
 
@@ -71,7 +71,7 @@ Earnings growing 20% a year or more. Lynch's favourite, as long as the price has
 | [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical Inc. | 80 | 9.7B | 17.4 | 39% | 0.44 | 0.0% | 2.26 | 0? | 5% | 9.5 | sold $10.7M |  |
 | [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | 75 | 3.4B | 10.3 | 21% | 0.49 | 0.0% | 2.05 | 0.25 | 11% | 5.2 |  | growth > sales |
 | [KBDC](https://finance.yahoo.com/quote/KBDC) | Kayne Anderson BDC Inc. | 72 | 790.6M | 14.0 | 27% | 0.52 | 15.6% | 3.04 | 0? | 3% |  | 2 bought $12.7M | earnings falling |
-| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Company | 67 | 7.6B | 14.1 | 23% | 0.63 | 0.0% | 1.59 | 0? | 8% | 5.8 | sold $11.4M | growth > sales |
+| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Company | 67 | 7.6B | 12.9 | 23% | 0.57 | 0.0% | 1.75 | 0? | 10% | 5.5 | sold $11.4M | growth > sales |
 | [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | 67 | 24.1B | 19.5 | 21% | 0.93 | 0.0% | 1.07 | 0? | 9% | 22.5 | 1 bought $864K |  |
 | [WDC](https://finance.yahoo.com/quote/WDC) | Western Digital Corporation | 65 | 123.4B | 12.3 | 37% | 0.33 | 0.1% | 3.01 | 0.00 | 1% | 18.1 | sold $19.0M | growth > sales |
 | [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | 65 | 2.5B | 14.7 | 30% | 0.50 | 0.0% | 2.02 | 0? | 17% | 4.4 | sold $11.3M | inventory > sales |
@@ -115,7 +115,7 @@ Big companies (over $10B) growing 10–20%. Buy at a sensible PEG, sell after a 
 | [COR](https://finance.yahoo.com/quote/COR) | Cencora Inc. | 34 | 67.1B | 19.3 | 18% | 1.09 | 0.7% | 0.96 | 3.17 | -9% | 4.6 | 2 bought $2.3M | high debt |
 | [BR](https://finance.yahoo.com/quote/BR) | Broadridge Financial Soluti… | 34 | 20.2B | 19.2 | 15% | 1.24 | 2.2% | 0.92 | 1.28 | -15% | 4.2 | 1 bought $1.0M | high debt |
 | [PAYC](https://finance.yahoo.com/quote/PAYC) | Paycom Software Inc. | 34 | 11.2B | 22.0 | 17% | 1.28 | 0.8% | 0.82 | 1.06 | -5% | 2.5 | sold $1.6M | high debt, slowing |
-| [CRM](https://finance.yahoo.com/quote/CRM) | Salesforce Inc. | 33 | 150.5B | 15.7 | 13% | 1.22 | 1.1% | 0.89 | 0.96 | -21% | 2.2 | 3 bought $27.5M |  |
+| [CRM](https://finance.yahoo.com/quote/CRM) | Salesforce Inc. | 33 | 145.5B | 15.1 | 13% | 1.18 | 1.1% | 0.92 | 0.96 | -22% | 2.2 | 3 bought $27.5M |  |
 | [ATO](https://finance.yahoo.com/quote/ATO) | Atmos Energy Corporation | 33 | 29.5B | 20.7 | 15% | 1.36 | 2.2% | 0.84 | 0.63 | -33% | 1.6 | 1 bought $50K | distress (Z) |
 | [NTES](https://finance.yahoo.com/quote/NTES) | NetEase Inc. American Depos… | 32 | 66.1B | 13.7 | 15% | 0.93 | 3.0% | 1.30 | 0? |  | 7.6 | sold $1.4M |  |
 

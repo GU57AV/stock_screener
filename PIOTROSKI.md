@@ -1,6 +1,6 @@
 # Piotroski F-score
 
-Updated 2026-12-04 11:05 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,835 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026). 22 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Piotroski's finding was that most cheap stocks are cheap for good reason, but the ones whose accounts are improving on most fronts beat the rest by a wide margin.
+Updated 2026-12-05 03:41 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,838 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026). 21 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Piotroski's finding was that most cheap stocks are cheap for good reason, but the ones whose accounts are improving on most fronts beat the rest by a wide margin.
 
 ## Picks
 
@@ -22,7 +22,6 @@ In the cheapest fifth by book value (book/price 0.76 or more) with an F-score of
 | [VFF](https://finance.yahoo.com/quote/VFF) | Village Farms International… | 8/9 | no new shares | 1.08 | 297.8M | 13.3 |  | Consumer Staples | inventory > sales, earnings falling, growth > sales |
 | [SCSC](https://finance.yahoo.com/quote/SCSC) | ScanSource Inc. | 8/9 | current ratio up | 1.04 | 881.2M | 13.0 | 3.0 | Technology | slowing |
 | [MLKN](https://finance.yahoo.com/quote/MLKN) | MillerKnoll Inc. | 8/9 | gross margin up | 1.01 | 1.3B | 13.7 | 1.8 | Consumer Discretionary |  |
-| [NVGS](https://finance.yahoo.com/quote/NVGS) | Navigator Gas plc | 8/8 |  | 1.01 | 1.2B | 12.3 | 1.5 | Consumer Discretionary | growth > sales, distress (Z) |
 | [LZB](https://finance.yahoo.com/quote/LZB) | La-Z-Boy Incorporated | 8/9 | current ratio up | 0.94 | 1.1B | 15.1 | 2.5 | Consumer Discretionary | earnings falling, slowing |
 | [SFD](https://finance.yahoo.com/quote/SFD) | Smithfield Foods Inc. | 8/9 | no new shares | 0.94 | 7.5B | 8.3 | 3.3 | Consumer Staples |  |
 | [CENTA](https://finance.yahoo.com/quote/CENTA) | Central Garden & Pet Company | 8/9 | asset turnover up | 0.91 | 1.9B | 10.4 | 2.6 | Consumer Discretionary |  |
@@ -41,8 +40,8 @@ All nine tests passed but too expensive for Piotroski's screen. Strong, improvin
 | [OTEX](https://finance.yahoo.com/quote/OTEX) | Open Text Corporation | 9/9 |  | 0.74 | 5.5B | 8.5 | 1.3 | Technology | high debt, distress (Z) |
 | [NWPX](https://finance.yahoo.com/quote/NWPX) | NWPX Infrastructure Inc. | 9/9 |  | 0.50 | 868.9M | 16.2 | 4.0 | Industrials | inventory > sales, slowing |
 | [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters Inc. | 9/9 |  | 0.47 | 6.1B | 10.6 | 4.1 | Consumer Discretionary | slowing, growth > sales |
+| [SIG](https://finance.yahoo.com/quote/SIG) | Signet Jewelers Limited | 9/9 |  | 0.45 | 3.8B | 9.8 | 3.3 | Consumer Discretionary |  |
 | [HAYW](https://finance.yahoo.com/quote/HAYW) | Hayward Holdings Inc. | 9/9 |  | 0.45 | 3.5B | 20.7 | 2.7 | Industrials | slowing |
-| [SIG](https://finance.yahoo.com/quote/SIG) | Signet Jewelers Limited | 9/9 |  | 0.44 | 3.9B | 10.2 | 3.3 | Consumer Discretionary |  |
 | [NGVC](https://finance.yahoo.com/quote/NGVC) | Natural Grocers by Vitamin … | 9/9 |  | 0.39 | 616.9M | 13.3 | 3.4 | Consumer Staples |  |
 | [CRUS](https://finance.yahoo.com/quote/CRUS) | Cirrus Logic Inc. | 9/9 |  | 0.38 | 5.8B | 14.0 | 10.8 | Technology |  |
 | [PNR](https://finance.yahoo.com/quote/PNR) | Pentair plc. Ordinary Share | 9/9 |  | 0.34 | 11.3B | 18.5 | 4.2 | Industrials |  |

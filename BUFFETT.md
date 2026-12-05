@@ -1,6 +1,6 @@
 # Buffett-Munger-style stock screen
 
-Updated 2026-12-04 11:05 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,835 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026). 135 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
+Updated 2026-12-05 03:41 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,838 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026). 135 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Cyclicals that pass](#cyclicals-that-pass) · [Wonderful, not cheap](#wonderful-not-cheap) · [How it works](#how-it-works)
 
@@ -49,6 +49,7 @@ Return on equity averaging 15%+ over five years and never below 10%, profitable 
 | [NSSC](https://finance.yahoo.com/quote/NSSC) | NAPCO Security Technologies… | 85 | 1.2B | 23% | 17% | 23% | 113% | 4% | 0? | 59% | 26.2 | 4.5% | 24.6 | steady grower |
 | [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | 85 | 9.9B | 24% | 17% | 47% | 174% | 16% | 0.3 | 23% | 17.9 | 4.0% | 4.7 | fast grower |
 | [DRI](https://finance.yahoo.com/quote/DRI) | Darden Restaurants Inc. | 85 | 27.6B | 47% | 43% | 14% | 98% | 38% | 1.4 | 20% | 23.3 | 3.9% | 2.6 | slow grower |
+| [ULTA](https://finance.yahoo.com/quote/ULTA) | Ulta Beauty Inc. | 85 | 26.7B | 55% | 41% | 46% | 84% | 29% | 0? | 39% | 21.7 | 3.8% | 5.9 | slow grower |
 | [EXLS](https://finance.yahoo.com/quote/EXLS) | ExlService Holdings Inc. | 85 | 6.8B | 21% | 17% | 23% | 107% | 18% | 2.0 | 38% | 26.1 | 3.3% | 6.5 | fast grower |
 | [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | 85 | 245.4B | 31% | 22% | 32% | 93% | 6% | 1.2 |  | 16.6 | 3.2% | 7.9 | fast grower |
 | [PAYC](https://finance.yahoo.com/quote/PAYC) | Paycom Software Inc. | 85 | 11.2B | 26% | 22% | 26% | 80% | 39% | 1.7 | 83% | 22.0 | 3.1% | 2.5 | stalwart |
@@ -59,7 +60,6 @@ Return on equity averaging 15%+ over five years and never below 10%, profitable 
 | [KRT](https://finance.yahoo.com/quote/KRT) | Karat Packaging Inc. | 84 | 700.5M | 19% | 17% | 12% | 139% | 3% | 0? | 37% | 14.8 | 6.2% | 5.8 | steady grower |
 | [VNT](https://finance.yahoo.com/quote/VNT) | Vontier Corporation | 82 | 6.1B | 51% | 33% | 3% | 98% | 15% | 3.9 | 45% | 17.8 | 6.4% | 3.3 | slow grower |
 | [RPM](https://finance.yahoo.com/quote/RPM) | RPM International Inc. | 82 | 13.8B | 23% | 20% | 6% | 109% | 24% | 3.0 | 41% | 19.9 | 5.1% |  | slow grower |
-| [CHRW](https://finance.yahoo.com/quote/CHRW) | C.H. Robinson Worldwide Inc. | 82 | 17.1B | 39% | 23% | 3% | 151% | 3% | 2.5 |  | 25.6 | 4.1% | 6.7 | slow grower |
 
 ## Financials
 
@@ -111,7 +111,7 @@ Pass every test but earn their living in a boom-and-bust industry (shipping, hom
 | [ALV](https://finance.yahoo.com/quote/ALV) | Autoliv Inc. | 81 | 8.6B | 22% | 16% | 31% | 86% | 50% | 2.3 | 19% | 13.9 | 6.2% | 3.0 | cyclical |
 | [LECO](https://finance.yahoo.com/quote/LECO) | Lincoln Electric Holdings I… | 81 | 14.6B | 38% | 32% | 20% | 104% | 17% | 2.2 | 36% | 25.3 | 3.6% | 7.4 | cyclical |
 | [WHD](https://finance.yahoo.com/quote/WHD) | Cactus Inc. | 79 | 5.0B | 16% | 11% | 37% | 176% | 0% | 0.0 |  | 27.3 | 6.1% | 5.3 | cyclical |
-| [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 79 | 4.4B | 18% | 11% | 42% | 268% | 2% | 0? | 21% | 21.1 | 5.2% | 4.4 | cyclical |
+| [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 79 | 4.4B | 18% | 11% | 42% | 268% | 2% | 0? | 21% | 20.8 | 5.2% | 4.3 | cyclical |
 | [SKY](https://finance.yahoo.com/quote/SKY) | Champion Homes Inc. | 79 | 5.2B | 20% | 10% | 20% | 114% | 18% | 0.1 | 26% | 28.0 | 4.0% | 8.3 | cyclical |
 | [CVCO](https://finance.yahoo.com/quote/CVCO) | Cavco Industries Inc. | 79 | 5.3B | 19% | 15% | 20% | 115% | 11% | 0? | 23% | 28.6 | 3.8% | 10.2 | cyclical |
 | [MWA](https://finance.yahoo.com/quote/MWA) | MUELLER WATER PRODUCTS | 75 | 3.7B | 15% | 11% | 26% | 108% | 21% | 2.0 | 38% | 16.7 | 5.1% | 4.3 | cyclical |

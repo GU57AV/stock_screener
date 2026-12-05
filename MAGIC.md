@@ -1,6 +1,6 @@
 # Greenblatt Magic Formula
 
-Updated 2026-12-04 11:05 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,835 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026). 30 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Greenblatt's method: buy 20–30 of the top names, a few at a time over the year, hold each about a year, then replace it with whatever ranks highly then. The formula lags the market for years at a stretch; it works only for people who stick with it.
+Updated 2026-12-05 03:41 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,838 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026). 30 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Greenblatt's method: buy 20–30 of the top names, a few at a time over the year, hold each about a year, then replace it with whatever ranks highly then. The formula lags the market for years at a stretch; it works only for people who stick with it.
 
 ## Top 30
 
@@ -47,15 +47,15 @@ Ranks 31–60, for when a top name drops out or fails your own checks.
 |---|---|---|---|---|---|---|---|---|---|
 | 31 | [MMS](https://finance.yahoo.com/quote/MMS) | Maximus Inc. | 3.3B | 13.6% | 81% | 8.3 | 3.0 | Consumer Discretionary |  |
 | 32 | [CTSH](https://finance.yahoo.com/quote/CTSH) | Cognizant Technology Soluti… | 28.9B | 11.7% | 87% | 11.2 | 5.4 | Technology | slowing |
-| 33 | [HPQ](https://finance.yahoo.com/quote/HPQ) | HP Inc. | 28.4B | 9.9% | 102% | 11.2 | 1.6 | Technology | inventory > sales, negative equity, distress (Z) |
+| 33 | [HPQ](https://finance.yahoo.com/quote/HPQ) | HP Inc. | 28.4B | 9.7% | 102% | 11.7 | 1.6 | Technology | inventory > sales, high debt, distress (Z) |
 | 34 | [PYPL](https://finance.yahoo.com/quote/PYPL) | PayPal Holdings Inc. | 48.2B | 11.7% | 84% | 10.2 | 1.9 | Industrials |  |
 | 35 | [WINA](https://finance.yahoo.com/quote/WINA) | Winmark Corporation | 907.5M | 6.0% | 4496% | 21.9 | 11.5 | Consumer Discretionary | inventory > sales, negative equity, slowing |
 | 36 | [LRN](https://finance.yahoo.com/quote/LRN) | Stride Inc. | 3.4B | 13.6% | 72% | 10.3 | 5.2 | Real Estate | growth > sales |
 | 37 | [AYI](https://finance.yahoo.com/quote/AYI) | Acuity Inc. | 9.9B | 7.3% | 148% | 18.6 | 6.1 | Consumer Discretionary |  |
 | 38 | [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | 2.5B | 6.8% | 200% | 14.7 | 4.4 | Consumer Discretionary | inventory > sales |
 | 39 | [LOGI](https://finance.yahoo.com/quote/LOGI) | Logitech International S.A. | 14.0B | 6.2% | 413% | 17.3 | 8.4 | Technology |  |
-| 40 | [G](https://finance.yahoo.com/quote/G) | Genpact Limited | 7.6B | 9.1% | 91% | 12.9 | 3.5 | Consumer Discretionary |  |
-| 41 | [LOPE](https://finance.yahoo.com/quote/LOPE) | Grand Canyon Education Inc. | 2.9B | 9.5% | 86% | 81.7 | 13.7 | Real Estate |  |
+| 40 | [LOPE](https://finance.yahoo.com/quote/LOPE) | Grand Canyon Education Inc. | 2.9B | 9.5% | 86% | 81.7 | 13.7 | Real Estate |  |
+| 41 | [G](https://finance.yahoo.com/quote/G) | Genpact Limited | 7.6B | 9.1% | 91% | 12.9 | 3.5 | Consumer Discretionary |  |
 | 42 | [PRGS](https://finance.yahoo.com/quote/PRGS) | Progress Software Corporati… | 1.5B | 5.8% | 1004% | 16.4 | 1.2 | Technology | high debt, slowing, distress (Z) |
 | 43 | [DPZ](https://finance.yahoo.com/quote/DPZ) | Domino's Pizza Inc | 11.7B | 6.3% | 254% | 19.2 | 2.0 | Consumer Discretionary | inventory > sales, negative equity |
 | 44 | [FDS](https://finance.yahoo.com/quote/FDS) | FactSet Research Systems In… | 11.4B | 5.8% | 883% | 21.4 | 5.1 | Technology |  |
@@ -63,8 +63,8 @@ Ranks 31–60, for when a top name drops out or fails your own checks.
 | 46 | [TTEK](https://finance.yahoo.com/quote/TTEK) | Tetra Tech Inc. | 9.6B | 6.1% | 335% | 21.7 | 4.5 | Consumer Discretionary |  |
 | 47 | [SSNC](https://finance.yahoo.com/quote/SSNC) | SS&C Technologies Holdings … | 18.0B | 5.8% | 513% | 21.0 | 1.7 | Technology | high debt, distress (Z) |
 | 48 | [IDT](https://finance.yahoo.com/quote/IDT) | IDT Corporation Class B | 1.8B | 7.5% | 97% | 21.1 | 6.2 | Telecommunications |  |
-| 49 | [BAH](https://finance.yahoo.com/quote/BAH) | Booz Allen Hamilton Holding… | 11.6B | 6.6% | 146% | 14.8 | 3.5 | Consumer Discretionary | high debt |
-| 50 | [PMTS](https://finance.yahoo.com/quote/PMTS) | CPI Card Group Inc. | 323.4M | 9.8% | 69% | 19.6 | 3.0 | Consumer Discretionary | negative equity, slowing |
+| 49 | [PMTS](https://finance.yahoo.com/quote/PMTS) | CPI Card Group Inc. | 323.4M | 9.8% | 69% | 19.6 | 3.0 | Consumer Discretionary | negative equity, slowing |
+| 50 | [BAH](https://finance.yahoo.com/quote/BAH) | Booz Allen Hamilton Holding… | 11.6B | 6.6% | 146% | 14.8 | 3.5 | Consumer Discretionary | high debt |
 | 51 | [BR](https://finance.yahoo.com/quote/BR) | Broadridge Financial Soluti… | 20.2B | 5.6% | 747% | 19.2 | 4.2 | Consumer Discretionary | high debt |
 | 52 | [OTIS](https://finance.yahoo.com/quote/OTIS) | Otis Worldwide Corporation | 29.9B | 5.9% | 277% | 19.2 | 2.9 | Technology | negative equity, slowing |
 | 53 | [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group Inc. | 30.3B | 5.8% | 309% | 19.6 | 5.6 | Industrials | slowing, growth > sales |

@@ -1,11 +1,11 @@
 # Stock screens
 
-Updated 2026-12-04 11:05 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,835 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026).
+Updated 2026-12-05 03:41 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,838 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026).
 
 - [**Peter Lynch**](LYNCH.md): 78 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 135 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
 - [**Greenblatt Magic Formula**](MAGIC.md): 30 picks. Greenblatt's top 30: high return on capital and a high earnings yield, ranked together.
-- [**Piotroski F-score**](PIOTROSKI.md): 22 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
+- [**Piotroski F-score**](PIOTROSKI.md): 21 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
 - [**Graham's enterprising investor**](GRAHAM.md): 9 picks. Sound companies near the value of their tangible assets: strong balance sheet, steady earnings, a dividend.
 - [**Banks below tangible book**](BANKS.md): 4 picks. Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.
 
@@ -120,7 +120,7 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 | [SD](https://finance.yahoo.com/quote/SD) | SandRidge Energy Inc. | 450.9M | 4.6 | 8/8 | 1.7 | distress (Z) |
 | [KE](https://finance.yahoo.com/quote/KE) | Kimball Electronics Inc. | 467.1M | 22.8 | 8/9 | 2.5 | inventory > sales, earnings falling, slowing |
 
-[All 22 →](PIOTROSKI.md)
+[All 21 →](PIOTROSKI.md)
 
 ### [Graham's enterprising investor](GRAHAM.md)
 
@@ -184,7 +184,7 @@ Score 50 or more on both of those screens without passing both. Usually one test
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters Inc. | 77 | 67 | 6.1B | 10.6 | 19% | 0.57 | 15% | 5.2% | 4.1 | Consumer Discretionary | slowing, growth > sales |
 | [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications Inc. | 67 | 77 | 26.3B | 8.9 | 13% | 0.66 | 13% | 6.6% | 9.1 | Technology | growth > sales |
-| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Company | 67 | 70 | 7.6B | 14.1 | 23% | 0.63 | 28% | 6.2% | 5.8 | Consumer Discretionary | growth > sales |
+| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Company | 67 | 70 | 7.6B | 12.9 | 23% | 0.57 | 28% | 6.2% | 5.5 | Consumer Discretionary | growth > sales |
 | [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | 65 | 85 | 2.5B | 14.7 | 30% | 0.50 | 27% | 6.1% | 4.4 | Consumer Discretionary | inventory > sales |
 | [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical Inc. | 80 | 65 | 9.7B | 17.4 | 39% | 0.44 | 7% | 4.0% | 9.5 | Health Care |  |
 | [BFH](https://finance.yahoo.com/quote/BFH) | Bread Financial Holdings In… | 75 | 65 | 3.3B | 6.1 | 19% | 0.32 | 19% |  |  | Finance |  |
@@ -194,7 +194,7 @@ Score 50 or more on both of those screens without passing both. Usually one test
 | [IGIC](https://finance.yahoo.com/quote/IGIC) | International General Insur… | 70 | 63 | 1.0B | 8.0 | 13% | 0.64 | 19% |  |  | Finance |  |
 | [CB](https://finance.yahoo.com/quote/CB) | Chubb Limited | 67 | 63 | 142.9B | 12.7 | 21% | 0.60 | 14% |  |  | Finance |  |
 | [TRV](https://finance.yahoo.com/quote/TRV) | The Travelers Companies Inc. | 67 | 63 | 82.4B | 9.9 | 18% | 0.54 | 15% |  |  | Finance |  |
-| [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 62 | 79 | 4.4B | 21.1 | 38% | 0.56 | 18% | 5.2% | 4.4 | Consumer Discretionary |  |
+| [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 62 | 79 | 4.4B | 20.8 | 38% | 0.55 | 18% | 5.2% | 4.3 | Consumer Discretionary |  |
 | [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis Inc. | 62 | 69 | 16.8B | 19.0 | 23% | 0.83 | 17% | 3.7% | 17.2 | Health Care | growth > sales |
 | [USLM](https://finance.yahoo.com/quote/USLM) | United States Lime & Minera… | 62 | 64 | 3.3B | 24.3 | 26% | 0.92 | 18% | 2.7% | 33.4 | Industrials | growth > sales |
 | [NICE](https://finance.yahoo.com/quote/NICE) | NICE Ltd American Depositar… | 60 | 70 | 5.1B | 8.4 | 21% | 0.41 | 11% | 13.1% |  | Technology |  |
@@ -210,8 +210,8 @@ Score 50 or more on both of those screens without passing both. Usually one test
 | [QNST](https://finance.yahoo.com/quote/QNST) | QuinStreet Inc. | 70 | 57 | 1.1B | 11.5 | 28% | 0.41 | -4% | 6.7% | 2.0 | Consumer Discretionary |  |
 | [NGVC](https://finance.yahoo.com/quote/NGVC) | Natural Grocers by Vitamin … | 57 | 64 | 616.9M | 13.3 | 17% | 0.79 | 17% | 4.8% | 3.4 | Consumer Staples |  |
 | [GAIN](https://finance.yahoo.com/quote/GAIN) | Gladstone Investment Corpor… | 57 | 60 | 553.9M | 3.6 | 34% | 0.11 | 18% |  |  | Finance | earnings falling |
-| [AEO](https://finance.yahoo.com/quote/AEO) | American Eagle Outfitters I… | 57 | 59 | 3.4B | 10.4 | 14% | 0.76 | 15% | 8.3% | 3.3 | Consumer Discretionary |  |
 | [MBWM](https://finance.yahoo.com/quote/MBWM) | Mercantile Bank Corporation | 57 | 58 | 993.6M | 10.4 | 13% | 0.78 | 14% |  |  | Finance |  |
+| [NRIM](https://finance.yahoo.com/quote/NRIM) | Northrim BanCorp Inc | 57 | 58 | 499.4M | 8.9 | 14% | 0.62 | 15% |  |  | Finance |  |
 
 ## Bank stress alerts
 
