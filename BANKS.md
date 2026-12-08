@@ -1,8 +1,8 @@
 # Banks below tangible book
 
-Updated 2026-12-05 03:41 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,791 US-listed companies over $250M screened. 10-year Treasury 5.08% (from 12/03/2026). 4 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
+Updated 2026-12-08 07:45 UTC from SEC EDGAR filings and Nasdaq closing prices. 3,773 US-listed companies over $250M screened. 10-year Treasury 5.01% (from 12/07/2026). 5 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Lynch's favourite hunting ground in the early 1990s: well-run savings and small commercial banks selling below what their loans and securities are worth on the books. Read the latest 10-Q too: no screen sees everything in a loan book.
 
-274 listed banks over $100M; the median trades at 1.48× tangible book.
+274 listed banks over $100M; the median trades at 1.45× tangible book.
 
 Jump to: [Picks](#picks) · [Close](#close) · [Left out](#below-tangible-book-left-out) · [Stress alerts: listed banks](#stress-alerts-listed-banks) · [Stress alerts: all FDIC-insured banks](#stress-alerts-all-fdic-insured-banks) · [How it works](#how-it-works)
 
@@ -12,10 +12,11 @@ Price at or below tangible book, tangible equity at least 7% of tangible assets,
 
 | Ticker | Company | Mkt cap | P/TBV | Tangible equity / assets | ROA | ROTCE | NPA / assets | Texas ratio | CRE / capital | P/E | Yield | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [OPBK](https://finance.yahoo.com/quote/OPBK) | OP Bancorp | 203.5M | 0.85 | 8.5% | 1.07% | 12.5% | 0.05% | 1% | 259% | 6.8 | 3.5% | sold $322K | slowing |
-| [RBB](https://finance.yahoo.com/quote/RBB) | RBB Bancorp | 397.3M | 0.86 | 11.1% | 1.04% | 9.6% | 0.91% | 8% | 204% | 9.0 | 2.8% | sold $697K | slowing |
-| [FINW](https://finance.yahoo.com/quote/FINW) | FinWise Bancorp | 195.2M | 0.94 | 21.7% | 1.96% | 9.0% | 0.26% | 1% | 30% | 10.4 | 0.0% | 1 bought $44K |  |
-| [BVFL](https://finance.yahoo.com/quote/BVFL) | BV Financial Inc. | 169.2M | 1.00 | 19.6% | 1.46% | 7.6% | 0.37% | 2% | 207% | 13.2 | 0.0% | sold $1.1M |  |
+| [OPBK](https://finance.yahoo.com/quote/OPBK) | OP Bancorp | 197.7M | 0.82 | 8.5% | 1.07% | 12.5% | 0.05% | 1% | 259% | 6.6 | 3.6% | sold $322K | slowing |
+| [RBB](https://finance.yahoo.com/quote/RBB) | RBB Bancorp | 387.6M | 0.84 | 11.1% | 1.04% | 9.6% | 0.91% | 8% | 204% | 8.8 | 2.9% | sold $697K | slowing |
+| [FINW](https://finance.yahoo.com/quote/FINW) | FinWise Bancorp | 193.9M | 0.93 | 21.7% | 1.96% | 9.0% | 0.26% | 1% | 30% | 10.3 | 0.0% | 1 bought $44K |  |
+| [PKBK](https://finance.yahoo.com/quote/PKBK) | Parke Bancorp Inc. | 346.9M | 0.97 | 15.3% | 2.03% | 13.3% | 0.56% | 3% | 243% | 7.3 | 2.4% | 1 bought $131K | slowing |
+| [BVFL](https://finance.yahoo.com/quote/BVFL) | BV Financial Inc. | 168.6M | 1.00 | 19.6% | 1.46% | 7.6% | 0.37% | 2% | 207% | 13.2 | 0.0% | sold $1.1M |  |
 
 ## Close
 
@@ -23,22 +24,24 @@ Pass the same checks at 1.0–1.25× tangible book.
 
 | Ticker | Company | Mkt cap | P/TBV | Tangible equity / assets | ROA | ROTCE | NPA / assets | Texas ratio | CRE / capital | P/E | Yield | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [PKBK](https://finance.yahoo.com/quote/PKBK) | Parke Bancorp Inc. | 355.9M | 1.00 | 15.3% | 2.03% | 13.3% | 0.56% | 3% | 243% | 7.5 | 2.4% | 1 bought $131K | slowing |
-| [SFBC](https://finance.yahoo.com/quote/SFBC) | Sound Financial Bancorp Inc. | 119.7M | 1.06 | 10.9% | 0.83% | 7.6% | 0.82% | 7% | 294% | 13.8 | 1.6% |  |  |
-| [FVCB](https://finance.yahoo.com/quote/FVCB) | FVCBankcorp Inc. | 277.0M | 1.06 | 11.3% | 1.16% | 10.3% | 0.47% | 4% | 284% | 10.3 | 0.8% | sold $1.4M | slowing |
-| [HTH](https://finance.yahoo.com/quote/HTH) | Hilltop Holdings Inc. | 2.0B | 1.07 | 11.5% | 0.87% | 7.7% | 0.31% | 3% |  | 14.0 | 2.3% | sold $5.5M | earnings falling |
-| [MCB](https://finance.yahoo.com/quote/MCB) | Metropolitan Bank Holding C… | 1.1B | 1.11 | 10.2% | 1.18% | 11.6% | 0.78% | 7% |  | 9.5 | 0.3% | 3 bought $253K | slowing, growth > sales |
-| [CUBI](https://finance.yahoo.com/quote/CUBI) | Customers Bancorp Inc | 2.4B | 1.12 | 8.0% | 1.07% | 13.4% | 0.24% | 3% | 191% | 8.3 | 0.0% | 1 bought $73K | slowing |
-| [CFBK](https://finance.yahoo.com/quote/CFBK) | CF Bankshares Inc. | 225.5M | 1.13 | 9.0% | 1.02% | 11.4% | 0.92% | 9% | 293% | 10.0 | 0.9% | 5 bought $63K |  |
-| [SFST](https://finance.yahoo.com/quote/SFST) | Southern First Bancshares I… | 526.7M | 1.14 | 9.5% | 0.88% | 9.3% | 0.26% | 3% | 254% | 12.2 | 0.0% | 3 bought $63K | slowing |
-| [ISTR](https://finance.yahoo.com/quote/ISTR) | Investar Holding Corporation | 357.6M | 1.15 | 8.2% | 1.01% | 12.6% | 0.66% | 7% | 184% | 9.1 | 1.2% | 1 bought $96K | slowing |
-| [MPB](https://finance.yahoo.com/quote/MPB) | Mid Penn Bancorp | 828.0M | 1.16 | 10.3% | 1.00% | 10.0% | 0.66% | 6% | 272% | 11.6 | 2.2% | 9 bought $446K | slowing |
-| [BUSE](https://finance.yahoo.com/quote/BUSE) | First Busey Corporation | 2.2B | 1.21 | 9.9% | 1.24% | 12.8% | 0.13% | 1% | 196% | 9.4 | 4.2% | 3 bought $273K |  |
-| [EFSI](https://finance.yahoo.com/quote/EFSI) | Eagle Financial Services Inc | 238.2M | 1.22 | 10.4% | 0.95% | 9.1% | 0.84% | 7% | 198% | 13.4 | 2.6% | 3 bought $131K | slowing |
-| [OVBC](https://finance.yahoo.com/quote/OVBC) | Ohio Valley Banc Corp. | 198.8M | 1.22 | 9.9% | 0.87% | 8.9% | 0.82% | 8% | 234% | 13.7 | 2.2% | 2 bought $18K |  |
-| [HBCP](https://finance.yahoo.com/quote/HBCP) | Home Bancorp Inc. | 455.9M | 1.23 | 10.5% | 1.24% | 12.0% | 1.49% | 13% | 177% | 10.2 | 2.0% | 1 bought $30K |  |
-| [ASB](https://finance.yahoo.com/quote/ASB) | Associated Banc-Corp | 5.2B | 1.24 | 8.4% | 1.03% | 12.5% | 0.36% | 4% | 160% | 9.9 | 3.0% | sold $9.9M |  |
-| [CCNE](https://finance.yahoo.com/quote/CCNE) | CNB Financial Corporation | 953.4M | 1.24 | 9.2% | 1.24% | 13.6% | 0.64% | 6% | 253% | 9.2 | 1.9% | 3 bought $158K | slowing |
+| [FVCB](https://finance.yahoo.com/quote/FVCB) | FVCBankcorp Inc. | 275.4M | 1.05 | 11.3% | 1.16% | 10.3% | 0.47% | 4% | 284% | 10.2 | 0.8% | sold $1.4M | slowing |
+| [SFBC](https://finance.yahoo.com/quote/SFBC) | Sound Financial Bancorp Inc. | 119.4M | 1.05 | 10.9% | 0.83% | 7.6% | 0.82% | 7% | 294% | 13.8 | 1.6% |  |  |
+| [HTH](https://finance.yahoo.com/quote/HTH) | Hilltop Holdings Inc. | 1.9B | 1.06 | 11.5% | 0.87% | 7.7% | 0.31% | 3% |  | 13.7 | 2.4% | sold $5.5M | earnings falling |
+| [MCB](https://finance.yahoo.com/quote/MCB) | Metropolitan Bank Holding C… | 1.0B | 1.07 | 10.2% | 1.18% | 11.6% | 0.78% | 7% |  | 9.3 | 0.3% | 3 bought $253K | slowing, growth > sales |
+| [CFBK](https://finance.yahoo.com/quote/CFBK) | CF Bankshares Inc. | 218.1M | 1.09 | 9.0% | 1.02% | 11.4% | 0.92% | 9% | 293% | 9.6 | 0.9% | 5 bought $63K |  |
+| [CUBI](https://finance.yahoo.com/quote/CUBI) | Customers Bancorp Inc | 2.4B | 1.10 | 8.0% | 1.07% | 13.4% | 0.24% | 3% | 191% | 8.2 | 0.0% | 1 bought $73K | slowing |
+| [SFST](https://finance.yahoo.com/quote/SFST) | Southern First Bancshares I… | 517.4M | 1.12 | 9.5% | 0.88% | 9.3% | 0.26% | 3% | 254% | 12.0 | 0.0% | 3 bought $63K | slowing |
+| [ISTR](https://finance.yahoo.com/quote/ISTR) | Investar Holding Corporation | 348.5M | 1.12 | 8.2% | 1.01% | 12.6% | 0.66% | 7% | 184% | 8.9 | 1.2% | 1 bought $96K | slowing |
+| [MPB](https://finance.yahoo.com/quote/MPB) | Mid Penn Bancorp | 815.5M | 1.14 | 10.3% | 1.00% | 10.0% | 0.66% | 6% | 272% | 11.4 | 2.2% | 9 bought $446K | slowing |
+| [BUSE](https://finance.yahoo.com/quote/BUSE) | First Busey Corporation | 2.1B | 1.18 | 9.9% | 1.24% | 12.8% | 0.13% | 1% | 196% | 9.2 | 4.3% | 3 bought $273K |  |
+| [EFSI](https://finance.yahoo.com/quote/EFSI) | Eagle Financial Services Inc | 231.5M | 1.19 | 10.4% | 0.95% | 9.1% | 0.84% | 7% | 198% | 13.0 | 2.6% | 3 bought $131K | slowing |
+| [OVBC](https://finance.yahoo.com/quote/OVBC) | Ohio Valley Banc Corp. | 193.9M | 1.19 | 9.9% | 0.87% | 8.9% | 0.82% | 8% | 234% | 13.4 | 2.2% | 2 bought $18K |  |
+| [FCNCA](https://finance.yahoo.com/quote/FCNCA) | First Citizens BancShares I… | 22.4B | 1.19 | 7.8% | 0.99% | 12.8% | 0.60% | 7% |  | 9.4 | 0.7% | 4 bought $13.6M | slowing |
+| [HBCP](https://finance.yahoo.com/quote/HBCP) | Home Bancorp Inc. | 444.3M | 1.20 | 10.5% | 1.24% | 12.0% | 1.49% | 13% | 177% | 10.0 | 2.0% | 1 bought $30K |  |
+| [ASB](https://finance.yahoo.com/quote/ASB) | Associated Banc-Corp | 5.1B | 1.21 | 8.4% | 1.03% | 12.5% | 0.36% | 4% | 160% | 9.7 | 3.1% | sold $9.9M |  |
+| [CCNE](https://finance.yahoo.com/quote/CCNE) | CNB Financial Corporation | 929.7M | 1.21 | 9.2% | 1.24% | 13.6% | 0.64% | 6% | 253% | 8.9 | 2.0% | 3 bought $158K | slowing |
+| [BFST](https://finance.yahoo.com/quote/BFST) | Business First Bancshares I… | 952.4M | 1.24 | 8.7% | 1.06% | 12.3% | 1.22% | 13% | 224% | 10.1 | 1.8% | 2 bought $131K | slowing |
+| [SMBC](https://finance.yahoo.com/quote/SMBC) | Southern Missouri Bancorp I… | 685.6M | 1.25 | 10.5% | 1.42% | 13.7% | 0.51% | 4% | 277% | 9.1 | 1.6% | sold $1.7M |  |
 
 ## Below tangible book, left out
 
@@ -46,36 +49,36 @@ Cheap against tangible book but failing one of the checks. Thin capital, low ret
 
 | Ticker | Company | Mkt cap | P/TBV | Tangible equity / assets | ROA | ROTCE | NPA / assets | Texas ratio | CRE / capital | P/E | Left out because |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [FCNCN](https://finance.yahoo.com/quote/FCNCN) | First Citizens BancShares I… | 244.1M | 0.01 | 7.8% | 0.99% | 12.8% | 0.60% | 7% |  | 0.1 | check data |
-| [INBK](https://finance.yahoo.com/quote/INBK) | First Internet Bancorp | 197.0M | 0.56 | 5.9% | 0.25% | 4.3% |  |  | 300% | 13.1 | no non-accrual loan total reported: check bad loans by hand |
-| [FLG](https://finance.yahoo.com/quote/FLG) | Flagstar Bank N.A. | 4.0B | 0.58 | 7.8% | 0.11% | 1.4% | 3.22% | 37% | 371% | 41.4 | commercial real estate loans 371% of capital (over 300%) |
-| [MNSB](https://finance.yahoo.com/quote/MNSB) | MainStreet Bancshares Inc. | 127.4M | 0.68 | 8.4% | 0.73% | 8.8% | 4.20% | 45% | 381% | 7.8 | stress alert: bad loans 2.8% to 4.2% of assets |
-| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne Inc. | 288.4M | 0.75 | 10.9% | 1.65% | 15.2% | 3.18% | 25% | 191% | 4.9 | stress alert: bad loans 6.1% to 10.1% of assets; Texas ratio 65% to 110% |
-| [NPB](https://finance.yahoo.com/quote/NPB) | Northpointe Bancshares Inc. | 487.1M | 0.78* | 8.1% | 1.07% | 13.1% | 1.17% | 14% | 16% | 5.9 | pays preferred dividends but reports no preferred balance: check tangible book by hand |
-| [HNVR](https://finance.yahoo.com/quote/HNVR) | Hanover Bancorp Inc. | 141.7M | 0.79 | 7.4% | 0.42% | 5.8% | 1.22% | 15% | 333% | 13.7 | commercial real estate loans 333% of capital (over 300%) |
-| [OPHC](https://finance.yahoo.com/quote/OPHC) | OptimumBank Holdings Inc. | 122.1M | 0.82 | 9.5% | 1.48% | 15.6% | 0.11% | 1% | 430% | 5.2 | commercial real estate loans 430% of capital (over 300%) |
-| [BSBK](https://finance.yahoo.com/quote/BSBK) | Bogota Financial Corp. | 116.2M | 0.82 | 16.0% | 0.30% | 1.8% | 3.21% | 20% |  | 44.6 | non-performing assets over 2% of assets |
-| [WAFD](https://finance.yahoo.com/quote/WAFD) | WaFd Inc. | 1.9B | 0.84 | 8.4% | 0.94% | 11.3% |  |  | 287% | 7.4 | no non-accrual loan total reported: check bad loans by hand |
-| [EGBN](https://finance.yahoo.com/quote/EGBN) | Eagle Bancorp Inc. | 988.6M | 0.85 | 12.2% | 0.46% | 3.8% | 1.75% | 13% | 239% | 22.8 | low return on assets (under 0.8%) |
-| [HOPE](https://finance.yahoo.com/quote/HOPE) | Hope Bancorp Inc. | 1.5B | 0.86 | 9.3% | 0.69% | 7.7% | 0.56% | 6% | 230% | 11.2 | low return on assets (under 0.8%) |
-| [KRNY](https://finance.yahoo.com/quote/KRNY) | Kearny Financial Corp | 550.6M | 0.86 | 8.4% | 0.47% | 5.7% |  |  | 485% | 15.0 | commercial real estate loans 485% of capital (over 300%) |
+| [INBK](https://finance.yahoo.com/quote/INBK) | First Internet Bancorp | 180.3M | 0.52 | 5.9% | 0.25% | 4.3% |  |  | 300% | 12.0 | no non-accrual loan total reported: check bad loans by hand |
+| [FLG](https://finance.yahoo.com/quote/FLG) | Flagstar Bank N.A. | 3.9B | 0.57 | 7.8% | 0.11% | 1.4% | 3.22% | 37% | 371% | 40.7 | commercial real estate loans 371% of capital (over 300%) |
+| [MNSB](https://finance.yahoo.com/quote/MNSB) | MainStreet Bancshares Inc. | 122.9M | 0.66 | 8.4% | 0.73% | 8.8% | 4.20% | 45% | 381% | 7.5 | stress alert: bad loans 2.8% to 4.2% of assets |
+| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne Inc. | 279.5M | 0.73 | 10.9% | 1.65% | 15.2% | 3.18% | 25% | 191% | 4.8 | stress alert: bad loans 6.1% to 10.1% of assets; Texas ratio 65% to 110% |
+| [NPB](https://finance.yahoo.com/quote/NPB) | Northpointe Bancshares Inc. | 474.8M | 0.76* | 8.1% | 1.07% | 13.1% | 1.17% | 14% | 16% | 5.8 | pays preferred dividends but reports no preferred balance: check tangible book by hand |
+| [HNVR](https://finance.yahoo.com/quote/HNVR) | Hanover Bancorp Inc. | 139.3M | 0.78 | 7.4% | 0.42% | 5.8% | 1.22% | 15% | 333% | 13.5 | commercial real estate loans 333% of capital (over 300%) |
+| [WAFD](https://finance.yahoo.com/quote/WAFD) | WaFd Inc. | 1.8B | 0.81 | 8.4% | 0.94% | 11.3% |  |  | 287% | 7.2 | no non-accrual loan total reported: check bad loans by hand |
+| [OPHC](https://finance.yahoo.com/quote/OPHC) | OptimumBank Holdings Inc. | 121.8M | 0.82 | 9.5% | 1.48% | 15.6% | 0.11% | 1% | 430% | 5.2 | commercial real estate loans 430% of capital (over 300%) |
+| [EGBN](https://finance.yahoo.com/quote/EGBN) | Eagle Bancorp Inc. | 944.8M | 0.82 | 12.2% | 0.46% | 3.8% | 1.75% | 13% | 239% | 21.7 | low return on assets (under 0.8%) |
+| [BSBK](https://finance.yahoo.com/quote/BSBK) | Bogota Financial Corp. | 116.7M | 0.83 | 16.0% | 0.30% | 1.8% | 3.21% | 20% |  | 44.8 | non-performing assets over 2% of assets |
+| [KRNY](https://finance.yahoo.com/quote/KRNY) | Kearny Financial Corp | 537.3M | 0.84 | 8.4% | 0.47% | 5.7% |  |  | 485% | 14.6 | commercial real estate loans 485% of capital (over 300%) |
+| [HOPE](https://finance.yahoo.com/quote/HOPE) | Hope Bancorp Inc. | 1.5B | 0.84 | 9.3% | 0.69% | 7.7% | 0.56% | 6% | 230% | 10.9 | low return on assets (under 0.8%) |
+| [MRBK](https://finance.yahoo.com/quote/MRBK) | Meridian Corporation | 168.4M | 0.84 | 7.8% | 0.78% | 10.1% | 3.14% | 37% | 295% | 8.3 | construction loans 135% of capital (over 100%) |
+| [SRBK](https://finance.yahoo.com/quote/SRBK) | SR Bancorp Inc. Common stock | 133.5M | 0.85 | 13.2% | 0.31% | 2.4% | 0.01% | 0% | 204% | 35.8 | low return on assets (under 0.8%) |
+| [HYNE](https://finance.yahoo.com/quote/HYNE) | Hoyne Bancorp Inc. | 135.9M | 0.85 | 33.2% | 0.08% | 0.2% | 0.45% | 1% | 127% | 366.5 | low return on assets (under 0.8%) |
+| [FGBI](https://finance.yahoo.com/quote/FGBI) | First Guaranty Bancshares I… | 158.1M | 0.86 | 5.9% | 0.65% | 11.2% | 2.28% | 33% |  | 7.7 | non-performing assets over 2% of assets |
 | [ALLY](https://finance.yahoo.com/quote/ALLY) | Ally Financial Inc. | 11.0B | 0.86 | 6.3% | 0.73% | 11.6% | 0.64% | 8% | 23% | 7.4 | thin capital (tangible equity under 7% of assets) |
-| [SRBK](https://finance.yahoo.com/quote/SRBK) | SR Bancorp Inc. Common stock | 135.6M | 0.86 | 13.2% | 0.31% | 2.4% | 0.01% | 0% | 204% | 36.4 | low return on assets (under 0.8%) |
-| [FGBI](https://finance.yahoo.com/quote/FGBI) | First Guaranty Bancshares I… | 160.9M | 0.87 | 5.9% | 0.65% | 11.2% | 2.28% | 33% |  | 7.8 | non-performing assets over 2% of assets |
-| [MBIN](https://finance.yahoo.com/quote/MBIN) | Merchants Bancorp | 2.2B | 0.89* | 11.8% | 1.53% | 12.9% | 1.30% | 11% |  | 6.9 | pays preferred dividends but reports no preferred balance: check tangible book by hand |
-| [PROV](https://finance.yahoo.com/quote/PROV) | Provident Financial Holding… | 111.4M | 0.89 | 10.4% | 0.54% | 5.2% |  |  | 375% | 17.0 | commercial real estate loans 375% of capital (over 300%) |
-| [MRBK](https://finance.yahoo.com/quote/MRBK) | Meridian Corporation | 179.5M | 0.90 | 7.8% | 0.78% | 10.1% | 3.14% | 37% | 295% | 8.9 | construction loans 135% of capital (over 100%) |
-| [HYNE](https://finance.yahoo.com/quote/HYNE) | Hoyne Bancorp Inc. | 142.9M | 0.90 | 33.2% | 0.08% | 0.2% | 0.45% | 1% | 127% | 385.3 | low return on assets (under 0.8%) |
-| [MVBF](https://finance.yahoo.com/quote/MVBF) | MVB Financial Corp. | 296.9M | 0.90 | 9.3% | 0.63% | 6.7% | 1.33% | 13% | 312% | 13.4 | commercial real estate loans 312% of capital (over 300%) |
-| [WSBF](https://finance.yahoo.com/quote/WSBF) | Waterstone Financial Inc. | 315.9M | 0.91 | 15.4% | 1.26% | 8.2% | 0.55% | 3% | 316% | 11.1 | commercial real estate loans 316% of capital (over 300%) |
-| [OCFC](https://finance.yahoo.com/quote/OCFC) | OceanFirst Financial Corp. | 1.6B | 0.91 | 7.8% | 0.18% | 2.4% |  |  | 301% | 37.7 | commercial real estate loans 301% of capital (over 300%) |
-| [RBKB](https://finance.yahoo.com/quote/RBKB) | Rhinebeck Bancorp Inc. | 200.8M | 0.92 | 14.5% | 0.68% | 4.7% | 0.28% | 2% | 205% | 19.5 | low return on assets (under 0.8%) |
-| [FSUN](https://finance.yahoo.com/quote/FSUN) | FirstSun Capital Bancorp | 1.5B | 0.93 | 10.7% | 0.41% | 3.8% | 1.46% | 12% | 194% | 24.5 | low return on assets (under 0.8%) |
-| [CFFN](https://finance.yahoo.com/quote/CFFN) | Capitol Federal Financial I… | 950.1M | 0.95 | 10.3% | 0.89% | 8.7% | 0.53% | 5% | 200% | 11.0 | a loss in the last 4-6 years |
-| [FBLA](https://finance.yahoo.com/quote/FBLA) | FB Bancorp Inc. | 260.3M | 0.96 | 22.5% | -0.07% | -0.3% | 1.59% | 7% |  |  | low return on assets (under 0.8%) |
-| [TCBX](https://finance.yahoo.com/quote/TCBX) | Third Coast Bancshares Inc. | 598.6M | 0.96 | 9.2% | 1.11% | 12.1% | 0.82% | 8% | 221% | 8.0 | construction loans 102% of capital (over 100%) |
-| [ECBK](https://finance.yahoo.com/quote/ECBK) | ECB Bancorp Inc. | 178.8M | 0.97 | 10.9% | 0.73% | 6.7% | 0.08% | 1% | 473% | 14.5 | commercial real estate loans 473% of capital (over 300%) |
-| [BANC](https://finance.yahoo.com/quote/BANC) | Banc of California Inc. | 2.5B | 0.98 | 7.4% | -0.03% | -0.4% | 0.57% | 7% | 251% |  | low return on assets (under 0.8%) |
+| [PROV](https://finance.yahoo.com/quote/PROV) | Provident Financial Holding… | 108.8M | 0.87 | 10.4% | 0.54% | 5.2% |  |  | 375% | 16.6 | commercial real estate loans 375% of capital (over 300%) |
+| [WSBF](https://finance.yahoo.com/quote/WSBF) | Waterstone Financial Inc. | 301.3M | 0.87 | 15.4% | 1.26% | 8.2% | 0.55% | 3% | 316% | 10.6 | commercial real estate loans 316% of capital (over 300%) |
+| [MVBF](https://finance.yahoo.com/quote/MVBF) | MVB Financial Corp. | 286.1M | 0.87 | 9.3% | 0.63% | 6.7% | 1.33% | 13% | 312% | 12.9 | commercial real estate loans 312% of capital (over 300%) |
+| [MBIN](https://finance.yahoo.com/quote/MBIN) | Merchants Bancorp | 2.2B | 0.88* | 11.8% | 1.53% | 12.9% | 1.30% | 11% |  | 6.8 | pays preferred dividends but reports no preferred balance: check tangible book by hand |
+| [OCFC](https://finance.yahoo.com/quote/OCFC) | OceanFirst Financial Corp. | 1.6B | 0.89 | 7.8% | 0.18% | 2.4% |  |  | 301% | 36.9 | commercial real estate loans 301% of capital (over 300%) |
+| [RBKB](https://finance.yahoo.com/quote/RBKB) | Rhinebeck Bancorp Inc. | 196.5M | 0.90 | 14.5% | 0.68% | 4.7% | 0.28% | 2% | 205% | 19.0 | low return on assets (under 0.8%) |
+| [FSUN](https://finance.yahoo.com/quote/FSUN) | FirstSun Capital Bancorp | 1.5B | 0.92 | 10.7% | 0.41% | 3.8% | 1.46% | 12% | 194% | 24.0 | low return on assets (under 0.8%) |
+| [CFFN](https://finance.yahoo.com/quote/CFFN) | Capitol Federal Financial I… | 929.2M | 0.93 | 10.3% | 0.89% | 8.7% | 0.53% | 5% | 200% | 10.8 | a loss in the last 4-6 years |
+| [TCBX](https://finance.yahoo.com/quote/TCBX) | Third Coast Bancshares Inc. | 585.7M | 0.94 | 9.2% | 1.11% | 12.1% | 0.82% | 8% | 221% | 7.8 | construction loans 102% of capital (over 100%) |
+| [FBLA](https://finance.yahoo.com/quote/FBLA) | FB Bancorp Inc. | 257.3M | 0.95 | 22.5% | -0.07% | -0.3% | 1.59% | 7% |  |  | low return on assets (under 0.8%) |
+| [BANC](https://finance.yahoo.com/quote/BANC) | Banc of California Inc. | 2.4B | 0.95 | 7.4% | -0.03% | -0.4% | 0.57% | 7% | 251% |  | low return on assets (under 0.8%) |
+| [FRST](https://finance.yahoo.com/quote/FRST) | Primis Financial Corp. | 327.3M | 0.96 | 8.1% | -0.15% | -1.9% |  |  | 158% |  | no non-accrual loan total reported: check bad loans by hand |
+| [OBMT](https://finance.yahoo.com/quote/OBMT) | Opportunity Bancorp Inc. | 149.6M | 0.97 | 6.9% | 0.68% | 10.0% |  |  |  | 9.7 | no non-accrual loan total reported: check bad loans by hand |
 
 ## Stress alerts: listed banks
 
@@ -83,10 +86,10 @@ Listed banks whose own banks' latest FDIC call report shows sudden stress (see b
 
 | Ticker | Company | Mkt cap | P/TBV | CRE / capital | What changed (FDIC call report) |
 |---|---|---|---|---|---|
-| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne Inc. | 288.4M | 0.75 | 191% | bad loans 6.1% to 10.1% of assets; Texas ratio 65% to 110% |
-| [BCBP](https://finance.yahoo.com/quote/BCBP) | BCB Bancorp Inc. (NJ) | 278.9M | 1.13* | 372% | write-offs 0.8% to 5.1% of loans (annualised); losing 5.8% of assets a year |
-| [BAFN](https://finance.yahoo.com/quote/BAFN) | BayFirst Financial Corp. | 185.1M | 1.77* | 102% | losing 4.3% of assets a year |
-| [MNSB](https://finance.yahoo.com/quote/MNSB) | MainStreet Bancshares Inc. | 127.4M | 0.68 | 381% | bad loans 2.8% to 4.2% of assets |
+| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne Inc. | 279.5M | 0.73 | 191% | bad loans 6.1% to 10.1% of assets; Texas ratio 65% to 110% |
+| [BCBP](https://finance.yahoo.com/quote/BCBP) | BCB Bancorp Inc. (NJ) | 273.4M | 1.11* | 372% | write-offs 0.8% to 5.1% of loans (annualised); losing 5.8% of assets a year |
+| [BAFN](https://finance.yahoo.com/quote/BAFN) | BayFirst Financial Corp. | 192.5M | 1.84* | 102% | losing 4.3% of assets a year |
+| [MNSB](https://finance.yahoo.com/quote/MNSB) | MainStreet Bancshares Inc. | 122.9M | 0.66 | 381% | bad loans 2.8% to 4.2% of assets |
 
 ## Stress alerts: all FDIC-insured banks
 
@@ -94,7 +97,7 @@ Every insured bank, listed or private, of any size, whose call report for 2026-0
 
 | Bank | Where | Owned by | Assets | NPA / assets | Texas ratio | CRE / capital | What changed |
 |---|---|---|---|---|---|---|---|
-| United Fidelity Bank, fsb | Evansville, IN | PEDCOR FINANCIAL LLC | 5.9B | 36.5% | 550% | 698% | bad loans 0.3% to 36.5% of assets; Texas ratio 2% to 550%; write-offs 0.0% to 14.3% of loans (annualised); losing 5.3% of assets a year; tangible capital 10.0% to 6.5% |
+| FDIC #29566 |  |  | 5.9B | 36.5% | 550% | 698% | bad loans 0.3% to 36.5% of assets; Texas ratio 2% to 550%; write-offs 0.0% to 14.3% of loans (annualised); losing 5.3% of assets a year; tangible capital 10.0% to 6.5% |
 | Columbia Savings and Loan Association | Milwaukee, WI |  | 19.7M | 17.6% | 288% | 0% | bad loans 15.5% to 17.6% of assets; Texas ratio 231% to 288%; losing 3.6% of assets a year; tangible capital 5.5% to 4.7% |
 | Midwest Regional Bank | Clayton, MO | MIDWEST REGIONAL BCORP INC | 920.4M | 6.7% | 59% | 311% | bad loans 5.4% to 6.7% of assets; Texas ratio 46% to 59%; losing 1.0% of assets a year |
 | Second Federal Savings and Loan Associat | Philadelphia, PA |  | 104.9M | 4.4% | 59% | 288% | bad loans 0.0% to 4.4% of assets; Texas ratio 0% to 59%; tangible capital 15.9% to 6.4% |
@@ -125,7 +128,7 @@ Every insured bank, listed or private, of any size, whose call report for 2026-0
 | Twin Cedars Bank | Bussey, IA | TWIN CEDARS BCORP INC | 108.7M | 5.8% | 42% | 172% | bad loans 3.5% to 5.8% of assets; losing 3.8% of assets a year |
 | Legacy Bank | Murrieta, CA | LEGACY BCORP | 103.6M | 3.2% | 34% | 108% | bad loans 1.1% to 3.2% of assets; losing 2.1% of assets a year |
 | Tri-Valley Bank | Randolph, IA |  | 78.5M | 3.6% | 51% | 132% | bad loans 2.5% to 3.6% of assets; Texas ratio 33% to 51% |
-| State Bank of Taunton | Taunton, MN | TAUNTON BANCSHARES INC | 45.7M | 0.9% | 10% | 74% | losing 2.0% of assets a year; tangible capital 10.5% to 7.9% |
+| FDIC #16906 |  |  | 45.7M | 0.9% | 10% | 74% | losing 2.0% of assets a year; tangible capital 10.5% to 7.9% |
 | Champion Bank | Parker, CO |  | 41.2M | 1.8% | 5% | 10% | bad loans 0.4% to 1.8% of assets; losing 1.9% of assets a year |
 | American Trust and Savings Bank | Lowden, IA | LOWDEN BANCSHARES INC | 27.0M | 5.2% | 45% | 1% | write-offs -0.1% to 6.8% of loans (annualised); losing 1.2% of assets a year |
 | BHM Bank | Birmingham, AL | CARVER FINANCIAL CORP | 17.4M | 4.3% | 33% | 35% | write-offs 0.5% to 4.4% of loans (annualised); losing 4.7% of assets a year |
