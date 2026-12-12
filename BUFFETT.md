@@ -1,6 +1,6 @@
 # Buffett-Munger-style stock screen
 
-Updated 2026-12-11 11:37 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened. 10-year Treasury 4.93% (from 12/10/2026). 137 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
+Updated 2026-12-12 11:53 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened. 10-year Treasury 4.88% (from 12/11/2026). 137 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice.** The checks below find the numbers a great business leaves behind; whether its moat lasts and its managers are able and honest is the part you have to judge. Watch the Lynch type column: five good years for a shipping line or homebuilder ("cyclical") can be a boom, not a moat.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Cyclicals that pass](#cyclicals-that-pass) · [Wonderful, not cheap](#wonderful-not-cheap) · [How it works](#how-it-works)
 
@@ -27,6 +27,7 @@ Return on equity averaging 15%+ over five years and never below 10%, profitable 
 | [ZTS](https://finance.yahoo.com/quote/ZTS) | Zoetis Inc. | 91 | 33.3B | 54% | 45% | 10% | 83% | 24% | 3.1 |  | 13.3 | 6.2% |  | slow grower |
 | [FDS](https://finance.yahoo.com/quote/FDS) | FactSet Research Systems In… | 91 | 11.1B | 28% | 27% | 6% | 116% | 14% | 1.6 |  | 20.9 | 5.8% | 5.1 | slow grower |
 | [BR](https://finance.yahoo.com/quote/BR) | Broadridge Financial Soluti… | 91 | 22.0B | 32% | 28% | 15% | 128% | 5% | 3.0 |  | 20.9 | 5.2% | 4.3 | stalwart |
+| [COR](https://finance.yahoo.com/quote/COR) | Cencora Inc. | 91 | 68.3B | 193% | 100% | 18% | 154% | 17% | 3.2 | 4% | 19.6 | 4.9% | 4.6 | stalwart |
 | [BKE](https://finance.yahoo.com/quote/BKE) | Buckle Inc. (The) | 90 | 2.1B | 60% | 46% | 10% | 100% | 17% | 0? | 49% | 9.4 | 10.0% | 4.6 | slow grower |
 | [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market Inc. | 90 | 4.6B | 28% | 23% | 13% | 96% | 39% | 0? | 39% | 9.3 | 8.1% | 3.6 | steady grower |
 | [AOS](https://finance.yahoo.com/quote/AOS) | A.O. Smith Corporation | 90 | 8.5B | 26% | 13% | 10% | 99% | 13% | 1.2 | 39% | 17.3 | 6.3% | 6.3 | slow grower |
@@ -42,9 +43,9 @@ Return on equity averaging 15%+ over five years and never below 10%, profitable 
 | [YETI](https://finance.yahoo.com/quote/YETI) | YETI Holdings Inc. | 88 | 2.5B | 26% | 17% | 1% | 131% | 17% | 0.4 | 57% | 13.8 | 8.8% | 5.6 | slow grower |
 | [G](https://finance.yahoo.com/quote/G) | Genpact Limited | 86 | 7.4B | 22% | 19% | 12% | 100% | 11% | 2.1 | 36% | 12.6 | 7.7% | 3.5 | steady grower |
 | [WMS](https://finance.yahoo.com/quote/WMS) | Advanced Drainage Systems I… | 86 | 8.5B | 38% | 23% | 14% | 106% | 31% | 3.7 | 38% | 20.9 | 5.8% | 3.9 | slow grower |
-| [COR](https://finance.yahoo.com/quote/COR) | Cencora Inc. | 86 | 68.3B | 193% | 100% | 18% | 154% | 17% | 3.2 | 4% | 19.6 | 4.9% | 4.6 | stalwart |
 | [NVEC](https://finance.yahoo.com/quote/NVEC) | NVE Corporation | 86 | 368.4M | 27% | 22% | 5% | 97% | 7% | 0? | 79% | 20.6 | 4.1% | 120.1 | slow grower |
 | [DCI](https://finance.yahoo.com/quote/DCI) | Donaldson Company Inc. | 86 | 10.0B | 27% | 25% | 10% | 95% | 17% | 2.6 | 35% | 21.4 | 3.9% | 5.7 | slow grower |
+| [ITW](https://finance.yahoo.com/quote/ITW) | Illinois Tool Works Inc. | 86 | 78.4B | 94% | 74% | 8% | 91% | 13% | 2.3 |  | 24.3 | 3.7% | 8.1 | slow grower |
 | [CSV](https://finance.yahoo.com/quote/CSV) | Carriage Services Inc. | 85 | 485.5M | 22% | 16% | 26% | 113% | 29% | 0.1 | 35% | 10.3 | 9.2% | 1.1 | slow grower |
 | [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc | 85 | 2.4B | 27% | 12% | 30% | 127% | 6% | 0? | 23% | 14.4 | 6.2% | 4.3 | fast grower |
 | [WSO](https://finance.yahoo.com/quote/WSO) | Watsco Inc. | 85 | 12.7B | 28% | 21% | 17% | 97% | 5% | 0.6 | 28% | 22.6 | 4.8% | 6.2 | slow grower |
@@ -59,7 +60,6 @@ Return on equity averaging 15%+ over five years and never below 10%, profitable 
 | [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | 84 | 73.7B | 17% | 13% | 17% | 171% | 2% | 1.4 |  | 15.3 | 8.8% | 4.5 | stalwart |
 | [CTSH](https://finance.yahoo.com/quote/CTSH) | Cognizant Technology Soluti… | 84 | 28.0B | 17% | 15% | 10% | 98% | 12% | 0.7 |  | 10.9 | 7.7% | 5.3 | slow grower |
 | [MGRC](https://finance.yahoo.com/quote/MGRC) | McGrath RentCorp | 84 | 3.0B | 16% | 12% | 9% | 106% | 18% | 0? | 48% | 18.9 | 6.6% |  | slow grower |
-| [KRT](https://finance.yahoo.com/quote/KRT) | Karat Packaging Inc. | 84 | 732.2M | 19% | 17% | 12% | 139% | 3% | 0? | 37% | 15.5 | 5.9% | 5.9 | steady grower |
 
 ## Financials
 
@@ -127,7 +127,6 @@ The best businesses by these numbers (ROE averaging 20%+ and never below 15%, ca
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [LOGI](https://finance.yahoo.com/quote/LOGI) | Logitech International S.A. | 93 | 13.4B | 26% | 16% | -6% | 146% | 6% | 0? | 43% | 16.6 | 7.1% | 8.2 | slow grower |
 | [TPR](https://finance.yahoo.com/quote/TPR) | Tapestry Inc. | 93 | 23.6B | 69% | 21% |  | 140% | 11% | 1.3 | 78% | 14.6 | 5.2% | 3.8 | stalwart |
-| [AMAT](https://finance.yahoo.com/quote/AMAT) | Applied Materials Inc. | 90 | 235.4B | 43% | 34% | 14% | 99% | 18% | 0.7 | 49% | 33.6 | 2.9% | 11.6 | slow grower |
 | [CSCO](https://finance.yahoo.com/quote/CSCO) | Cisco Systems Inc. | 86 | 457.7B | 26% | 22% | 5% | 107% | 8% | 1.5 | 65% | 30.6 | 2.6% | 4.4 | slow grower |
 | [ROL](https://finance.yahoo.com/quote/ROL) | Rollins Inc. | 85 | 17.4B | 34% | 29% | 15% | 121% | 5% | 0.9 |  | 33.1 | 3.3% | 7.3 | stalwart |
 | [MEDP](https://finance.yahoo.com/quote/MEDP) | Medpace Holdings Inc. | 85 | 17.0B | 56% | 19% | 25% | 145% | 6% | 0? |  | 32.9 | 3.2% | 7.5 | fast grower |
@@ -155,6 +154,7 @@ The best businesses by these numbers (ROE averaging 20%+ and never below 15%, ca
 | [UI](https://finance.yahoo.com/quote/UI) | Ubiquiti Inc. | 70 | 43.8B | 180% | 67% | 9% | 102% | 2% | 0? | 46% | 40.8 | 1.6% | 36.7 | slow grower |
 | [VLTO](https://finance.yahoo.com/quote/VLTO) | Veralto Corp | 69 | 28.1B | 39% | 26% |  | 105% | 6% | 2.8 | 60% | 28.0 | 3.3% | 5.2 | slow grower |
 | [WDFC](https://finance.yahoo.com/quote/WDFC) | WD-40 Company | 66 | 3.0B | 32% | 30% | 3% | 111% | 6% | 1.0 | 55% | 36.8 | 3.0% | 12.4 | slow grower |
+| [MNST](https://finance.yahoo.com/quote/MNST) | Monster Beverage Corporation | 61 | 83.8B | 21% | 17% | 6% | 102% | 11% | 0? | 56% | 38.6 | 2.0% | 27.3 | slow grower |
 
 ## How it works
 

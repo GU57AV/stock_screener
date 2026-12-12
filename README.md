@@ -1,11 +1,11 @@
 # Stock screens
 
-Updated 2026-12-11 11:37 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened. 10-year Treasury 4.93% (from 12/10/2026).
+Updated 2026-12-12 11:53 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened. 10-year Treasury 4.88% (from 12/11/2026).
 
 - [**Peter Lynch**](LYNCH.md): 79 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 137 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
 - [**Greenblatt Magic Formula**](MAGIC.md): 30 picks. Greenblatt's top 30: high return on capital and a high earnings yield, ranked together.
-- [**Piotroski F-score**](PIOTROSKI.md): 23 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
+- [**Piotroski F-score**](PIOTROSKI.md): 24 picks. Cheapest fifth by book value with an F-score of 8 or 9: cheap and getting stronger.
 - [**Graham's enterprising investor**](GRAHAM.md): 7 picks. Sound companies near the value of their tangible assets: strong balance sheet, steady earnings, a dividend.
 - [**Banks below tangible book**](BANKS.md): 6 picks. Lynch's savings-bank checklist: at or below tangible book, well capitalised, about 1% return on assets.
 
@@ -32,10 +32,10 @@ Companies on two or more of the six pick lists, most first. P/TBV (price to tang
 | [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | Lynch, Buffett | 9.0B | 17.2 | 0.42 | 25% |  |  |  |  | 2 bought $1.1M | Finance |  |
 | [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | Lynch, Buffett | 5.2B | 11.8 | 0.44 | 16% |  |  |  |  | 1 bought $151K | Finance | slowing |
 | [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp Inc. | Lynch, Buffett | 478.6M | 9.6 | 0.49 | 15% |  |  |  | 1.58 | 1 bought $46K | Finance | slowing |
+| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | Lynch, Buffett | 4.4B | 20.3 | 0.42 | 16% |  |  |  |  | 1 bought $0K | Finance | slowing, growth > sales |
 | [PRI](https://finance.yahoo.com/quote/PRI) | Primerica Inc. | Lynch, Buffett | 8.1B | 10.1 | 0.71 | 31% |  |  |  |  | sold $315K | Finance |  |
 | [AX](https://finance.yahoo.com/quote/AX) | Axos Financial Inc. | Lynch, Buffett | 4.6B | 9.0 | 0.53 | 16% |  |  |  | 1.51 | sold $6.7M | Finance |  |
 | [OTEX](https://finance.yahoo.com/quote/OTEX) | Open Text Corporation | Magic, Piotroski | 5.1B | 7.8 | 0.51 | 10% | 15.1% | 9/9 | 1.2 |  |  | Technology | high debt, distress (Z) |
-| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | Lynch, Buffett | 4.4B | 20.3 | 0.42 | 16% |  |  |  |  | 1 bought $0K | Finance | slowing, growth > sales |
 | [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | Lynch, Buffett | 8.4B | 15.1 | 0.69 | 24% | 4.7% | 7/9 | 4.3 |  | sold $3.2M | Industrials | slowing, growth > sales |
 | [UNTY](https://finance.yahoo.com/quote/UNTY) | Unity Bancorp Inc. | Lynch, Buffett | 545.3M | 8.9 | 0.60 | 16% |  |  |  | 1.41 | sold $1.8M | Finance |  |
 | [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | Lynch, Buffett | 246.4B | 16.7 | 0.74 | 31% | 3.2% | 6/8 | 7.9 |  | sold $18.5M | Consumer Discretionary | growth > sales |
@@ -113,14 +113,14 @@ The first ten on each pick list (financials left out of Lynch and Buffett-Munger
 | [MOV](https://finance.yahoo.com/quote/MOV) | Movado Group Inc. | 612.8M | 13.7 | 9/9 | 4.0 |  |
 | [OTEX](https://finance.yahoo.com/quote/OTEX) | Open Text Corporation | 5.1B | 7.8 | 9/9 | 1.2 | high debt, distress (Z) |
 | [LXU](https://finance.yahoo.com/quote/LXU) | LSB Industries Inc. | 707.4M | 15.4 | 9/9 | 1.8 |  |
-| [WOOF](https://finance.yahoo.com/quote/WOOF) | Petco Health and Wellness C… | 557.2M | 27.9 | 8/9 | 1.0 | distress (Z) |
+| [WOOF](https://finance.yahoo.com/quote/WOOF) | Petco Health and Wellness C… | 568.7M | 28.5 | 8/9 | 1.0 | distress (Z) |
 | [MOS](https://finance.yahoo.com/quote/MOS) | Mosaic Company (The) | 6.6B |  | 8/9 | 1.8 | earnings falling, slowing, distress (Z) |
 | [SEB](https://finance.yahoo.com/quote/SEB) | Seaboard Corporation | 3.2B | 5.9 | 8/9 | 3.1 | inventory > sales, slowing |
 | [DMC](https://finance.yahoo.com/quote/DMC) | Del Monte Corporation | 1.2B | 14.6 | 8/9 | 2.7 | inventory > sales, slowing |
 | [KE](https://finance.yahoo.com/quote/KE) | Kimball Electronics Inc. | 432.1M | 21.1 | 8/9 | 2.5 | inventory > sales, earnings falling, slowing |
 | [SD](https://finance.yahoo.com/quote/SD) | SandRidge Energy Inc. | 435.5M | 4.5 | 8/8 | 1.6 | distress (Z) |
 
-[All 23 →](PIOTROSKI.md)
+[All 24 →](PIOTROSKI.md)
 
 ### [Graham's enterprising investor](GRAHAM.md)
 
@@ -164,10 +164,10 @@ On both the Lynch and the Buffett-Munger pick lists: a high-quality business, st
 | [KNSL](https://finance.yahoo.com/quote/KNSL) | Kinsale Capital Group Inc. | 65 | 76 | 9.0B | 17.2 | 41% | 0.42 | 25% |  |  | Finance |  |
 | [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | 70 | 65 | 5.2B | 11.8 | 27% | 0.44 | 16% |  |  | Finance | slowing |
 | [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp Inc. | 70 | 65 | 478.6M | 9.6 | 20% | 0.49 | 15% |  |  | Finance | slowing |
+| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | 65 | 65 | 4.4B | 20.3 | 49% | 0.42 | 16% |  |  | Finance | slowing, growth > sales |
 | [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market Inc. | 62 | 90 | 4.6B | 9.3 | 13% | 0.73 | 28% | 8.1% | 3.6 | Consumer Staples |  |
 | [PRI](https://finance.yahoo.com/quote/PRI) | Primerica Inc. | 62 | 81 | 8.1B | 10.1 | 14% | 0.71 | 31% |  |  | Finance |  |
 | [AX](https://finance.yahoo.com/quote/AX) | Axos Financial Inc. | 62 | 65 | 4.6B | 9.0 | 17% | 0.53 | 16% |  |  | Finance |  |
-| [PLMR](https://finance.yahoo.com/quote/PLMR) | Palomar Holdings Inc. Commo… | 65 | 60 | 4.4B | 20.3 | 49% | 0.42 | 16% |  |  | Finance | slowing, growth > sales |
 | [STRL](https://finance.yahoo.com/quote/STRL) | Sterling Infrastructure Inc. | 57 | 85 | 8.4B | 15.1 | 22% | 0.69 | 24% | 4.7% | 4.3 | Industrials | slowing, growth > sales |
 | [UNTY](https://finance.yahoo.com/quote/UNTY) | Unity Bancorp Inc. | 57 | 65 | 545.3M | 8.9 | 15% | 0.60 | 16% |  |  | Finance |  |
 | [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix Inc. | 52 | 85 | 246.4B | 16.7 | 23% | 0.74 | 31% | 3.2% | 7.9 | Consumer Discretionary | growth > sales |
@@ -198,7 +198,7 @@ Score 50 or more on both of those screens without passing both. Usually one test
 | [CB](https://finance.yahoo.com/quote/CB) | Chubb Limited | 67 | 63 | 140.0B | 12.5 | 21% | 0.59 | 14% |  |  | Finance |  |
 | [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group Inc. | 62 | 90 | 27.6B | 17.9 | 25% | 0.71 | 26% | 4.0% | 5.4 | Industrials | slowing, growth > sales |
 | [AGX](https://finance.yahoo.com/quote/AGX) | Argan Inc. | 62 | 79 | 4.0B | 19.1 | 38% | 0.51 | 18% | 5.7% | 4.1 | Consumer Discretionary |  |
-| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis Inc. | 62 | 69 | 16.7B | 18.9 | 23% | 0.82 | 17% | 3.7% | 17.1 | Health Care | growth > sales |
+| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis Inc. | 62 | 74 | 16.7B | 18.9 | 23% | 0.82 | 17% | 3.7% | 17.1 | Health Care | growth > sales |
 | [USLM](https://finance.yahoo.com/quote/USLM) | United States Lime & Minera… | 62 | 64 | 3.2B | 23.8 | 26% | 0.90 | 18% | 2.7% | 32.8 | Industrials | growth > sales |
 | [NICE](https://finance.yahoo.com/quote/NICE) | NICE Ltd American Depositar… | 60 | 70 | 5.2B | 8.4 | 21% | 0.41 | 11% | 13.1% |  | Technology |  |
 | [OTEX](https://finance.yahoo.com/quote/OTEX) | Open Text Corporation | 60 | 60 | 5.1B | 7.8 | 15% | 0.51 | 10% | 15.1% | 1.2 | Technology | high debt, distress (Z) |

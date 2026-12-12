@@ -1,6 +1,6 @@
 # Piotroski F-score
 
-Updated 2026-12-11 11:37 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened. 10-year Treasury 4.93% (from 12/10/2026). 23 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Piotroski's finding was that most cheap stocks are cheap for good reason, but the ones whose accounts are improving on most fronts beat the rest by a wide margin.
+Updated 2026-12-12 11:53 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened. 10-year Treasury 4.88% (from 12/11/2026). 24 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Piotroski's finding was that most cheap stocks are cheap for good reason, but the ones whose accounts are improving on most fronts beat the rest by a wide margin.
 
 ## Picks
 
@@ -12,7 +12,7 @@ In the cheapest fifth by book value (book/price 0.78 or more) with an F-score of
 | [MOV](https://finance.yahoo.com/quote/MOV) | Movado Group Inc. | 9/9 |  | 0.82 | 612.8M | 13.7 | 4.0 | Consumer Discretionary |  |
 | [OTEX](https://finance.yahoo.com/quote/OTEX) | Open Text Corporation | 9/9 |  | 0.81 | 5.1B | 7.8 | 1.2 | Technology | high debt, distress (Z) |
 | [LXU](https://finance.yahoo.com/quote/LXU) | LSB Industries Inc. | 9/9 |  | 0.79 | 707.4M | 15.4 | 1.8 | Basic Materials |  |
-| [WOOF](https://finance.yahoo.com/quote/WOOF) | Petco Health and Wellness C… | 8/9 | no new shares | 2.17 | 557.2M | 27.9 | 1.0 | Consumer Discretionary | distress (Z) |
+| [WOOF](https://finance.yahoo.com/quote/WOOF) | Petco Health and Wellness C… | 8/9 | no new shares | 2.12 | 568.7M | 28.5 | 1.0 | Consumer Discretionary | distress (Z) |
 | [MOS](https://finance.yahoo.com/quote/MOS) | Mosaic Company (The) | 8/9 | leverage down | 1.72 | 6.6B |  | 1.8 | Industrials | earnings falling, slowing, distress (Z) |
 | [SEB](https://finance.yahoo.com/quote/SEB) | Seaboard Corporation | 8/9 | current ratio up | 1.70 | 3.2B | 5.9 | 3.1 | Industrials | inventory > sales, slowing |
 | [DMC](https://finance.yahoo.com/quote/DMC) | Del Monte Corporation | 8/9 | ROA up | 1.63 | 1.2B | 14.6 | 2.7 | Consumer Staples | inventory > sales, slowing |
@@ -25,6 +25,7 @@ In the cheapest fifth by book value (book/price 0.78 or more) with an F-score of
 | [MLKN](https://finance.yahoo.com/quote/MLKN) | MillerKnoll Inc. | 8/9 | gross margin up | 1.09 | 1.2B | 12.7 | 1.8 | Consumer Discretionary | distress (Z) |
 | [SCSC](https://finance.yahoo.com/quote/SCSC) | ScanSource Inc. | 8/9 | current ratio up | 1.07 | 854.9M | 12.6 | 3.0 | Technology | slowing |
 | [LZB](https://finance.yahoo.com/quote/LZB) | La-Z-Boy Incorporated | 8/9 | current ratio up | 0.99 | 1.0B | 14.4 | 2.5 | Consumer Discretionary | earnings falling, slowing |
+| [NX](https://finance.yahoo.com/quote/NX) | Quanex Building Products Co… | 8/8 |  | 0.98 | 774.9M | 15.7 | 1.9 | Industrials | slowing |
 | [SFD](https://finance.yahoo.com/quote/SFD) | Smithfield Foods Inc. | 8/9 | no new shares | 0.96 | 7.3B | 8.1 | 3.2 | Consumer Staples |  |
 | [OMCL](https://finance.yahoo.com/quote/OMCL) | Omnicell Inc. | 8/9 | ROA up | 0.91 | 1.4B | 32.4 | 2.2 | Technology |  |
 | [CENTA](https://finance.yahoo.com/quote/CENTA) | Central Garden & Pet Company | 8/9 | asset turnover up | 0.91 | 1.9B | 10.4 | 2.6 | Consumer Discretionary |  |

@@ -1,6 +1,6 @@
 # Peter Lynch-style stock screen
 
-Updated 2026-12-11 11:37 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened, 17 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
+Updated 2026-12-12 11:53 UTC from SEC EDGAR filings and Nasdaq closing prices. 2,811 US-listed companies over $250M screened, 17 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · [Stalwarts](#stalwarts) · [Slow growers](#slow-growers) · [Asset plays](#asset-plays) · [Turnarounds](#turnarounds) · [Insider buying](#insider-buying) · [Cyclicals](#cyclicals) · [How it works](#how-it-works)
 
@@ -224,7 +224,7 @@ Autos, steel, chemicals, energy, airlines, homebuilders, chips and similar. A lo
 | [KMT](https://finance.yahoo.com/quote/KMT) | Kennametal Inc. | 44 | 1.8B | 3.0 | 14% | 0.21 | 3.4% | 5.84 | 0.60 | -45% | 2.7 | 2 bought $355K | inventory > sales, growth > sales |
 | [DJCO](https://finance.yahoo.com/quote/DJCO) | Daily Journal Corp. (S.C.) | 65 | 681.4M | 6.1 | 28% | 0.22 | 0.0% | 4.53 | 0? | 64% | 5.4 |  | growth > sales |
 | [FSLR](https://finance.yahoo.com/quote/FSLR) | First Solar Inc. | 65 | 15.1B | 8.1 | 31% | 0.26 | 0.0% | 3.80 | 0.00 | 11% | 4.7 | sold $13.1M |  |
-| [NVDA](https://finance.yahoo.com/quote/NVDA) | NVIDIA Corporation | 41 | 3.0T | 13.4 | 94% | 0.27 | 0.0% | 3.74 | 0.12 | -0% | 20.4 | sold $1.5B | growth >50%, inventory > sales |
+| [NVDA](https://finance.yahoo.com/quote/NVDA) | NVIDIA Corporation | 41 | 3.0T | 13.3 | 94% | 0.27 | 0.0% | 3.76 | 0.12 | -0% | 20.4 | sold $1.5B | growth >50%, inventory > sales |
 | [GSL](https://finance.yahoo.com/quote/GSL) | Global Ship Lease Inc New | 50 | 1.5B | 3.6 | 12% | 0.29 | 5.1% | 4.87 | 0? |  | 2.3 | sold $4.9M | slowing |
 | [GASS](https://finance.yahoo.com/quote/GASS) | StealthGas Inc. | 40 | 268.9M | 4.4 | 14% | 0.31 | 0.0% | 3.22 | 0? |  | 8.9 | sold $347K | slowing, growth > sales |
 | [SKYW](https://finance.yahoo.com/quote/SKYW) | SkyWest Inc. | 49 | 3.0B | 7.2 | 21% | 0.35 | 0.0% | 2.84 | 0.61 | -39% | 1.7 | sold $16.3M | growth > sales, distress (Z) |
