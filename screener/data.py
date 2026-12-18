@@ -7,6 +7,7 @@ no per-company crawling. Foreign companies that file under IFRS don't appear and
 Everything is in dollars (net income, market cap, dividends paid), never per share, so stock splits can't distort it.
 """
 import datetime as dt
+import re
 
 from .fetch import NotFound, get_json
 
@@ -226,7 +227,7 @@ def load_market(log=print):
             vol = int(r["volume"] or 0)
         except (ValueError, AttributeError):
             continue
-        if not cik or mcap <= 0:
+        if not cik or mcap <= 0 or not is_common(r["name"]):
             continue
         row = {"ticker": r["symbol"].strip(), "name": _clean_name(r["name"]), "price": price, "mcap": mcap,
                "sector": r.get("sector") or "", "industry": r.get("industry") or "", "volume": vol, "cik": cik,
@@ -235,6 +236,30 @@ def load_market(log=print):
         if cik not in best or vol > best[cik]["volume"]:
             best[cik] = row
     return best
+
+
+# Listings that aren't a claim on the common equity: their price and "market cap" say nothing about the company's
+# value. Foreign ADRs and partnership units are kept; fractional depositary shares of preferred stock are not.
+_NOT_COMMON = re.compile(r"preferred|\bwarrants?\b|\brights?\b|\bnotes?\b|debentures?|\bbonds?\b|subordinated|"
+                         r"depositary shares? each representing an? (1/|one-|fractional)|\d(\.\d+)?% ", re.I)
+_UNITS_OK = re.compile(r"(common|partnership|trust|l\.?p\.?)\s+units", re.I)
+
+
+def is_common(name):
+    """True for common stock, ordinary shares, ADRs and partnership units; False for preferred stock, notes,
+    warrants, rights, and blank-check (SPAC) units."""
+    if re.search(r"\bwarrants?\b", name, re.I):
+        return False
+    if re.search(r"american depositary|\bADRs?\b", name, re.I):
+        return True  # a foreign company's main listing, whatever its home shares are called
+    if re.search(r"common (stock|shares|units)|ordinary shares|capital stock|units representing limited partner",
+                 name, re.I) and not re.search(r"\bwarrants?\b|\brights?\b", name, re.I):
+        return True  # says what it is ("Preferred Bank Common Stock" is a bank's common stock)
+    if _NOT_COMMON.search(name):
+        return False
+    if re.search(r"\bunits?\b", name, re.I) and not _UNITS_OK.search(name):
+        return False
+    return True
 
 
 def _clean_name(name):

@@ -39,13 +39,17 @@ def main(argv=None):
     args = p.parse_args(argv)
     log = lambda msg: print(msg, file=sys.stderr)
 
-    market = data.load_market(log)
+    try:
+        market = data.load_market(log)
+    except Exception as e:  # noqa: BLE001 - one clear line instead of a traceback
+        log(f"Nasdaq price data unavailable ({type(e).__name__}: {e}); the pages are left as they were.")
+        sys.exit(1)
     f = data.load_fundamentals(log)
     treasury = data.treasury_10y(log)
     allres, results, cutoff, stress = compute(market, f, treasury, log=log)
 
     counts = {short: sum(test(r) for r in allres) for short, _, _, test in pages.screens(cutoff)}
-    log(f"screened {len(results)} companies (+{len(allres) - len(results)} smaller for net-nets); "
+    log(f"screened {len(results)} companies (+{len(allres) - len(results)} smaller, for the bank and net-net screens); "
         f"10-year Treasury {treasury[0]:.2%} ({treasury[1]}); picks: "
         + ", ".join(f"{k} {v}" for k, v in counts.items()))
 
