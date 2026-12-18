@@ -32,6 +32,7 @@ Each page explains its method and columns at the bottom.
 | `screener/buffett.py` | Buffett-Munger metrics, score and pick rule |
 | `screener/quant.py` | Magic Formula, Piotroski F-score, net-net figures, Altman Z |
 | `screener/banks.py`, `screener/bank_page.py` | the bank screen (price to tangible book) and BANKS.md |
+| `screener/backup.py` | backup prices and sectors when Nasdaq's screener doesn't answer: Yahoo prices, SEC share counts and SEC industry codes |
 | `screener/insiders.py` | insider open-market buying and selling from SEC's Form 4 data sets |
 | `screener/report.py` | LYNCH.md and the CSV |
 | `screener/pages.py` | BUFFETT.md and the overview (README.md) |

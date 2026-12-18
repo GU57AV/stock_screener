@@ -7,6 +7,7 @@ no per-company crawling. Foreign companies that file under IFRS don't appear and
 Everything is in dollars (net income, market cap, dividends paid), never per share, so stock splits can't distort it.
 """
 import datetime as dt
+import os
 import re
 
 from .fetch import NotFound, get_json
@@ -205,7 +206,24 @@ def treasury_10y(log=print, as_of=None):
     return TREASURY_FALLBACK, "fallback"
 
 
+PRICE_SOURCE = "Nasdaq closing prices"
+
+
 def load_market(log=print):
+    """Nasdaq's screener, or the backup (Yahoo prices, SEC share counts and industry codes) if Nasdaq doesn't answer."""
+    global PRICE_SOURCE
+    try:
+        return _load_nasdaq(log)
+    except Exception as e:  # noqa: BLE001 - any failure means use the backup
+        log(f"Nasdaq screener unavailable ({type(e).__name__}: {e}); using the backup")
+    from . import backup
+    PRICE_SOURCE = ("Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts "
+                    "and sectors from SEC industry codes, so a few figures are off, mostly companies with several share "
+                    "classes, and ADRs are left out)")
+    return backup.load_market(log)
+
+
+def _load_nasdaq(log=print):
     """One row per company: {cik: {ticker, name, price, mcap, sector, industry, volume}}."""
     tick = get_json(TICKERS_URL, max_age_hours=20, sec=True)
     cik_of, sec_names = {}, {}
@@ -214,7 +232,7 @@ def load_market(log=print):
         if exchange in ("NYSE", "Nasdaq", "CBOE") and ticker:
             cik_of[ticker.upper().replace(".", "-").replace("/", "-")] = cik
 
-    doc = get_json(NASDAQ_URL, max_age_hours=1)
+    doc = get_json(NASDAQ_URL, max_age_hours=1, retries=int(os.environ.get("NASDAQ_RETRIES", "2")))
     rows = doc["data"]["rows"]
     log(f"Nasdaq screener: {len(rows)} listings; SEC tickers: {len(cik_of)}")
     best = {}

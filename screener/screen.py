@@ -14,7 +14,8 @@ import math
 CYCLICAL_WORDS = ("auto", "steel", "aluminum", "metal", "mining", "chemical", "airline", "air freight", "oil",
                   "gas", "coal", "homebuild", "home build", "paper", "forest", "tire", "rubber", "marine",
                   "shipping", "trucking", "railroad", "construction", "building materials", "semiconductor",
-                  "precious", "agricultur", "fertilizer", "recreational vehicle", "industrial machinery")
+                  "precious", "agricultur", "fertilizer", "recreational vehicle", "industrial machinery",
+                  "motor vehicle", "petroleum", "drilling", "lumber")
 
 MIN_MCAP = 250e6
 

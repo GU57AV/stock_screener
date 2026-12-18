@@ -26,12 +26,12 @@ def _cache_path(url):
     return os.path.join(CACHE_DIR, hashlib.sha1(url.encode()).hexdigest() + ".json")
 
 
-def get_json(url, max_age_hours=20.0, sec=False, retries=4, text=False):
+def get_json(url, max_age_hours=20.0, sec=False, retries=4, text=False, cache=True):
     """GET a JSON document (or, with text=True, plain text), reusing a cached copy younger than max_age_hours.
     404 raises NotFound (and is cached)."""
     global _last_sec_call
     path = _cache_path(url)
-    if os.path.exists(path) and time.time() - os.path.getmtime(path) < max_age_hours * 3600:
+    if cache and os.path.exists(path) and time.time() - os.path.getmtime(path) < max_age_hours * 3600:
         with open(path, encoding="utf-8") as f:
             doc = json.load(f)
         if doc == {"__notfound__": True}:
@@ -60,7 +60,8 @@ def get_json(url, max_age_hours=20.0, sec=False, retries=4, text=False):
             break
         except urllib.error.HTTPError as e:
             if e.code == 404:
-                _write(path, {"__notfound__": True})
+                if cache:
+                    _write(path, {"__notfound__": True})
                 raise NotFound(url) from None
             if attempt == retries or e.code not in (403, 429, 500, 502, 503, 504):
                 raise
@@ -69,7 +70,8 @@ def get_json(url, max_age_hours=20.0, sec=False, retries=4, text=False):
                 raise
         time.sleep(delay)
         delay *= 2
-    _write(path, doc)
+    if cache:
+        _write(path, doc)
     return doc["__text__"] if text else doc
 
 

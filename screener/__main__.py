@@ -42,7 +42,7 @@ def main(argv=None):
     try:
         market = data.load_market(log)
     except Exception as e:  # noqa: BLE001 - one clear line instead of a traceback
-        log(f"Nasdaq price data unavailable ({type(e).__name__}: {e}); the pages are left as they were.")
+        log(f"Price data unavailable from Nasdaq and the backup ({type(e).__name__}: {e}); the pages are left as they were.")
         sys.exit(1)
     f = data.load_fundamentals(log)
     treasury = data.treasury_10y(log)
