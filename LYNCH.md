@@ -1,6 +1,6 @@
 # Peter Lynch-style stock screen
 
-Updated 2026-12-19 01:27 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,655 US-listed companies over $250M screened, 19 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
+Updated 2026-12-22 03:28 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,656 US-listed companies over $250M screened, 19 pass the core screen. Back to the [overview](README.md). **A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.
 
 Jump to: [Picks](#picks) · [Financials](#financials) · [Fast growers](#fast-growers) · [Stalwarts](#stalwarts) · [Slow growers](#slow-growers) · [Asset plays](#asset-plays) · [Turnarounds](#turnarounds) · [Insider buying](#insider-buying) · [Cyclicals](#cyclicals) · [How it works](#how-it-works)
 
@@ -10,25 +10,25 @@ PEG ≤ 1, earnings growth 10–50% a year, profitable in each of the last 4–6
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical, Inc. | 80 | 10.5B | 18.8 | 39% | 0.48 | 0.0% | 2.09 | 0? | 5% | 10.2 | sold $10.7M |  |
-| [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters, Inc. | 77 | 6.0B | 10.2 | 19% | 0.54 | 0.0% | 1.84 | 0? | 12% | 3.9 | sold $3.4M | slowing, growth > sales |
+| [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical, Inc. | 80 | 10.6B | 19.1 | 39% | 0.48 | 0.0% | 2.06 | 0? | 5% | 10.3 | sold $10.7M |  |
+| [URBN](https://finance.yahoo.com/quote/URBN) | Urban Outfitters, Inc. | 77 | 5.8B | 9.9 | 19% | 0.53 | 0.0% | 1.89 | 0? | 12% | 3.8 | sold $3.4M | slowing, growth > sales |
 | [LRN](https://finance.yahoo.com/quote/LRN) | Stride, Inc. | 75 | 3.5B | 10.5 | 21% | 0.50 | 0.0% | 2.01 | 0.25 | 11% | 5.2 |  | growth > sales |
-| [IESC](https://finance.yahoo.com/quote/IESC) | IES Holdings, Inc. | 70 | 7.3B | 13.7 | 34% | 0.41 | 0.0% | 2.45 | 0.00 | 6% | 6.8 | sold $255.8M | growth > sales |
-| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications, Inc. | 67 | 25.6B | 8.7 | 13% | 0.64 | 0.0% | 1.56 | 0? | 28% | 8.9 |  | growth > sales |
-| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 67 | 3.5T | 14.7 | 23% | 0.65 | 0.3% | 1.55 | 0.18 | 4% | 8.2 |  |  |
-| [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | 67 | 23.9B | 19.4 | 21% | 0.93 | 0.0% | 1.08 | 0? | 9% | 22.3 | 1 bought $864K |  |
-| [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market, Inc. | 62 | 4.4B | 8.8 | 13% | 0.69 | 0.0% | 1.45 | 0? | 5% | 3.6 | 2 bought $440K |  |
-| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis, Inc. | 62 | 16.7B | 18.9 | 23% | 0.82 | 0.0% | 1.22 | 0? | 5% | 17.1 | 1 bought $1.2M | growth > sales |
-| [XYL](https://finance.yahoo.com/quote/XYL) | Xylem Inc. | 57 | 21.7B | 20.0 | 28% | 0.72 | 1.8% | 1.48 | 0.23 | -8% | 3.1 | 1 bought $141K |  |
-| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group, Inc. | 57 | 30.1B | 19.5 | 25% | 0.77 | 0.1% | 1.31 | 0? | 3% | 5.6 | sold $14.6M | slowing, growth > sales |
-| [NGVC](https://finance.yahoo.com/quote/NGVC) | Natural Grocers by Vitamin … | 57 | 639.3M | 13.6 | 16% | 0.85 | 2.2% | 1.33 | 0.01 | 5% | 3.4 |  |  |
-| [GATX](https://finance.yahoo.com/quote/GATX) | GATX Corporation | 57 | 6.1B | 15.7 | 17% | 0.92 | 1.5% | 1.19 | 0? | 6% |  | sold $6.8M |  |
+| [IESC](https://finance.yahoo.com/quote/IESC) | IES Holdings, Inc. | 70 | 7.3B | 13.6 | 34% | 0.41 | 0.0% | 2.46 | 0.00 | 6% | 6.7 | sold $255.8M | growth > sales |
+| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications, Inc. | 67 | 25.5B | 8.6 | 13% | 0.64 | 0.0% | 1.56 | 0? | 29% | 8.9 |  | growth > sales |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 67 | 3.6T | 15.1 | 23% | 0.67 | 0.3% | 1.51 | 0.18 | 4% | 8.4 |  |  |
+| [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | 67 | 23.9B | 19.4 | 21% | 0.92 | 0.0% | 1.08 | 0? | 9% | 22.3 | 1 bought $864K |  |
+| [SFM](https://finance.yahoo.com/quote/SFM) | Sprouts Farmers Market, Inc. | 62 | 4.4B | 8.9 | 13% | 0.70 | 0.0% | 1.43 | 0? | 5% | 3.6 | 2 bought $440K |  |
+| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis, Inc. | 62 | 16.6B | 18.7 | 23% | 0.82 | 0.0% | 1.22 | 0? | 5% | 17.0 | 1 bought $1.2M | growth > sales |
+| [XYL](https://finance.yahoo.com/quote/XYL) | Xylem Inc. | 57 | 22.0B | 20.4 | 28% | 0.73 | 1.8% | 1.45 | 0.23 | -8% | 3.1 | 1 bought $141K |  |
+| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group, Inc. | 57 | 30.2B | 19.6 | 25% | 0.77 | 0.1% | 1.30 | 0? | 3% | 5.6 | sold $14.6M | slowing, growth > sales |
+| [NGVC](https://finance.yahoo.com/quote/NGVC) | Natural Grocers by Vitamin … | 57 | 644.4M | 13.7 | 16% | 0.86 | 2.1% | 1.32 | 0.01 | 5% | 3.4 |  |  |
+| [GATX](https://finance.yahoo.com/quote/GATX) | GATX Corporation | 57 | 6.2B | 15.8 | 17% | 0.92 | 1.5% | 1.17 | 0? | 6% |  | sold $6.8M |  |
+| [CVSA](https://finance.yahoo.com/quote/CVSA) | Covista Inc. | 52 | 3.9B | 15.2 | 20% | 0.74 | 0.0% | 1.35 | 0.35 | -7% | 4.1 | 2 bought $3.9M | growth > sales |
 | [TRNO](https://finance.yahoo.com/quote/TRNO) | Terreno Realty Corporation | 52 | 7.0B | 19.9 | 27% | 0.74 | 2.9% | 1.49 | 0.20 | -11% |  | sold $1.8M | slowing |
-| [CVSA](https://finance.yahoo.com/quote/CVSA) | Covista Inc. | 52 | 4.0B | 15.4 | 20% | 0.75 | 0.0% | 1.33 | 0.35 | -7% | 4.1 | 2 bought $3.9M | growth > sales |
-| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix, Inc. | 52 | 252.7B | 17.1 | 23% | 0.76 | 0.0% | 1.32 | 0.43 | -2% | 8.0 | sold $18.5M | growth > sales |
-| [ADUS](https://finance.yahoo.com/quote/ADUS) | Addus HomeCare Corporation | 52 | 2.2B | 20.1 | 24% | 0.85 | 0.0% | 1.18 | 0.02 |  | 6.9 | sold $2.3M |  |
-| [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | 52 | 74.2B | 15.4 | 17% | 0.89 | 1.8% | 1.24 | 0.35 | -3% | 4.6 | 1 bought $542K |  |
-| [G](https://finance.yahoo.com/quote/G) | Genpact Limited | 42 | 7.2B | 12.2 | 12% | 0.98 | 1.6% | 1.15 | 0.42 | -9% | 3.4 | sold $6.7M |  |
+| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix, Inc. | 52 | 259.0B | 17.5 | 23% | 0.77 | 0.0% | 1.29 | 0.43 | -2% | 8.1 | sold $18.5M | growth > sales |
+| [ADUS](https://finance.yahoo.com/quote/ADUS) | Addus HomeCare Corporation | 52 | 2.2B | 19.6 | 24% | 0.83 | 0.0% | 1.21 | 0.02 |  | 6.8 | sold $2.3M |  |
+| [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | 52 | 73.9B | 15.3 | 17% | 0.89 | 1.8% | 1.24 | 0.35 | -3% | 4.5 | 1 bought $542K |  |
+| [G](https://finance.yahoo.com/quote/G) | Genpact Limited | 42 | 7.1B | 12.1 | 12% | 0.98 | 1.7% | 1.16 | 0.42 | -9% | 3.4 | sold $6.7M |  |
 
 ## Financials
 
@@ -36,31 +36,31 @@ Banks, insurers, brokers and lenders that pass the same test apart from debt, wh
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags | Book/price |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [BFH](https://finance.yahoo.com/quote/BFH) | Bread Financial Holdings, I… | 75 | 3.2B | 6.0 | 19% | 0.31 | 1.2% | 3.43 |  |  |  | 2 bought $62K |  | 1.07 |
-| [FCNCA](https://finance.yahoo.com/quote/FCNCA) | First Citizens BancShares, … | 75 | 22.1B | 9.2 | 26% | 0.35 | 0.7% | 2.91 |  |  |  | 4 bought $13.6M | slowing | 0.98 |
-| [TBBK](https://finance.yahoo.com/quote/TBBK) | The Bancorp, Inc. | 75 | 1.8B | 7.5 | 21% | 0.37 | 0.0% | 2.73 |  |  |  | 3 bought $1.3M |  | 0.37 |
-| [HTB](https://finance.yahoo.com/quote/HTB) | HomeTrust Bancshares, Inc. | 75 | 631.9M | 9.5 | 22% | 0.44 | 1.3% | 2.43 |  |  |  | sold $3.4M |  | 0.90 |
+| [BFH](https://finance.yahoo.com/quote/BFH) | Bread Financial Holdings, I… | 75 | 3.2B | 6.0 | 19% | 0.31 | 1.2% | 3.41 |  |  |  | 2 bought $62K |  | 1.06 |
+| [FCNCA](https://finance.yahoo.com/quote/FCNCA) | First Citizens BancShares, … | 75 | 22.0B | 9.2 | 26% | 0.35 | 0.7% | 2.93 |  |  |  | 4 bought $13.6M | slowing | 0.98 |
+| [TBBK](https://finance.yahoo.com/quote/TBBK) | The Bancorp, Inc. | 75 | 1.8B | 7.5 | 21% | 0.36 | 0.0% | 2.75 |  |  |  | 3 bought $1.3M |  | 0.38 |
+| [HTB](https://finance.yahoo.com/quote/HTB) | HomeTrust Bancshares, Inc. | 75 | 631.7M | 9.5 | 22% | 0.44 | 1.3% | 2.43 |  |  |  | sold $3.4M |  | 0.90 |
 | [SSB](https://finance.yahoo.com/quote/SSB) | SouthState Bank Corporation | 75 | 8.4B | 9.0 | 17% | 0.53 | 2.8% | 2.21 |  |  |  | sold $5.0M | slowing | 1.08 |
-| [AB](https://finance.yahoo.com/quote/AB) | AllianceBernstein Holding L… | 70 | 2.8B | 2.8 | 29% | 0.10 | 0.0% | 10.05 |  |  |  | sold $1.3M |  |  |
-| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne, Inc. | 70 | 272.9M | 4.7 | 23% | 0.20 | 10.3% | 7.16 |  |  |  | 8 bought $547K |  | 1.53 |
-| [ORRF](https://finance.yahoo.com/quote/ORRF) | Orrstown Financial Services… | 70 | 723.5M | 8.3 | 25% | 0.33 | 2.9% | 3.36 |  |  |  | 3 bought $59K |  | 0.84 |
-| [RGA](https://finance.yahoo.com/quote/RGA) | Reinsurance Group of Americ… | 70 | 15.9B | 9.3 | 23% | 0.40 | 1.5% | 2.67 |  |  |  | sold $3.7M |  | 0.73 |
-| [NECB](https://finance.yahoo.com/quote/NECB) | Northeast Community Bancorp… | 70 | 353.5M | 8.6 | 21% | 0.40 | 3.8% | 2.93 |  |  |  | sold $434K | slowing | 1.05 |
+| [AB](https://finance.yahoo.com/quote/AB) | AllianceBernstein Holding L… | 70 | 2.8B | 2.9 | 29% | 0.10 | 0.0% | 10.01 |  |  |  | sold $1.3M |  |  |
+| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne, Inc. | 70 | 278.4M | 4.8 | 23% | 0.21 | 10.1% | 6.98 |  |  |  | 8 bought $547K |  | 1.50 |
+| [ORRF](https://finance.yahoo.com/quote/ORRF) | Orrstown Financial Services… | 70 | 714.4M | 8.2 | 25% | 0.33 | 2.9% | 3.41 |  |  |  | 3 bought $59K |  | 0.85 |
+| [RGA](https://finance.yahoo.com/quote/RGA) | Reinsurance Group of Americ… | 70 | 16.0B | 9.4 | 23% | 0.40 | 1.5% | 2.65 |  |  |  | sold $3.7M |  | 0.73 |
+| [NECB](https://finance.yahoo.com/quote/NECB) | Northeast Community Bancorp… | 70 | 356.5M | 8.6 | 21% | 0.40 | 3.7% | 2.90 |  |  |  | sold $434K | slowing | 1.04 |
 | [PFS](https://finance.yahoo.com/quote/PFS) | Provident Financial Service… | 70 | 2.5B | 8.0 | 18% | 0.44 | 5.1% | 2.91 |  |  |  | sold $2.3M | slowing | 1.15 |
-| [SHBI](https://finance.yahoo.com/quote/SHBI) | Shore Bancshares, Inc. | 70 | 638.7M | 9.3 | 21% | 0.45 | 2.5% | 2.50 |  |  |  | 5 bought $233K | slowing | 0.97 |
-| [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp, Inc. | 70 | 453.2M | 9.1 | 20% | 0.47 | 1.6% | 2.32 |  |  |  | 1 bought $46K | slowing | 0.68 |
+| [SHBI](https://finance.yahoo.com/quote/SHBI) | Shore Bancshares, Inc. | 70 | 639.0M | 9.3 | 21% | 0.45 | 2.5% | 2.50 |  |  |  | 5 bought $233K | slowing | 0.97 |
+| [OBT](https://finance.yahoo.com/quote/OBT) | Orange County Bancorp, Inc. | 70 | 453.7M | 9.1 | 20% | 0.47 | 1.6% | 2.32 |  |  |  | 1 bought $46K | slowing | 0.68 |
 | [COLB](https://finance.yahoo.com/quote/COLB) | Columbia Banking System, In… | 70 | 7.0B | 8.4 | 18% | 0.48 | 4.8% | 2.67 |  |  |  | 1 bought $22K | slowing | 1.00 |
-| [UMBF](https://finance.yahoo.com/quote/UMBF) | UMB Financial Corporation | 70 | 8.7B | 8.4 | 18% | 0.48 | 1.6% | 2.28 |  |  |  | 2 bought $231K |  | 0.90 |
-| [ONB](https://finance.yahoo.com/quote/ONB) | Old National Bancorp | 70 | 8.0B | 8.3 | 16% | 0.52 | 2.8% | 2.26 |  |  |  | sold $1.6M | slowing | 1.04 |
-| [BFST](https://finance.yahoo.com/quote/BFST) | Business First Bancshares, … | 70 | 886.6M | 9.4 | 17% | 0.54 | 1.9% | 2.06 |  |  |  | 2 bought $131K | slowing | 1.13 |
-| [FIBK](https://finance.yahoo.com/quote/FIBK) | First Interstate BancSystem… | 70 | 2.9B | 9.1 | 13% | 0.68 | 6.7% | 2.20 |  |  |  | sold $2.1M |  | 1.10 |
-| [WFC](https://finance.yahoo.com/quote/WFC) | Wells Fargo & Company | 67 | 235.3B | 10.2 | 16% | 0.64 | 2.3% | 1.79 |  |  |  | sold $10.1M | slowing | 0.75 |
-| [PIPR](https://finance.yahoo.com/quote/PIPR) | Piper Sandler Companies | 67 | 3.9B | 12.8 | 20% | 0.64 | 3.0% | 1.79 |  |  |  | sold $12.9M | slowing, growth > sales | 0.36 |
-| [VEL](https://finance.yahoo.com/quote/VEL) | Velocity Financial, Inc. | 65 | 577.3M | 5.3 | 43% | 0.12 | 0.0% | 8.03 |  |  |  | sold $129K |  | 1.30 |
-| [TCBX](https://finance.yahoo.com/quote/TCBX) | Third Coast Bancshares, Inc. | 65 | 555.0M | 7.4 | 40% | 0.18 | 0.0% | 5.49 |  |  |  | 2 bought $52K |  | 1.22 |
-| [BHRB](https://finance.yahoo.com/quote/BHRB) | Burke & Herbert Financial S… | 65 | 1.3B | 12.3 | 39% | 0.32 | 2.7% | 3.35 |  |  |  | 5 bought $1.4M |  | 0.90 |
-| [NRIM](https://finance.yahoo.com/quote/NRIM) | Northrim BanCorp, Inc. | 65 | 459.4M | 8.2 | 14% | 0.57 | 3.2% | 2.14 |  |  |  | 5 bought $174K |  | 0.78 |
-| [TMP](https://finance.yahoo.com/quote/TMP) | Tompkins Financial Corporat… | 65 | 1.2B | 6.7 | 11% | 0.62 | 3.0% | 2.04 |  |  |  | 1 bought $200K |  | 0.77 |
+| [UMBF](https://finance.yahoo.com/quote/UMBF) | UMB Financial Corporation | 70 | 8.7B | 8.4 | 18% | 0.48 | 1.6% | 2.27 |  |  |  | 2 bought $231K |  | 0.90 |
+| [ONB](https://finance.yahoo.com/quote/ONB) | Old National Bancorp | 70 | 8.0B | 8.4 | 16% | 0.52 | 2.8% | 2.25 |  |  |  | sold $1.6M | slowing | 1.04 |
+| [BFST](https://finance.yahoo.com/quote/BFST) | Business First Bancshares, … | 70 | 891.4M | 9.4 | 17% | 0.54 | 1.9% | 2.05 |  |  |  | 2 bought $131K | slowing | 1.12 |
+| [FIBK](https://finance.yahoo.com/quote/FIBK) | First Interstate BancSystem… | 70 | 2.9B | 9.1 | 13% | 0.68 | 6.8% | 2.22 |  |  |  | sold $2.1M |  | 1.10 |
+| [WFC](https://finance.yahoo.com/quote/WFC) | Wells Fargo & Company | 67 | 234.9B | 10.2 | 16% | 0.64 | 2.3% | 1.79 |  |  |  | sold $10.1M | slowing | 0.75 |
+| [PIPR](https://finance.yahoo.com/quote/PIPR) | Piper Sandler Companies | 67 | 3.9B | 12.8 | 20% | 0.65 | 2.9% | 1.78 |  |  |  | sold $12.9M | slowing, growth > sales | 0.36 |
+| [VEL](https://finance.yahoo.com/quote/VEL) | Velocity Financial, Inc. | 65 | 593.1M | 5.5 | 43% | 0.13 | 0.0% | 7.82 |  |  |  | sold $129K |  | 1.27 |
+| [TCBX](https://finance.yahoo.com/quote/TCBX) | Third Coast Bancshares, Inc. | 65 | 554.0M | 7.4 | 40% | 0.18 | 0.0% | 5.50 |  |  |  | 2 bought $52K |  | 1.22 |
+| [BHRB](https://finance.yahoo.com/quote/BHRB) | Burke & Herbert Financial S… | 65 | 1.3B | 12.3 | 39% | 0.32 | 2.7% | 3.36 |  |  |  | 5 bought $1.4M |  | 0.91 |
+| [NRIM](https://finance.yahoo.com/quote/NRIM) | Northrim BanCorp, Inc. | 65 | 461.4M | 8.3 | 14% | 0.57 | 3.2% | 2.13 |  |  |  | 5 bought $174K |  | 0.77 |
+| [TMP](https://finance.yahoo.com/quote/TMP) | Tompkins Financial Corporat… | 65 | 1.2B | 6.7 | 11% | 0.62 | 3.0% | 2.05 |  |  |  | 1 bought $200K |  | 0.77 |
 
 ## Fast growers
 
@@ -68,31 +68,31 @@ Earnings growing 20% a year or more. Lynch's favourite, as long as the price has
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical, Inc. | 80 | 10.5B | 18.8 | 39% | 0.48 | 0.0% | 2.09 | 0? | 5% | 10.2 | sold $10.7M |  |
-| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 77 | 9.3B | 7.2 | 21% | 0.34 | 0.0% | 2.94 | 0? | 12% | 4.5 | 2 bought $2.0M | earnings falling |
+| [GMED](https://finance.yahoo.com/quote/GMED) | Globus Medical, Inc. | 80 | 10.6B | 19.1 | 39% | 0.48 | 0.0% | 2.06 | 0? | 5% | 10.3 | sold $10.7M |  |
+| [LULU](https://finance.yahoo.com/quote/LULU) | lululemon athletica inc. | 77 | 9.2B | 7.1 | 21% | 0.34 | 0.0% | 2.96 | 0? | 13% | 4.5 | 2 bought $2.0M | earnings falling |
 | [LRN](https://finance.yahoo.com/quote/LRN) | Stride, Inc. | 75 | 3.5B | 10.5 | 21% | 0.50 | 0.0% | 2.01 | 0.25 | 11% | 5.2 |  | growth > sales |
-| [KBDC](https://finance.yahoo.com/quote/KBDC) | Kayne Anderson BDC, Inc. | 72 | 797.6M | 14.1 | 27% | 0.52 | 15.5% | 3.01 | 0? | 3% |  | 2 bought $12.7M | earnings falling |
-| [IESC](https://finance.yahoo.com/quote/IESC) | IES Holdings, Inc. | 70 | 7.3B | 13.7 | 34% | 0.41 | 0.0% | 2.45 | 0.00 | 6% | 6.8 | sold $255.8M | growth > sales |
-| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Co. | 67 | 7.5B | 12.7 | 23% | 0.56 | 0.0% | 1.77 | 0? | 10% | 5.5 | sold $11.4M | growth > sales |
-| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 67 | 3.5T | 14.7 | 23% | 0.65 | 0.3% | 1.55 | 0.18 | 4% | 8.2 |  |  |
-| [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | 67 | 23.9B | 19.4 | 21% | 0.93 | 0.0% | 1.08 | 0? | 9% | 22.3 | 1 bought $864K |  |
-| [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc. | 65 | 2.4B | 14.2 | 30% | 0.48 | 0.0% | 2.10 | 0? | 17% | 4.3 | sold $11.3M | inventory > sales |
-| [MSIF](https://finance.yahoo.com/quote/MSIF) | MSC Income Fund, Inc. | 64 | 510.7M | 5.6 | 25% | 0.23 | 13.2% | 6.76 | 0.86 | -121% |  | 6 bought $378K |  |
-| [PSIX](https://finance.yahoo.com/quote/PSIX) | Power Solutions Internation… | 62 | 846.0M | 12.1 | 24% | 0.49 | 0.0% | 2.03 | 0.00 | 8% | 5.3 |  | earnings falling, growth > sales |
-| [LAUR](https://finance.yahoo.com/quote/LAUR) | Laureate Education, Inc. | 62 | 4.6B | 11.9 | 21% | 0.57 | 0.0% | 1.77 | 0.16 | 0% | 3.5 | sold $23.4M | growth > sales |
-| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis, Inc. | 62 | 16.7B | 18.9 | 23% | 0.82 | 0.0% | 1.22 | 0? | 5% | 17.1 | 1 bought $1.2M | growth > sales |
-| [WDC](https://finance.yahoo.com/quote/WDC) | Western Digital Corporation | 60 | 136.7B | 13.6 | 37% | 0.37 | 0.1% | 2.72 | 0.00 | 1% | 19.8 | sold $19.0M | growth > sales |
-| [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | 59 | 5.4B | 12.1 | 27% | 0.45 | 7.0% | 2.80 | 0.81 | -46% |  | 1 bought $151K | slowing |
-| [XYL](https://finance.yahoo.com/quote/XYL) | Xylem Inc. | 57 | 21.7B | 20.0 | 28% | 0.72 | 1.8% | 1.48 | 0.23 | -8% | 3.1 | 1 bought $141K |  |
-| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group, Inc. | 57 | 30.1B | 19.5 | 25% | 0.77 | 0.1% | 1.31 | 0? | 3% | 5.6 | sold $14.6M | slowing, growth > sales |
-| [BLBD](https://finance.yahoo.com/quote/BLBD) | Blue Bird Corporation | 55 | 1.2B | 4.0 | 27% | 0.15 | 0.0% | 6.64 | 0.12 | 7% | 4.4 | 1 bought $62K | inventory > sales, growth > sales |
-| [EZPW](https://finance.yahoo.com/quote/EZPW) | EZCORP, Inc. | 55 | 1.4B | 8.7 | 27% | 0.32 | 0.0% | 3.14 | 0.44 | -16% | 2.9 | sold $4.0M | inventory > sales, slowing, growth > sales |
-| [PPIH](https://finance.yahoo.com/quote/PPIH) | Perma-Pipe International Ho… | 52 | 256.3M | 15.0 | 24% | 0.63 | 0.0% | 1.59 | 0.44 | -4% | 2.9 |  | growth > sales |
+| [KBDC](https://finance.yahoo.com/quote/KBDC) | Kayne Anderson BDC, Inc. | 72 | 800.8M | 14.2 | 27% | 0.52 | 15.4% | 2.99 | 0? | 3% |  | 2 bought $12.7M | earnings falling |
+| [IESC](https://finance.yahoo.com/quote/IESC) | IES Holdings, Inc. | 70 | 7.3B | 13.6 | 34% | 0.41 | 0.0% | 2.46 | 0.00 | 6% | 6.7 | sold $255.8M | growth > sales |
+| [ANF](https://finance.yahoo.com/quote/ANF) | Abercrombie & Fitch Co. | 67 | 7.5B | 12.8 | 23% | 0.57 | 0.0% | 1.77 | 0? | 10% | 5.5 | sold $11.4M | growth > sales |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL) | Alphabet Inc. | 67 | 3.6T | 15.1 | 23% | 0.67 | 0.3% | 1.51 | 0.18 | 4% | 8.4 |  |  |
+| [UTHR](https://finance.yahoo.com/quote/UTHR) | United Therapeutics Corpora… | 67 | 23.9B | 19.4 | 21% | 0.92 | 0.0% | 1.08 | 0? | 9% | 22.3 | 1 bought $864K |  |
+| [GCT](https://finance.yahoo.com/quote/GCT) | GigaCloud Technology Inc. | 65 | 2.5B | 14.5 | 30% | 0.49 | 0.0% | 2.05 | 0? | 17% | 4.3 | sold $11.3M | inventory > sales |
+| [MSIF](https://finance.yahoo.com/quote/MSIF) | MSC Income Fund, Inc. | 64 | 525.1M | 5.8 | 25% | 0.23 | 12.9% | 6.52 | 0.86 | -118% |  | 6 bought $378K |  |
+| [PSIX](https://finance.yahoo.com/quote/PSIX) | Power Solutions Internation… | 62 | 819.5M | 11.7 | 24% | 0.48 | 0.0% | 2.10 | 0.00 | 9% | 5.3 |  | earnings falling, growth > sales |
+| [LAUR](https://finance.yahoo.com/quote/LAUR) | Laureate Education, Inc. | 62 | 4.6B | 11.9 | 21% | 0.57 | 0.0% | 1.76 | 0.16 | 0% | 3.5 | sold $23.4M | growth > sales |
+| [EXEL](https://finance.yahoo.com/quote/EXEL) | Exelixis, Inc. | 62 | 16.6B | 18.7 | 23% | 0.82 | 0.0% | 1.22 | 0? | 5% | 17.0 | 1 bought $1.2M | growth > sales |
+| [WDC](https://finance.yahoo.com/quote/WDC) | Western Digital Corporation | 60 | 137.2B | 13.7 | 37% | 0.37 | 0.1% | 2.71 | 0.00 | 1% | 19.8 | sold $19.0M | growth > sales |
+| [MAIN](https://finance.yahoo.com/quote/MAIN) | Main Street Capital Corpora… | 59 | 5.5B | 12.3 | 27% | 0.46 | 6.9% | 2.74 | 0.81 | -45% |  | 1 bought $151K | slowing |
+| [XYL](https://finance.yahoo.com/quote/XYL) | Xylem Inc. | 57 | 22.0B | 20.4 | 28% | 0.73 | 1.8% | 1.45 | 0.23 | -8% | 3.1 | 1 bought $141K |  |
+| [EME](https://finance.yahoo.com/quote/EME) | EMCOR Group, Inc. | 57 | 30.2B | 19.6 | 25% | 0.77 | 0.1% | 1.30 | 0? | 3% | 5.6 | sold $14.6M | slowing, growth > sales |
+| [BLBD](https://finance.yahoo.com/quote/BLBD) | Blue Bird Corporation | 55 | 1.1B | 3.9 | 27% | 0.15 | 0.0% | 6.87 | 0.12 | 7% | 4.3 | 1 bought $62K | inventory > sales, growth > sales |
+| [EZPW](https://finance.yahoo.com/quote/EZPW) | EZCORP, Inc. | 55 | 1.4B | 8.7 | 27% | 0.32 | 0.0% | 3.15 | 0.44 | -16% | 2.9 | sold $4.0M | inventory > sales, slowing, growth > sales |
+| [PPIH](https://finance.yahoo.com/quote/PPIH) | Perma-Pipe International Ho… | 52 | 257.5M | 15.1 | 24% | 0.63 | 0.0% | 1.58 | 0.44 | -4% | 2.9 |  | growth > sales |
+| [CVSA](https://finance.yahoo.com/quote/CVSA) | Covista Inc. | 52 | 3.9B | 15.2 | 20% | 0.74 | 0.0% | 1.35 | 0.35 | -7% | 4.1 | 2 bought $3.9M | growth > sales |
 | [TRNO](https://finance.yahoo.com/quote/TRNO) | Terreno Realty Corporation | 52 | 7.0B | 19.9 | 27% | 0.74 | 2.9% | 1.49 | 0.20 | -11% |  | sold $1.8M | slowing |
-| [CVSA](https://finance.yahoo.com/quote/CVSA) | Covista Inc. | 52 | 4.0B | 15.4 | 20% | 0.75 | 0.0% | 1.33 | 0.35 | -7% | 4.1 | 2 bought $3.9M | growth > sales |
-| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix, Inc. | 52 | 252.7B | 17.1 | 23% | 0.76 | 0.0% | 1.32 | 0.43 | -2% | 8.0 | sold $18.5M | growth > sales |
-| [ADUS](https://finance.yahoo.com/quote/ADUS) | Addus HomeCare Corporation | 52 | 2.2B | 20.1 | 24% | 0.85 | 0.0% | 1.18 | 0.02 |  | 6.9 | sold $2.3M |  |
-| [PODD](https://finance.yahoo.com/quote/PODD) | Insulet Corporation | 51 | 9.6B | 22.3 | 38% | 0.59 | 0.0% | 1.68 | 0.60 | -4% | 5.1 | 4 bought $2.9M | growth > sales |
+| [NFLX](https://finance.yahoo.com/quote/NFLX) | Netflix, Inc. | 52 | 259.0B | 17.5 | 23% | 0.77 | 0.0% | 1.29 | 0.43 | -2% | 8.1 | sold $18.5M | growth > sales |
+| [ADUS](https://finance.yahoo.com/quote/ADUS) | Addus HomeCare Corporation | 52 | 2.2B | 19.6 | 24% | 0.83 | 0.0% | 1.21 | 0.02 |  | 6.8 | sold $2.3M |  |
+| [PODD](https://finance.yahoo.com/quote/PODD) | Insulet Corporation | 51 | 9.9B | 23.0 | 38% | 0.61 | 0.0% | 1.63 | 0.60 | -4% | 5.2 | 4 bought $2.9M | growth > sales |
 
 ## Stalwarts
 
@@ -100,26 +100,26 @@ Big companies (over $10B) growing 10–20%. Buy at a sensible PEG, sell after a 
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications, Inc. | 67 | 25.6B | 8.7 | 13% | 0.64 | 0.0% | 1.56 | 0? | 28% | 8.9 |  | growth > sales |
-| [RMD](https://finance.yahoo.com/quote/RMD) | ResMed Inc. | 59 | 33.9B | 21.3 | 19% | 1.10 | 1.0% | 0.95 | 0.04 | 2% | 12.0 |  | slowing |
-| [TMUS](https://finance.yahoo.com/quote/TMUS) | T-Mobile US, Inc. | 57 | 174.7B | 15.5 | 14% | 1.14 | 2.4% | 1.03 | 0? | 3% | 1.5 | 2 bought $3.0M | inventory > sales, growth > sales, distress (Z) |
-| [THC](https://finance.yahoo.com/quote/THC) | Tenet Healthcare Corporation | 55 | 23.7B | 6.1 | 14% | 0.45 | 0.0% | 2.22 | 2.40 | -44% | 2.1 | sold $71.7M | high debt, slowing, growth > sales |
-| [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | 52 | 74.2B | 15.4 | 17% | 0.89 | 1.8% | 1.24 | 0.35 | -3% | 4.6 | 1 bought $542K |  |
-| [EIX](https://finance.yahoo.com/quote/EIX) | Edison International | 50 | 24.5B | 5.5 | 14% | 0.40 | 5.2% | 3.48 | 2.18 | -158% | 0.8 | sold $708K | high debt, growth > sales, distress (Z) |
-| [MSFT](https://finance.yahoo.com/quote/MSFT) | Microsoft Corporation | 49 | 3.4T | 23.5 | 17% | 1.39 | 0.8% | 0.75 | 0.07 | 1% | 8.3 | 2 bought $3.4M | inventory > sales |
-| [TPR](https://finance.yahoo.com/quote/TPR) | Tapestry, Inc. | 47 | 23.8B | 14.8 | 16% | 0.91 | 1.4% | 1.19 | 5.81 | -5% | 3.8 | sold $33.5M | high debt, growth > sales |
-| [UAL](https://finance.yahoo.com/quote/UAL) | United Airlines Holdings, I… | 45 | 34.7B | 9.7 | 20% | 0.50 | 0.0% | 2.01 | 1.38 | -29% | 1.3 | sold $33.2M | high debt, growth > sales, distress (Z) |
-| [FIVE](https://finance.yahoo.com/quote/FIVE) | Five Below, Inc. | 45 | 10.4B | 15.6 | 11% | 1.41 | 0.0% | 0.71 | 0? | 7% | 4.0 | 1 bought $93K | slowing |
-| [RL](https://finance.yahoo.com/quote/RL) | Ralph Lauren Corporation | 44 | 23.5B | 21.9 | 18% | 1.22 | 0.9% | 0.86 | 0.45 | 2% | 6.3 | sold $106.9M |  |
+| [ZM](https://finance.yahoo.com/quote/ZM) | Zoom Communications, Inc. | 67 | 25.5B | 8.6 | 13% | 0.64 | 0.0% | 1.56 | 0? | 29% | 8.9 |  | growth > sales |
+| [RMD](https://finance.yahoo.com/quote/RMD) | ResMed Inc. | 59 | 33.9B | 21.3 | 19% | 1.11 | 1.0% | 0.95 | 0.04 | 2% | 12.1 |  | slowing |
+| [TMUS](https://finance.yahoo.com/quote/TMUS) | T-Mobile US, Inc. | 57 | 178.5B | 15.8 | 14% | 1.17 | 2.3% | 1.00 | 0? | 3% | 1.5 | 2 bought $3.0M | inventory > sales, growth > sales, distress (Z) |
+| [THC](https://finance.yahoo.com/quote/THC) | Tenet Healthcare Corporation | 55 | 24.2B | 6.3 | 14% | 0.46 | 0.0% | 2.17 | 2.40 | -43% | 2.1 | sold $71.7M | high debt, slowing, growth > sales |
+| [INTU](https://finance.yahoo.com/quote/INTU) | Intuit Inc. | 52 | 73.9B | 15.3 | 17% | 0.89 | 1.8% | 1.24 | 0.35 | -3% | 4.5 | 1 bought $542K |  |
+| [EIX](https://finance.yahoo.com/quote/EIX) | Edison International | 50 | 24.5B | 5.5 | 14% | 0.40 | 5.2% | 3.48 | 2.18 | -159% | 0.8 | sold $708K | high debt, growth > sales, distress (Z) |
+| [TJX](https://finance.yahoo.com/quote/TJX) | The TJX Companies, Inc. | 50 | 149.2B | 24.2 | 16% | 1.49 | 1.2% | 0.72 | 0.17 | 2% |  | 1 bought $8K | slowing |
+| [TPR](https://finance.yahoo.com/quote/TPR) | Tapestry, Inc. | 47 | 24.2B | 15.0 | 16% | 0.93 | 1.3% | 1.17 | 5.81 | -5% | 3.8 | sold $33.5M | high debt, growth > sales |
+| [UAL](https://finance.yahoo.com/quote/UAL) | United Airlines Holdings, I… | 45 | 34.6B | 9.7 | 20% | 0.50 | 0.0% | 2.02 | 1.38 | -29% | 1.3 | sold $33.2M | high debt, growth > sales, distress (Z) |
+| [MSFT](https://finance.yahoo.com/quote/MSFT) | Microsoft Corporation | 45 | 3.4T | 23.9 | 17% | 1.41 | 0.8% | 0.74 | 0.07 | 1% | 8.4 | 2 bought $3.4M | inventory > sales |
+| [RL](https://finance.yahoo.com/quote/RL) | Ralph Lauren Corporation | 44 | 22.8B | 21.3 | 18% | 1.18 | 0.9% | 0.89 | 0.45 | 3% | 6.2 | sold $106.9M |  |
 | [PTC](https://finance.yahoo.com/quote/PTC) | PTC Inc. | 44 | 21.3B | 20.6 | 17% | 1.23 | 0.0% | 0.81 | 0.46 | -6% | 5.4 | sold $9.1M |  |
-| [CMCSA](https://finance.yahoo.com/quote/CMCSA) | Comcast Corporation | 43 | 94.6B | 8.4 | 11% | 0.79 | 5.2% | 1.89 | 0.91 | -81% | 1.4 | sold $2.3M | earnings falling, distress (Z) |
-| [LDOS](https://finance.yahoo.com/quote/LDOS) | Leidos Holdings, Inc. | 42 | 17.0B | 12.0 | 16% | 0.74 | 0.0% | 1.34 | 1.16 | -32% | 3.2 | sold $1.7M | high debt |
-| [CRM](https://finance.yahoo.com/quote/CRM) | Salesforce, Inc. | 41 | 125.5B | 13.1 | 13% | 1.02 | 1.3% | 1.08 | 0.96 | -25% | 2.0 | 3 bought $27.5M |  |
-| [EXPE](https://finance.yahoo.com/quote/EXPE) | Expedia Group, Inc. | 37 | 26.6B | 12.6 | 18% | 0.70 | 0.8% | 1.50 | 2.85 | 3% | 1.4 | sold $8.5M | high debt, growth > sales, distress (Z) |
-| [BURL](https://finance.yahoo.com/quote/BURL) | Burlington Stores, Inc. | 36 | 14.1B | 19.7 | 20% | 0.99 | 0.0% | 1.01 | 0.92 | -11% |  | sold $12.0M | growth > sales |
-| [FICO](https://finance.yahoo.com/quote/FICO) | Fair Isaac Corporation | 34 | 13.5B | 16.2 | 16% | 0.99 | 0.0% | 1.01 |  | -35% | 8.2 | sold $7.7M | negative equity |
-| [COR](https://finance.yahoo.com/quote/COR) | Cencora, Inc. | 34 | 67.0B | 19.2 | 18% | 1.08 | 0.7% | 0.96 | 3.17 | -9% | 4.6 | 2 bought $2.3M | high debt |
-| [PAYC](https://finance.yahoo.com/quote/PAYC) | Paycom Software, Inc. | 34 | 10.9B | 21.5 | 17% | 1.24 | 0.8% | 0.84 | 1.06 | -5% | 2.5 | sold $1.6M | high debt, slowing |
+| [CMCSA](https://finance.yahoo.com/quote/CMCSA) | Comcast Corporation | 43 | 93.2B | 8.2 | 11% | 0.78 | 5.2% | 1.93 | 0.91 | -82% | 1.4 | sold $2.3M | earnings falling, distress (Z) |
+| [LDOS](https://finance.yahoo.com/quote/LDOS) | Leidos Holdings, Inc. | 42 | 17.0B | 12.0 | 16% | 0.75 | 0.0% | 1.34 | 1.16 | -32% | 3.2 | sold $1.7M | high debt |
+| [BURL](https://finance.yahoo.com/quote/BURL) | Burlington Stores, Inc. | 41 | 13.9B | 19.4 | 20% | 0.97 | 0.0% | 1.03 | 0.92 | -11% |  | sold $12.0M | growth > sales |
+| [CRM](https://finance.yahoo.com/quote/CRM) | Salesforce, Inc. | 41 | 123.7B | 12.9 | 13% | 1.00 | 1.3% | 1.10 | 0.96 | -26% | 2.0 | 3 bought $27.5M |  |
+| [EXPE](https://finance.yahoo.com/quote/EXPE) | Expedia Group, Inc. | 37 | 26.8B | 12.7 | 18% | 0.70 | 0.7% | 1.49 | 2.85 | 3% | 1.4 | sold $8.5M | high debt, growth > sales, distress (Z) |
+| [FICO](https://finance.yahoo.com/quote/FICO) | Fair Isaac Corporation | 34 | 13.1B | 15.7 | 16% | 0.96 | 0.0% | 1.04 |  | -36% | 8.2 | sold $7.7M | negative equity |
+| [COR](https://finance.yahoo.com/quote/COR) | Cencora, Inc. | 34 | 66.7B | 19.1 | 18% | 1.08 | 0.7% | 0.96 | 3.17 | -9% | 4.6 | 2 bought $2.3M | high debt |
+| [PAYC](https://finance.yahoo.com/quote/PAYC) | Paycom Software, Inc. | 34 | 10.9B | 21.3 | 17% | 1.24 | 0.8% | 0.84 | 1.06 | -5% | 2.5 | sold $1.6M | high debt, slowing |
 
 ## Slow growers
 
@@ -127,21 +127,21 @@ Growing under 10%: owned for the dividend, so ranked by (growth + yield) / P/E. 
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [WU](https://finance.yahoo.com/quote/WU) | The Western Union Company | 37 | 1.9B | 5.6 | -18% |  | 16.4% | 2.91 | 2.81 | -75% |  | 1 bought $90K | high debt, earnings falling, slowing |
-| [SGU](https://finance.yahoo.com/quote/SGU) | Star Group, L.P. | 44 | 418.0M | 4.8 | 6% | 0.85 | 6.2% | 2.48 |  | -30% |  | 1 bought $1K | inventory > sales |
-| [HTGC](https://finance.yahoo.com/quote/HTGC) | Hercules Capital, Inc. | 44 | 2.9B | 8.2 | 8% | 0.98 | 11.1% | 2.38 | 1.10 | -85% |  | 11 bought $3.0M | high debt |
-| [BCSF](https://finance.yahoo.com/quote/BCSF) | Bain Capital Specialty Fina… | 32 | 641.5M | 10.4 | -2% |  | 22.7% | 2.19 | 1.22 | -199% |  | 1 bought $29K | high debt, earnings falling, slowing |
-| [FLO](https://finance.yahoo.com/quote/FLO) | Flowers Foods, Inc. | 40 | 920.4M | 11.0 | -28% |  | 22.7% | 2.07 | 1.27 | -174% | 1.9 | 2 bought $43K | high debt, slowing |
-| [LPG](https://finance.yahoo.com/quote/LPG) | Dorian LPG Ltd. | 55 | 2.1B | 4.4 | 4% | 1.11 | 5.0% | 2.04 | 0.31 | 7% | 3.5 | 1 bought $410K | slowing |
-| [IIPR](https://finance.yahoo.com/quote/IIPR) | Innovative Industrial Prope… | 50 | 1.2B | 8.7 | -9% |  | 17.7% | 2.03 | 0.38 | -45% |  | 3 bought $277K | slowing |
-| [HRB](https://finance.yahoo.com/quote/HRB) | H&R Block, Inc. | 28 | 5.9B | 8.2 | 10% | 0.84 | 3.6% | 1.63 |  | -19% |  | sold $13.9M | negative equity |
-| [PFLT](https://finance.yahoo.com/quote/PFLT) | PennantPark Floating Rate C… | 42 | 621.1M | 13.2 | -4% |  | 18.7% | 1.42 | 0? | 16% |  | 2 bought $272K |  |
-| [EMBC](https://finance.yahoo.com/quote/EMBC) | Embecta Corp. | 9 | 417.0M | 3.3 | -21% |  | 4.5% | 1.38 |  | -286% | 1.6 | 4 bought $558K | inventory > sales, negative equity, distress (Z) |
-| [BBWI](https://finance.yahoo.com/quote/BBWI) | Bath & Body Works, Inc. | 24 | 3.0B | 4.1 | -7% |  | 5.5% | 1.35 |  | -101% | 2.2 | 6 bought $1.0M | negative equity |
-| [SFD](https://finance.yahoo.com/quote/SFD) | Smithfield Foods, Inc. | 42 | 7.3B | 8.1 | 4% | 1.90 | 5.4% | 1.19 | 0.20 | -3% | 3.2 | sold $4.4M |  |
-| [BKE](https://finance.yahoo.com/quote/BKE) | The Buckle, Inc. | 47 | 2.0B | 9.3 | -6% |  | 11.0% | 1.19 | 0? | 15% | 4.5 | sold $6.6M | slowing |
-| [ETD](https://finance.yahoo.com/quote/ETD) | Ethan Allen Interiors Inc. | 24 | 352.1M | 11.3 | -28% |  | 13.1% | 1.16 | 0? | 26% | 3.8 | 1 bought $25K | inventory > sales, earnings falling, slowing |
-| [INGR](https://finance.yahoo.com/quote/INGR) | Ingredion Incorporated | 33 | 5.3B | 9.4 | 7% | 1.37 | 4.0% | 1.16 | 0.27 | -5% | 3.5 | sold $212K | earnings falling, growth > sales |
+| [WU](https://finance.yahoo.com/quote/WU) | The Western Union Company | 37 | 1.8B | 5.5 | -18% |  | 16.8% | 3.06 | 2.81 | -76% |  | 1 bought $90K | high debt, earnings falling, slowing |
+| [SGU](https://finance.yahoo.com/quote/SGU) | Star Group, L.P. | 44 | 421.3M | 4.8 | 6% | 0.86 | 6.2% | 2.45 |  | -30% |  | 1 bought $1K | inventory > sales |
+| [HTGC](https://finance.yahoo.com/quote/HTGC) | Hercules Capital, Inc. | 44 | 3.0B | 8.4 | 8% | 1.00 | 10.9% | 2.30 | 1.10 | -84% |  | 11 bought $3.0M | high debt |
+| [IIPR](https://finance.yahoo.com/quote/IIPR) | Innovative Industrial Prope… | 50 | 1.2B | 8.4 | -9% |  | 18.3% | 2.16 | 0.38 | -47% |  | 3 bought $277K | slowing |
+| [BCSF](https://finance.yahoo.com/quote/BCSF) | Bain Capital Specialty Fina… | 32 | 650.0M | 10.5 | -2% |  | 22.4% | 2.14 | 1.22 | -196% |  | 1 bought $29K | high debt, earnings falling, slowing |
+| [LPG](https://finance.yahoo.com/quote/LPG) | Dorian LPG Ltd. | 55 | 2.1B | 4.3 | 4% | 1.09 | 5.1% | 2.10 | 0.31 | 7% | 3.5 | 1 bought $410K | slowing |
+| [FLO](https://finance.yahoo.com/quote/FLO) | Flowers Foods, Inc. | 32 | 967.1M | 11.5 | -28% |  | 21.6% | 1.88 | 1.27 | -166% | 1.9 | 2 bought $43K | high debt, slowing |
+| [HRB](https://finance.yahoo.com/quote/HRB) | H&R Block, Inc. | 28 | 6.0B | 8.4 | 10% | 0.85 | 3.5% | 1.59 |  | -18% |  | sold $13.9M | negative equity |
+| [BBWI](https://finance.yahoo.com/quote/BBWI) | Bath & Body Works, Inc. | 34 | 2.8B | 3.8 | -7% |  | 5.9% | 1.57 |  | -109% | 2.2 | 6 bought $1.0M | negative equity |
+| [PFLT](https://finance.yahoo.com/quote/PFLT) | PennantPark Floating Rate C… | 42 | 647.9M | 13.7 | -4% |  | 18.0% | 1.31 | 0? | 15% |  | 2 bought $272K |  |
+| [ETD](https://finance.yahoo.com/quote/ETD) | Ethan Allen Interiors Inc. | 24 | 336.2M | 10.8 | -28% |  | 13.8% | 1.27 | 0? | 27% | 3.7 | 1 bought $25K | inventory > sales, earnings falling, slowing |
+| [BKE](https://finance.yahoo.com/quote/BKE) | The Buckle, Inc. | 47 | 2.0B | 9.0 | -6% |  | 11.3% | 1.25 | 0? | 15% | 4.5 | sold $6.6M | slowing |
+| [EMBC](https://finance.yahoo.com/quote/EMBC) | Embecta Corp. | 9 | 439.8M | 3.5 | -21% |  | 4.3% | 1.24 |  | -272% | 1.6 | 4 bought $558K | inventory > sales, negative equity, distress (Z) |
+| [SFD](https://finance.yahoo.com/quote/SFD) | Smithfield Foods, Inc. | 42 | 7.2B | 8.0 | 4% | 1.86 | 5.5% | 1.22 | 0.20 | -3% | 3.2 | sold $4.4M |  |
+| [INGR](https://finance.yahoo.com/quote/INGR) | Ingredion Incorporated | 33 | 5.3B | 9.3 | 7% | 1.36 | 4.0% | 1.16 | 0.27 | -5% | 3.5 | sold $212K | earnings falling, growth > sales |
 
 ## Asset plays
 
@@ -149,14 +149,14 @@ Net cash worth 30% or more of the market value, and profitable. Lynch: subtract 
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags | Ex-cash P/E |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [PLAB](https://finance.yahoo.com/quote/PLAB) | Photronics, Inc. | 40 | 1.2B | 9.6 | -1% |  | 0.0% |  | 0.00 | 54% | 4.4 | sold $25.0M | slowing | 4.4 |
+| [PLAB](https://finance.yahoo.com/quote/PLAB) | Photronics, Inc. | 40 | 1.2B | 9.5 | -1% |  | 0.0% |  | 0.00 | 55% | 4.4 | sold $25.0M | slowing | 4.3 |
 | [ZD](https://finance.yahoo.com/quote/ZD) | Ziff Davis, Inc. | 35 | 1.7B | 2.7 | -21% |  | 0.0% |  | 0.34 | 41% | 2.2 | sold $2.1M |  | 1.6 |
-| [GNE](https://finance.yahoo.com/quote/GNE) | Genie Energy Ltd. | 35 | 504.5M | 17.3 | -35% |  | 1.6% | 0.09 | 0.02 | 37% | 5.1 | sold $175K | slowing | 10.8 |
-| [UPWK](https://finance.yahoo.com/quote/UPWK) | Upwork Inc. | 30 | 893.0M | 8.6 |  |  | 0.0% |  | 0.00 | 34% | 3.8 | sold $11.7M |  | 5.6 |
+| [GNE](https://finance.yahoo.com/quote/GNE) | Genie Energy Ltd. | 35 | 485.3M | 16.7 | -35% |  | 1.7% | 0.10 | 0.02 | 39% | 5.0 | sold $175K | slowing | 10.2 |
+| [UPWK](https://finance.yahoo.com/quote/UPWK) | Upwork Inc. | 30 | 903.1M | 8.7 |  |  | 0.0% |  | 0.00 | 34% | 3.9 | sold $11.7M |  | 5.7 |
 | [IMMR](https://finance.yahoo.com/quote/IMMR) | Immersion Corporation | 35 | 314.2M | 26.0 | -47% |  | 2.6% | 0.10 | 0.23 | 33% | 2.2 | sold $32K | slowing | 17.4 |
-| [PXED](https://finance.yahoo.com/quote/PXED) | Phoenix Education Partners,… | 25 | 736.5M | 8.3 |  |  | 3.5% | 0.42 | 0.16 | 33% | 4.4 | sold $48.4M |  | 5.6 |
-| [CWCO](https://finance.yahoo.com/quote/CWCO) | Consolidated Water Co. Ltd. | 46 | 399.3M | 30.8 | 22% | 1.40 | 2.0% | 0.78 | 0.00 | 32% | 9.1 | 2 bought $189K | inventory > sales, earnings falling, growth > sales | 20.9 |
-| [WEX](https://finance.yahoo.com/quote/WEX) | WEX Inc. | 29 | 5.8B | 14.3 | 14% | 1.00 | 0.0% | 1.00 | 3.00 | 31% | 0.8 | 2 bought $359K | high debt, growth > sales, distress (Z) | 9.8 |
+| [CWCO](https://finance.yahoo.com/quote/CWCO) | Consolidated Water Co. Ltd. | 46 | 398.6M | 30.8 | 22% | 1.40 | 2.0% | 0.78 | 0.00 | 32% | 9.1 | 2 bought $189K | inventory > sales, earnings falling, growth > sales | 20.8 |
+| [PXED](https://finance.yahoo.com/quote/PXED) | Phoenix Education Partners,… | 25 | 753.0M | 8.5 |  |  | 3.4% | 0.40 | 0.16 | 32% | 4.5 | sold $48.4M |  | 5.8 |
+| [WEX](https://finance.yahoo.com/quote/WEX) | WEX Inc. | 29 | 5.8B | 14.3 | 14% | 1.01 | 0.0% | 0.99 | 3.00 | 31% | 0.8 | 2 bought $359K | high debt, growth > sales, distress (Z) | 9.8 |
 
 ## Turnarounds
 
@@ -164,21 +164,21 @@ Lost money in one of the last two fiscal years, profitable over the last twelve 
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [VISN](https://finance.yahoo.com/quote/VISN) | Vistance Networks, Inc. | 30 | 897.8M | 0.1 |  |  | 0.0% |  | 0.00 | 76% | 2.2 | 1 bought $108K | check data |
+| [VISN](https://finance.yahoo.com/quote/VISN) | Vistance Networks, Inc. | 30 | 928.3M | 0.1 |  |  | 0.0% |  | 0.00 | 74% | 2.3 | 1 bought $108K | check data |
 | [SNDK](https://finance.yahoo.com/quote/SNDK) | Sandisk Corporation | 30 | 13.1B | 0.7 |  |  | 0.0% |  | 0.00 | 39% | 4.8 | sold $10.3M | check data |
-| [LAC](https://finance.yahoo.com/quote/LAC) | Lithium Americas Corp. | 20 | 400.0M | 1.7 |  |  | 0.0% |  | 0? | 240% |  | 2 bought $195K | check data |
-| [ABUS](https://finance.yahoo.com/quote/ABUS) | Arbutus Biopharma Corporati… | 25 | 633.1M | 2.9 |  |  | 0.0% |  | 0.00 | 53% | -3.3 |  | distress (Z) |
-| [CENX](https://finance.yahoo.com/quote/CENX) | Century Aluminum Company | 25 | 2.7B | 3.0 |  |  | 0.0% |  | 0? | 27% | 2.4 | sold $10.7M |  |
+| [LAC](https://finance.yahoo.com/quote/LAC) | Lithium Americas Corp. | 20 | 449.0M | 1.9 |  |  | 0.0% |  | 0? | 214% |  | 2 bought $195K | check data |
+| [ABUS](https://finance.yahoo.com/quote/ABUS) | Arbutus Biopharma Corporati… | 25 | 623.9M | 2.8 |  |  | 0.0% |  | 0.00 | 54% | -3.3 |  | distress (Z) |
+| [CENX](https://finance.yahoo.com/quote/CENX) | Century Aluminum Company | 25 | 2.8B | 3.1 |  |  | 0.0% |  | 0? | 26% | 2.5 | sold $10.7M |  |
 | [EWTX](https://finance.yahoo.com/quote/EWTX) | Edgewise Therapeutics, Inc. | 20 | 4.8B | 4.1 |  |  | 0.0% |  | 0? | 1% |  | 1 bought $199K |  |
-| [CAL](https://finance.yahoo.com/quote/CAL) | Caleres, Inc. | 25 | 318.9M | 5.1 |  |  | 3.0% | 0.58 | 0? | 12% | 1.9 |  |  |
-| [NRIX](https://finance.yahoo.com/quote/NRIX) | Nurix Therapeutics, Inc. | 20 | 1.8B | 6.0 |  |  | 0.0% |  | 0? | 41% | 4.2 | sold $748K |  |
-| [AUPH](https://finance.yahoo.com/quote/AUPH) | Aurinia Pharmaceuticals Inc. | 30 | 2.0B | 6.3 |  |  | 0.0% |  | 0? | 2% | 7.6 | 1 bought $25.1M |  |
-| [HNST](https://finance.yahoo.com/quote/HNST) | The Honest Company, Inc. | 25 | 520.3M | 6.6 |  |  | 0.0% |  | 0? | 20% | 6.1 | sold $1.0M |  |
-| [CRMD](https://finance.yahoo.com/quote/CRMD) | CorMedix Inc. | 17 | 442.2M | 6.9 |  |  | 0.0% |  | 0? | 80% | 1.7 | 1 bought $276K | earnings falling, distress (Z) |
-| [MRP](https://finance.yahoo.com/quote/MRP) | Millrose Properties, Inc. | 32 | 3.7B | 7.4 |  |  | 8.1% | 1.10 | 0? | 2% |  | 7 bought $7.2M |  |
-| [ZVRA](https://finance.yahoo.com/quote/ZVRA) | Zevra Therapeutics, Inc. | 25 | 583.1M | 7.5 |  |  | 0.0% |  | 0.00 | 34% | 3.5 | sold $138K |  |
-| [DNA](https://finance.yahoo.com/quote/DNA) | Ginkgo Bioworks Holdings, I… | 20 | 468.9M | 7.6 |  |  | 0.0% |  | 0? | 18% | -9.5 | sold $2.7M | distress (Z) |
-| [MNTN](https://finance.yahoo.com/quote/MNTN) | MNTN, Inc. | 25 | 457.6M | 7.9 |  |  | 0.0% |  | 0? | 55% | 6.5 | sold $6.0M |  |
+| [CAL](https://finance.yahoo.com/quote/CAL) | Caleres, Inc. | 25 | 309.6M | 5.0 |  |  | 3.1% | 0.62 | 0? | 12% | 1.8 |  |  |
+| [NRIX](https://finance.yahoo.com/quote/NRIX) | Nurix Therapeutics, Inc. | 20 | 1.7B | 5.9 |  |  | 0.0% |  | 0? | 41% | 4.1 | sold $748K |  |
+| [AUPH](https://finance.yahoo.com/quote/AUPH) | Aurinia Pharmaceuticals Inc. | 30 | 1.9B | 6.2 |  |  | 0.0% |  | 0? | 2% | 7.5 | 1 bought $25.1M |  |
+| [HNST](https://finance.yahoo.com/quote/HNST) | The Honest Company, Inc. | 25 | 496.3M | 6.3 |  |  | 0.0% |  | 0? | 21% | 5.8 | sold $1.0M |  |
+| [ZVRA](https://finance.yahoo.com/quote/ZVRA) | Zevra Therapeutics, Inc. | 25 | 577.8M | 7.4 |  |  | 0.0% |  | 0.00 | 34% | 3.4 | sold $138K |  |
+| [CRMD](https://finance.yahoo.com/quote/CRMD) | CorMedix Inc. | 17 | 473.2M | 7.4 |  |  | 0.0% |  | 0? | 75% | 1.7 | 1 bought $276K | earnings falling, distress (Z) |
+| [MRP](https://finance.yahoo.com/quote/MRP) | Millrose Properties, Inc. | 32 | 3.8B | 7.5 |  |  | 7.9% | 1.05 | 0? | 2% |  | 7 bought $7.2M |  |
+| [DNA](https://finance.yahoo.com/quote/DNA) | Ginkgo Bioworks Holdings, I… | 20 | 492.1M | 8.0 |  |  | 0.0% |  | 0? | 17% | -9.4 | sold $2.7M | distress (Z) |
+| [MNTN](https://finance.yahoo.com/quote/MNTN) | MNTN, Inc. | 25 | 462.9M | 8.0 |  |  | 0.0% |  | 0? | 55% | 6.5 | sold $6.0M |  |
 
 ## Insider buying
 
@@ -186,31 +186,31 @@ Profitable companies where two or more officers or directors bought shares on th
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags | Bought | Bought / mkt cap |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [CBC](https://finance.yahoo.com/quote/CBC) | Central Bancompany, Inc. | 15 | 8.0B | 17.9 |  |  | 3.1% | 0.17 |  |  |  | 17 bought $6.1M |  | $6.1M | 0.08% |
-| [MTDR](https://finance.yahoo.com/quote/MTDR) | Matador Resources Company | 4 | 5.4B | 7.5 | -14% |  | 3.0% | 0.41 | 0.71 | -80% | 1.2 | 14 bought $3.5M | distress (Z) | $3.5M | 0.06% |
-| [NCLH](https://finance.yahoo.com/quote/NCLH) | Norwegian Cruise Line Holdi… | 0 | 9.0B | 10.8 |  |  | 0.0% |  | 4.43 | -153% | 0.4 | 13 bought $30.9M | inventory > sales, high debt, distress (Z) | $30.9M | 0.35% |
-| [EFOR](https://finance.yahoo.com/quote/EFOR) | Everforth, Inc. | 11 | 1.6B | 23.0 | -25% |  | 0.0% |  | 0.75 | -79% | 2.2 | 13 bought $1.9M | earnings falling, slowing | $1.9M | 0.12% |
-| [AMRZ](https://finance.yahoo.com/quote/AMRZ) | Amrize Ltd | 15 | 22.7B | 18.1 |  |  | 0.0% |  | 0.33 | -17% | 2.0 | 13 bought $16.2M |  | $16.2M | 0.07% |
-| [AVBC](https://finance.yahoo.com/quote/AVBC) | Avidia Bancorp, Inc. | 15 | 386.5M | 14.3 |  |  | 0.0% |  |  |  |  | 12 bought $2.3M |  | $2.3M | 0.59% |
-| [CMTV](https://finance.yahoo.com/quote/CMTV) | Community Bancorp | 29 | 254.4M | 13.5 | 7% | 1.86 | 1.6% | 0.65 |  |  |  | 11 bought $521K |  | $521K | 0.20% |
-| [HTGC](https://finance.yahoo.com/quote/HTGC) | Hercules Capital, Inc. | 44 | 2.9B | 8.2 | 8% | 0.98 | 11.1% | 2.38 | 1.10 | -85% |  | 11 bought $3.0M | high debt | $3.0M | 0.10% |
-| [NWBI](https://finance.yahoo.com/quote/NWBI) | Northwest Bancshares, Inc. | 25 | 1.9B | 9.3 | -2% |  | 5.9% | 0.64 |  |  |  | 11 bought $552K | slowing | $552K | 0.03% |
-| [ISBA](https://finance.yahoo.com/quote/ISBA) | Isabella Bank Corporation | 25 | 251.9M | 11.8 | -5% |  | 3.2% | 0.27 |  |  |  | 10 bought $127K | slowing | $127K | 0.05% |
-| [MPB](https://finance.yahoo.com/quote/MPB) | Mid Penn Bancorp, Inc. | 25 | 738.0M | 10.3 | 1% | 11.88 | 2.5% | 0.32 |  |  |  | 9 bought $446K | slowing | $446K | 0.06% |
-| [CWBC](https://finance.yahoo.com/quote/CWBC) | Community West Bancshares | 39 | 591.3M | 17.7 | 13% | 1.39 | 1.5% | 0.81 |  |  |  | 9 bought $241K |  | $241K | 0.04% |
-| [FFIN](https://finance.yahoo.com/quote/FFIN) | First Financial Bankshares,… | 25 | 3.6B | 12.4 | 3% | 4.69 | 2.9% | 0.45 |  |  |  | 9 bought $1.2M |  | $1.2M | 0.03% |
-| [YORW](https://finance.yahoo.com/quote/YORW) | The York Water Company | 14 | 504.6M | 19.9 | 1% | 24.61 | 2.5% | 0.17 | 0.65 | -38% | 1.2 | 9 bought $119K | distress (Z) | $119K | 0.02% |
-| [HEI](https://finance.yahoo.com/quote/HEI) | HEICO Corporation | 30 | 48.7B | 53.5 | 24% | 2.19 | 0.1% | 0.46 | 0.48 | -5% | 8.7 | 9 bought $2.4M |  | $2.4M | 0.00% |
-| [TSLX](https://finance.yahoo.com/quote/TSLX) | Sixth Street Specialty Lend… | 2 | 1.6B | 19.7 | -1% |  | 11.0% | 0.56 | 1.21 | -118% |  | 8 bought $11.2M | high debt, earnings falling | $11.2M | 0.72% |
-| [XZO](https://finance.yahoo.com/quote/XZO) | Exzeo Group, Inc. | 20 | 1.2B | 14.2 |  |  | 0.0% |  | 0? | 9% | 9.4 | 8 bought $4.1M |  | $4.1M | 0.33% |
-| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne, Inc. | 70 | 272.9M | 4.7 | 23% | 0.20 | 10.3% | 7.16 |  |  |  | 8 bought $547K |  | $547K | 0.20% |
-| [GCBC](https://finance.yahoo.com/quote/GCBC) | Greene Bancorp, Inc. | 39 | 536.3M | 12.0 | 10% | 1.20 | 0.8% | 0.90 |  |  |  | 8 bought $670K |  | $670K | 0.12% |
-| [AEBI](https://finance.yahoo.com/quote/AEBI) | Aebi Schmidt Holding AG | 9 | 680.3M | 22.1 |  |  | 2.0% | 0.09 | 0.65 | -67% | 1.6 | 8 bought $589K | distress (Z) | $589K | 0.09% |
-| [GEHC](https://finance.yahoo.com/quote/GEHC) | GE HealthCare Technologies … | 19 | 35.2B | 16.4 | 3% | 5.76 | 0.2% | 0.18 | 0.86 | -20% | 1.9 | 8 bought $6.4M |  | $6.4M | 0.02% |
-| [EPAM](https://finance.yahoo.com/quote/EPAM) | EPAM Systems, Inc. | 35 | 7.8B | 18.4 | -3% |  | 0.0% |  | 0.01 | 12% |  | 8 bought $157K | slowing | $157K | 0.00% |
-| [MRP](https://finance.yahoo.com/quote/MRP) | Millrose Properties, Inc. | 32 | 3.7B | 7.4 |  |  | 8.1% | 1.10 | 0? | 2% |  | 7 bought $7.2M |  | $7.2M | 0.19% |
-| [NWFL](https://finance.yahoo.com/quote/NWFL) | Norwood Financial Corp. | 15 | 335.5M | 10.4 | -2% |  | 3.4% | 0.33 |  |  |  | 7 bought $599K | slowing | $599K | 0.18% |
-| [GSHD](https://finance.yahoo.com/quote/GSHD) | Goosehead Insurance, Inc. | 49 | 962.0M | 27.3 | 25% | 1.11 | 15.2% | 1.46 |  |  |  | 7 bought $1.6M | negative equity | $1.6M | 0.17% |
+| [CBC](https://finance.yahoo.com/quote/CBC) | Central Bancompany, Inc. | 15 | 8.1B | 18.0 |  |  | 3.1% | 0.17 |  |  |  | 17 bought $6.1M |  | $6.1M | 0.08% |
+| [MTDR](https://finance.yahoo.com/quote/MTDR) | Matador Resources Company | 4 | 5.4B | 7.5 | -14% |  | 3.0% | 0.40 | 0.71 | -79% | 1.2 | 14 bought $3.5M | distress (Z) | $3.5M | 0.06% |
+| [NCLH](https://finance.yahoo.com/quote/NCLH) | Norwegian Cruise Line Holdi… | 0 | 8.8B | 10.6 |  |  | 0.0% |  | 4.43 | -155% | 0.4 | 13 bought $30.9M | inventory > sales, high debt, distress (Z) | $30.9M | 0.35% |
+| [EFOR](https://finance.yahoo.com/quote/EFOR) | Everforth, Inc. | 11 | 1.5B | 22.7 | -25% |  | 0.0% |  | 0.75 | -81% | 2.1 | 13 bought $1.9M | earnings falling, slowing | $1.9M | 0.12% |
+| [AMRZ](https://finance.yahoo.com/quote/AMRZ) | Amrize Ltd | 15 | 23.1B | 18.4 |  |  | 0.0% |  | 0.33 | -17% | 2.0 | 13 bought $16.2M |  | $16.2M | 0.07% |
+| [AVBC](https://finance.yahoo.com/quote/AVBC) | Avidia Bancorp, Inc. | 15 | 387.3M | 14.3 |  |  | 0.0% |  |  |  |  | 12 bought $2.3M |  | $2.3M | 0.59% |
+| [CMTV](https://finance.yahoo.com/quote/CMTV) | Community Bancorp | 29 | 255.1M | 13.6 | 7% | 1.86 | 1.6% | 0.65 |  |  |  | 11 bought $521K |  | $521K | 0.20% |
+| [HTGC](https://finance.yahoo.com/quote/HTGC) | Hercules Capital, Inc. | 44 | 3.0B | 8.4 | 8% | 1.00 | 10.9% | 2.30 | 1.10 | -84% |  | 11 bought $3.0M | high debt | $3.0M | 0.10% |
+| [NWBI](https://finance.yahoo.com/quote/NWBI) | Northwest Bancshares, Inc. | 25 | 1.9B | 9.2 | -2% |  | 5.9% | 0.64 |  |  |  | 11 bought $552K | slowing | $552K | 0.03% |
+| [ISBA](https://finance.yahoo.com/quote/ISBA) | Isabella Bank Corporation | 25 | 253.2M | 11.9 | -5% |  | 3.2% | 0.27 |  |  |  | 10 bought $127K | slowing | $127K | 0.05% |
+| [MPB](https://finance.yahoo.com/quote/MPB) | Mid Penn Bancorp, Inc. | 25 | 741.0M | 10.4 | 1% | 11.93 | 2.5% | 0.32 |  |  |  | 9 bought $446K | slowing | $446K | 0.06% |
+| [CWBC](https://finance.yahoo.com/quote/CWBC) | Community West Bancshares | 39 | 589.7M | 17.6 | 13% | 1.39 | 1.6% | 0.81 |  |  |  | 9 bought $241K |  | $241K | 0.04% |
+| [FFIN](https://finance.yahoo.com/quote/FFIN) | First Financial Bankshares,… | 25 | 3.6B | 12.4 | 3% | 4.67 | 2.9% | 0.45 |  |  |  | 9 bought $1.2M |  | $1.2M | 0.03% |
+| [YORW](https://finance.yahoo.com/quote/YORW) | The York Water Company | 14 | 494.4M | 19.5 | 1% | 24.11 | 2.6% | 0.17 | 0.65 | -39% | 1.2 | 9 bought $119K | distress (Z) | $119K | 0.02% |
+| [HEI](https://finance.yahoo.com/quote/HEI) | HEICO Corporation | 30 | 49.1B | 54.0 | 24% | 2.21 | 0.1% | 0.45 | 0.48 | -4% | 8.8 | 9 bought $2.4M |  | $2.4M | 0.00% |
+| [TSLX](https://finance.yahoo.com/quote/TSLX) | Sixth Street Specialty Lend… | 2 | 1.6B | 20.0 | -1% |  | 10.8% | 0.54 | 1.21 | -116% |  | 8 bought $11.2M | high debt, earnings falling | $11.2M | 0.71% |
+| [XZO](https://finance.yahoo.com/quote/XZO) | Exzeo Group, Inc. | 20 | 1.3B | 14.4 |  |  | 0.0% |  | 0? | 9% | 9.5 | 8 bought $4.1M |  | $4.1M | 0.33% |
+| [NEWT](https://finance.yahoo.com/quote/NEWT) | NewtekOne, Inc. | 70 | 278.4M | 4.8 | 23% | 0.21 | 10.1% | 6.98 |  |  |  | 8 bought $547K |  | $547K | 0.20% |
+| [GCBC](https://finance.yahoo.com/quote/GCBC) | Greene Bancorp, Inc. | 39 | 534.8M | 12.0 | 10% | 1.19 | 0.8% | 0.90 |  |  |  | 8 bought $670K |  | $670K | 0.13% |
+| [AEBI](https://finance.yahoo.com/quote/AEBI) | Aebi Schmidt Holding AG | 9 | 692.7M | 22.5 |  |  | 1.9% | 0.09 | 0.65 | -66% | 1.6 | 8 bought $589K | distress (Z) | $589K | 0.09% |
+| [GEHC](https://finance.yahoo.com/quote/GEHC) | GE HealthCare Technologies … | 19 | 35.2B | 16.3 | 3% | 5.75 | 0.2% | 0.18 | 0.86 | -20% | 1.9 | 8 bought $6.4M |  | $6.4M | 0.02% |
+| [EPAM](https://finance.yahoo.com/quote/EPAM) | EPAM Systems, Inc. | 35 | 8.0B | 18.7 | -3% |  | 0.0% |  | 0.01 | 12% |  | 8 bought $157K | slowing | $157K | 0.00% |
+| [MRP](https://finance.yahoo.com/quote/MRP) | Millrose Properties, Inc. | 32 | 3.8B | 7.5 |  |  | 7.9% | 1.05 | 0? | 2% |  | 7 bought $7.2M |  | $7.2M | 0.19% |
+| [NWFL](https://finance.yahoo.com/quote/NWFL) | Norwood Financial Corp. | 15 | 331.3M | 10.3 | -2% |  | 3.5% | 0.34 |  |  |  | 7 bought $599K | slowing | $599K | 0.18% |
+| [GSHD](https://finance.yahoo.com/quote/GSHD) | Goosehead Insurance, Inc. | 49 | 955.6M | 27.1 | 25% | 1.10 | 15.3% | 1.47 |  |  |  | 7 bought $1.6M | negative equity | $1.6M | 0.17% |
 
 ## Cyclicals
 
@@ -218,21 +218,21 @@ Autos, steel, chemicals, energy, airlines, homebuilders, chips and similar. A lo
 
 | Ticker | Company | Score | Mkt cap | P/E | Growth | PEG | Yield | (G+Y)/PE | Debt/Eq | Net cash | Z | Insiders | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [HPK](https://finance.yahoo.com/quote/HPK) | HighPeak Energy, Inc. | 54 | 876.9M | 0.0 | 15% | 0.00 | 2.4% | 363.19 | 0.70 | -105% | 0.9 |  | check data, growth > sales, distress (Z) |
-| [MU](https://finance.yahoo.com/quote/MU) | Micron Technology, Inc. | 51 | 911.7B | 10.7 | 71% | 0.21 | 0.1% | 4.67 | 0.03 | 4% | 13.2 | 1 bought $7.8M | growth >50% |
-| [DJCO](https://finance.yahoo.com/quote/DJCO) | Daily Journal Corporation | 65 | 664.2M | 5.9 | 28% | 0.22 | 0.0% | 4.65 | 0? | 66% | 5.3 |  | growth > sales |
-| [KMT](https://finance.yahoo.com/quote/KMT) | Kennametal Inc. | 44 | 1.9B | 3.2 | 14% | 0.23 | 3.2% | 5.41 | 0.60 | -43% | 2.8 | 2 bought $355K | inventory > sales, growth > sales |
-| [FSLR](https://finance.yahoo.com/quote/FSLR) | First Solar, Inc. | 65 | 16.1B | 8.6 | 31% | 0.28 | 0.0% | 3.57 | 0.00 | 10% | 4.9 | sold $13.1M |  |
-| [NVDA](https://finance.yahoo.com/quote/NVDA) | NVIDIA Corporation | 41 | 3.4T | 15.0 | 94% | 0.30 | 0.0% | 3.34 | 0.12 | -0% | 22.5 | sold $1.5B | growth >50%, inventory > sales |
-| [KNTK](https://finance.yahoo.com/quote/KNTK) | Kinetik Holdings Inc. | 42 | 4.7B | 8.3 | 23% | 0.36 | 4.2% | 3.31 |  | -79% | 0.6 | 1 bought $472K | negative equity, distress (Z) |
+| [HPK](https://finance.yahoo.com/quote/HPK) | HighPeak Energy, Inc. | 54 | 913.6M | 0.0 | 15% | 0.00 | 2.3% | 346.63 | 0.70 | -101% | 0.9 |  | check data, growth > sales, distress (Z) |
+| [DJCO](https://finance.yahoo.com/quote/DJCO) | Daily Journal Corporation | 65 | 655.1M | 5.8 | 28% | 0.21 | 0.0% | 4.71 | 0? | 67% | 5.3 |  | growth > sales |
+| [MU](https://finance.yahoo.com/quote/MU) | Micron Technology, Inc. | 51 | 904.5B | 10.6 | 71% | 0.21 | 0.1% | 4.70 | 0.03 | 4% | 13.1 | 1 bought $7.8M | growth >50% |
+| [KMT](https://finance.yahoo.com/quote/KMT) | Kennametal Inc. | 44 | 1.9B | 3.2 | 14% | 0.22 | 3.2% | 5.46 | 0.60 | -43% | 2.8 | 2 bought $355K | inventory > sales, growth > sales |
+| [FSLR](https://finance.yahoo.com/quote/FSLR) | First Solar, Inc. | 65 | 16.5B | 8.8 | 31% | 0.29 | 0.0% | 3.49 | 0.00 | 10% | 5.0 | sold $13.1M |  |
+| [NVDA](https://finance.yahoo.com/quote/NVDA) | NVIDIA Corporation | 41 | 3.4T | 15.0 | 94% | 0.30 | 0.0% | 3.33 | 0.12 | -0% | 22.5 | sold $1.5B | growth >50%, inventory > sales |
+| [KNTK](https://finance.yahoo.com/quote/KNTK) | Kinetik Holdings Inc. | 42 | 4.7B | 8.3 | 23% | 0.36 | 4.1% | 3.30 |  | -79% | 0.6 | 1 bought $472K | negative equity, distress (Z) |
 | [DECK](https://finance.yahoo.com/quote/DECK) | Deckers Outdoor Corporation | 85 | 10.1B | 9.5 | 22% | 0.44 | 0.0% | 2.28 | 0? | 12% | 7.5 | sold $1.0M |  |
-| [AROC](https://finance.yahoo.com/quote/AROC) | Archrock, Inc. | 45 | 4.8B | 14.1 | 31% | 0.46 | 2.9% | 2.39 | 1.47 | -48% |  | sold $13.3M | high debt, growth > sales |
-| [OII](https://finance.yahoo.com/quote/OII) | Oceaneering International, … | 65 | 3.2B | 9.8 | 20% | 0.48 | 0.0% | 2.10 | 0.40 | 8% | 4.1 | sold $9.9M | growth > sales |
+| [AROC](https://finance.yahoo.com/quote/AROC) | Archrock, Inc. | 45 | 4.9B | 14.3 | 31% | 0.47 | 2.9% | 2.35 | 1.47 | -48% |  | sold $13.3M | high debt, growth > sales |
+| [OII](https://finance.yahoo.com/quote/OII) | Oceaneering International, … | 65 | 3.3B | 10.0 | 20% | 0.49 | 0.0% | 2.04 | 0.40 | 8% | 4.1 | sold $9.9M | growth > sales |
 | [TRN](https://finance.yahoo.com/quote/TRN) | Trinity Industries, Inc. | 55 | 2.1B | 6.6 | 13% | 0.51 | 4.6% | 2.68 | 0? | 7% |  |  | inventory > sales, growth > sales |
-| [AMRC](https://finance.yahoo.com/quote/AMRC) | Ameresco, Inc. | 39 | 1.2B | 11.6 | 22% | 0.52 | 0.0% | 1.92 | 1.47 | -147% |  | 4 bought $1.9M | high debt, earnings falling |
-| [NGS](https://finance.yahoo.com/quote/NGS) | Natural Gas Services Group,… | 42 | 406.4M | 20.0 | 37% | 0.55 | 0.6% | 1.86 | 0? | 0% | 1.4 | 1 bought $100K | inventory > sales, growth > sales, distress (Z) |
-| [HESM](https://finance.yahoo.com/quote/HESM) | Hess Midstream LP | 52 | 3.8B | 10.1 | 18% | 0.55 | 0.0% | 1.81 |  | -81% |  |  | slowing, growth > sales |
-| [NXT](https://finance.yahoo.com/quote/NXT) | Nextpower Inc. | 57 | 11.5B | 18.7 | 33% | 0.56 | 0.0% | 1.77 | 0? | 9% | 4.7 | sold $3.0M | growth > sales |
+| [AMRC](https://finance.yahoo.com/quote/AMRC) | Ameresco, Inc. | 39 | 1.2B | 11.9 | 22% | 0.54 | 0.0% | 1.87 | 1.47 | -143% |  | 4 bought $1.9M | high debt, earnings falling |
+| [NGS](https://finance.yahoo.com/quote/NGS) | Natural Gas Services Group,… | 42 | 410.3M | 20.2 | 37% | 0.55 | 0.6% | 1.85 | 0? | 0% | 1.4 | 1 bought $100K | inventory > sales, growth > sales, distress (Z) |
+| [HESM](https://finance.yahoo.com/quote/HESM) | Hess Midstream LP | 52 | 3.9B | 10.3 | 18% | 0.56 | 0.0% | 1.79 |  | -80% |  |  | slowing, growth > sales |
+| [NXT](https://finance.yahoo.com/quote/NXT) | Nextpower Inc. | 57 | 11.5B | 18.8 | 33% | 0.57 | 0.0% | 1.76 | 0? | 9% | 4.7 | sold $3.0M | growth > sales |
 
 ## How it works
 
