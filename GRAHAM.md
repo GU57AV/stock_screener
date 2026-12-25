@@ -1,6 +1,6 @@
 # Benjamin Graham: the enterprising investor
 
-Updated 2026-12-24 02:47 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,648 US-listed companies over $250M screened. 10-year Treasury 5.03% (from 12/23/2026). 7 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Graham's own screen for sound companies at a bargain price: strong balance sheet, steady and growing earnings, a dividend, and a price close to the value of the tangible assets.
+Updated 2026-12-25 02:43 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,654 US-listed companies over $250M screened. 10-year Treasury 5.04% (from 12/24/2026). 7 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Graham's own screen for sound companies at a bargain price: strong balance sheet, steady and growing earnings, a dividend, and a price close to the value of the tangible assets.
 
 Jump to: [Picks](#picks) · [Close](#close) · [Net-nets](#net-nets-for-reference) · [How it works](#how-it-works)
 
@@ -10,13 +10,13 @@ Industrial companies over $250M with current assets at least 1.5× current liabi
 
 | Ticker | Company | Mkt cap | Price / net tangible assets | Current ratio | Debt / net current assets | P/E | Yield | Growth 5y | Z | Sector | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [SHOE](https://finance.yahoo.com/quote/SHOE) | Shoe Station Group Inc. | 330.0M | 0.54 | 4.2 | 0% |  | 5.1% | 27% | 3.1 | Consumer Discretionary | earnings falling, slowing |
-| [SEB](https://finance.yahoo.com/quote/SEB) | Seaboard Corporation | 3.4B | 0.63 | 2.4 | 40% | 6.1 | 0.3% | 12% | 3.1 | Consumer Discretionary | inventory > sales, slowing |
-| [SD](https://finance.yahoo.com/quote/SD) | SandRidge Energy, Inc. | 414.5M | 0.73 | 1.5 | 0% | 4.2 | 3.8% |  | 1.5 | Energy | distress (Z) |
-| [CTVA](https://finance.yahoo.com/quote/CTVA) | Corteva, Inc. | 5.1B | 0.82 | 1.6 | 54% | 6.7 | 9.3% | 10% |  | Consumer Staples | earnings falling, slowing |
-| [RNGR](https://finance.yahoo.com/quote/RNGR) | Ranger Energy Services, Inc. | 263.2M | 0.88 | 2.0 | 0% | 16.9 | 2.1% |  | 2.8 | Energy |  |
-| [HOG](https://finance.yahoo.com/quote/HOG) | Harley-Davidson, Inc. | 3.0B | 1.00 | 2.0 | 59% |  | 2.9% | 204% | 2.3 | Industrials | earnings falling, slowing |
-| [MOV](https://finance.yahoo.com/quote/MOV) | Movado Group, Inc. | 592.9M | 1.18 | 4.0 | 0% | 13.3 | 5.2% |  | 3.9 | Industrials |  |
+| [SHOE](https://finance.yahoo.com/quote/SHOE) | Shoe Station Group Inc. | 322.3M | 0.53 | 4.2 | 0% |  | 5.2% | 27% | 3.1 | Consumer Discretionary | earnings falling, slowing |
+| [SEB](https://finance.yahoo.com/quote/SEB) | Seaboard Corporation | 3.5B | 0.65 | 2.4 | 40% | 6.3 | 0.3% | 12% | 3.1 | Consumer Discretionary | inventory > sales, slowing |
+| [SD](https://finance.yahoo.com/quote/SD) | SandRidge Energy, Inc. | 416.7M | 0.73 | 1.5 | 0% | 4.3 | 3.8% |  | 1.5 | Energy | distress (Z) |
+| [CTVA](https://finance.yahoo.com/quote/CTVA) | Corteva, Inc. | 5.2B | 0.83 | 1.6 | 54% | 6.8 | 9.2% | 10% |  | Consumer Staples | earnings falling, slowing |
+| [RNGR](https://finance.yahoo.com/quote/RNGR) | Ranger Energy Services, Inc. | 269.8M | 0.90 | 2.0 | 0% | 17.3 | 2.0% |  | 2.9 | Energy |  |
+| [HOG](https://finance.yahoo.com/quote/HOG) | Harley-Davidson, Inc. | 3.0B | 0.99 | 2.0 | 59% |  | 2.9% | 204% | 2.3 | Industrials | earnings falling, slowing |
+| [MOV](https://finance.yahoo.com/quote/MOV) | Movado Group, Inc. | 581.7M | 1.16 | 4.0 | 0% | 13.0 | 5.3% |  | 3.9 | Industrials |  |
 
 ## Close
 
@@ -24,10 +24,10 @@ Pass every test except price, at 120–150% of net tangible assets.
 
 | Ticker | Company | Mkt cap | Price / net tangible assets | Current ratio | Debt / net current assets | P/E | Yield | Growth 5y | Z | Sector | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [CALM](https://finance.yahoo.com/quote/CALM) | Cal-Maine Foods, Inc. | 3.0B | 1.26 | 7.7 | 0% | 51.0 | 7.7% | 174% | 7.3 | Consumer Staples | inventory > sales, earnings falling, slowing |
-| [RES](https://finance.yahoo.com/quote/RES) | RPC, Inc. | 1.2B | 1.29 | 3.5 | 4% |  | 2.9% |  | 5.0 | Energy | earnings falling |
+| [CALM](https://finance.yahoo.com/quote/CALM) | Cal-Maine Foods, Inc. | 3.0B | 1.25 | 7.7 | 0% | 50.6 | 7.8% | 174% | 7.2 | Consumer Staples | inventory > sales, earnings falling, slowing |
 | [KMT](https://finance.yahoo.com/quote/KMT) | Kennametal Inc. | 2.0B | 1.31 | 3.4 | 61% | 3.3 | 3.1% | 45% | 2.8 | Industrials | inventory > sales, growth > sales |
-| [AVT](https://finance.yahoo.com/quote/AVT) | Avnet, Inc. | 6.3B | 1.41 | 1.7 | 48% | 11.2 | 1.8% |  | 2.6 | Consumer Discretionary | inventory > sales |
+| [RES](https://finance.yahoo.com/quote/RES) | RPC, Inc. | 1.2B | 1.32 | 3.5 | 4% |  | 2.9% |  | 5.0 | Energy | earnings falling |
+| [AVT](https://finance.yahoo.com/quote/AVT) | Avnet, Inc. | 6.2B | 1.40 | 1.7 | 48% | 11.1 | 1.8% |  | 2.6 | Consumer Discretionary | inventory > sales |
 
 ## Net-nets, for reference
 
@@ -35,7 +35,7 @@ Graham's deepest bargains: companies priced at two thirds or less of current ass
 
 | Ticker | Company | Mkt cap | NCAV | Price/NCAV | Profit (12m) | Z | Sector | Flags |
 |---|---|---|---|---|---|---|---|---|
-| [BCYC](https://finance.yahoo.com/quote/BCYC) | Bicycle Therapeutics plc | 210.0M | 475.7M | 0.44 | -141.8M | -0.8 | Health Care | distress (Z) |
+| [BCYC](https://finance.yahoo.com/quote/BCYC) | Bicycle Therapeutics plc | 212.8M | 475.7M | 0.45 | -141.8M | -0.7 | Health Care | distress (Z) |
 
 ## How it works
 
