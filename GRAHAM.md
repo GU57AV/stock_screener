@@ -1,6 +1,6 @@
 # Benjamin Graham: the enterprising investor
 
-Updated 2026-12-25 02:43 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,654 US-listed companies over $250M screened. 10-year Treasury 5.04% (from 12/24/2026). 7 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Graham's own screen for sound companies at a bargain price: strong balance sheet, steady and growing earnings, a dividend, and a price close to the value of the tangible assets.
+Updated 2026-12-26 02:28 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,654 US-listed companies over $250M screened. 10-year Treasury 5.04% (from 12/24/2026). 7 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Graham's own screen for sound companies at a bargain price: strong balance sheet, steady and growing earnings, a dividend, and a price close to the value of the tangible assets.
 
 Jump to: [Picks](#picks) · [Close](#close) · [Net-nets](#net-nets-for-reference) · [How it works](#how-it-works)
 

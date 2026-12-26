@@ -1,6 +1,6 @@
 # Stock screens
 
-Updated 2026-12-25 02:43 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,654 US-listed companies over $250M screened. 10-year Treasury 5.04% (from 12/24/2026).
+Updated 2026-12-26 02:28 UTC from SEC EDGAR filings and Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts and sectors from SEC industry codes, so a few figures are off, mostly companies with several share classes, and ADRs are left out). 2,654 US-listed companies over $250M screened. 10-year Treasury 5.04% (from 12/24/2026).
 
 - [**Peter Lynch**](LYNCH.md): 70 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 131 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.
