@@ -160,14 +160,6 @@
    "name": "Pilgrim Bank",
    "state": "TX"
   },
-  "16906": {
-   "alerts": [
-    "losing 2.0% of assets a year",
-    "tangible capital 10.5% to 7.9%"
-   ],
-   "name": "FDIC #16906",
-   "state": ""
-  },
   "16970": {
    "alerts": [
     "bad loans 2.2% to 3.3% of assets"
@@ -203,14 +195,6 @@
    ],
    "name": "Bank of Louisiana",
    "state": "LA"
-  },
-  "18618": {
-   "alerts": [
-    "losing 3.5% of assets a year",
-    "deposits down 53% in a quarter"
-   ],
-   "name": "FDIC #18618",
-   "state": ""
   },
   "18734": {
    "alerts": [
@@ -317,17 +301,6 @@
    "name": "Columbia Savings and Loan Association",
    "state": "WI"
   },
-  "29566": {
-   "alerts": [
-    "bad loans 0.3% to 36.5% of assets",
-    "Texas ratio 2% to 550%",
-    "write-offs 0.0% to 14.3% of loans (annualised)",
-    "losing 5.3% of assets a year",
-    "tangible capital 10.0% to 6.5%"
-   ],
-   "name": "FDIC #29566",
-   "state": ""
-  },
   "29627": {
    "alerts": [
     "bad loans 0.0% to 4.4% of assets",
@@ -336,13 +309,6 @@
    ],
    "name": "Second Federal Savings and Loan Association of Philadelphia",
    "state": "PA"
-  },
-  "29744": {
-   "alerts": [
-    "losing 4.4% of assets a year"
-   ],
-   "name": "FDIC #29744",
-   "state": ""
   },
   "29980": {
    "alerts": [
@@ -425,14 +391,6 @@
    ],
    "name": "BCB Community Bank",
    "state": "NJ"
-  },
-  "4048": {
-   "alerts": [
-    "write-offs 0.3% to 2.9% of loans (annualised)",
-    "losing 1.8% of assets a year"
-   ],
-   "name": "FDIC #4048",
-   "state": ""
   },
   "4061": {
    "alerts": [
