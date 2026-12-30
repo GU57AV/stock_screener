@@ -205,7 +205,7 @@ def netnet_problem(r):
 
 
 def add_headquarters(allres):
-    """Nasdaq's country field is often the listing's, not the company's (iHuman shows as US; it's in Beijing). For
+    """The country in the market data can be blank for foreign companies (iHuman is in Beijing). For
     net-net candidates only, read the business address from the company's SEC filings."""
     for r in allres:
         if r["price_to_ncav"] is None or r["price_to_ncav"] > 1.2 or r["mcap"] < NETNET_MIN_MCAP or r["financial"]:
@@ -213,7 +213,7 @@ def add_headquarters(allres):
         try:
             doc = get_json(SUBMISSIONS_URL.format(cik=r["cik"]), max_age_hours=24 * 30, sec=True)
             r["hq_country"] = (doc.get("addresses", {}).get("business") or {}).get("country") or ""
-        except Exception:  # noqa: BLE001 - fall back to Nasdaq's country
+        except Exception:  # noqa: BLE001 - fall back to the market data's country
             pass
 
 

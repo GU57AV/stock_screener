@@ -9,7 +9,8 @@ python -m screener.selfcheck                # backtest + live record + data cove
 ```
 
 Data: SEC EDGAR XBRL frames (fundamentals), SEC's quarterly Insider Transactions Data Sets (Form 4 purchases and
-sales by officers and directors), the Nasdaq stock screener (prices, market values, sectors), the
+sales by officers and directors), share counts and industry codes from the same
+filings (market values, sectors), Yahoo Finance (prices), the
 US Treasury's daily yield curve (10-year yield, for the Buffett-Munger price test) and, for the self-check only,
 monthly price history from Yahoo Finance's chart API. Downloads are cached in `.cache/` (`LYNCH_CACHE` to move it).
 SEC wants a User-Agent naming the caller: set `SEC_USER_AGENT`, e.g. `stock_screener you@example.com` (on GitHub, a
@@ -27,12 +28,12 @@ Each page explains its method and columns at the bottom.
 | File | Does |
 |---|---|
 | `screener/fetch.py` | HTTP with an on-disk cache, SEC rate limit, retries |
-| `screener/data.py` | which SEC frames to fetch (and, for the backtest, which were filed by a past date), Nasdaq prices, CIK ↔ ticker, Treasury yield |
+| `screener/data.py` | which SEC frames to fetch (and, for the backtest, which were filed by a past date), CIK ↔ ticker, Treasury yield |
 | `screener/screen.py` | Lynch metrics, categories, score and pick rule |
 | `screener/buffett.py` | Buffett-Munger metrics, score and pick rule |
 | `screener/quant.py` | Magic Formula, Piotroski F-score, net-net figures, Altman Z |
 | `screener/banks.py`, `screener/bank_page.py` | the bank screen (price to tangible book) and BANKS.md |
-| `screener/backup.py` | backup prices and sectors when Nasdaq's screener doesn't answer: Yahoo prices, SEC share counts and SEC industry codes |
+| `screener/market.py` | prices (Yahoo), market values (share counts from filings, every share class and ADR ratio) and sectors (SEC industry codes) |
 | `screener/insiders.py` | insider open-market buying and selling from SEC's Form 4 data sets |
 | `screener/report.py` | LYNCH.md and the CSV |
 | `screener/pages.py` | BUFFETT.md and the overview (README.md) |

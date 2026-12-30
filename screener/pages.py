@@ -1,7 +1,7 @@
 """The Buffett-Munger page (BUFFETT.md) and the overview with companies that do well on both screens (README.md)."""
 import datetime as dt
 
-from . import data, banks, buffett, graham, insiders, quant, screen
+from . import banks, buffett, graham, insiders, quant, screen
 from .report import _link, _money, _name, _num, fmt_pct
 from .screen import MIN_MCAP
 
@@ -79,7 +79,7 @@ def both_rank(r):
 def _updated(results, treasury, as_of):
     t, t_date = treasury
     when = f"from {t_date}" if t_date != "fallback" else "fallback value, Treasury site didn't answer"
-    return (f"Updated {as_of:%Y-%m-%d %H:%M} UTC from SEC EDGAR filings and {data.PRICE_SOURCE}. "
+    return (f"Updated {as_of:%Y-%m-%d %H:%M} UTC from SEC EDGAR filings and Yahoo Finance prices. "
             f"{len(results):,} US-listed companies over ${MIN_MCAP / 1e6:.0f}M screened. "
             f"10-year Treasury {t * 100:.2f}% ({when}).")
 
@@ -283,7 +283,7 @@ that have bought back a lot of stock (whose low retained earnings push it down).
 
 BM_HOW = """## How it works
 
-Same data as the [Lynch screen](LYNCH.md): SEC XBRL frames, Nasdaq prices, and the 10-year Treasury yield from
+Same data as the [Lynch screen](LYNCH.md): SEC XBRL frames, Yahoo prices, and the 10-year Treasury yield from
 the US Treasury's daily yield curve. All figures are company-wide dollars.
 
 | Column | Meaning |

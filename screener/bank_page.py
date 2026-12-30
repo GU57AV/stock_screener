@@ -138,7 +138,7 @@ def record_alerts(stress, out_dir, log=print):
 
 BANKS_HOW = """## How it works
 
-Banks are companies Nasdaq lists under Major Banks, Savings Institutions, Banks or Commercial Banks.
+Banks are companies whose SEC industry code is a commercial bank or savings institution.
 
 | Column | Meaning |
 |---|---|

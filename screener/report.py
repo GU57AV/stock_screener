@@ -2,7 +2,7 @@
 import csv
 import datetime as dt
 
-from . import data, buffett, insiders
+from . import buffett, insiders
 from .screen import MIN_MCAP, fmt_pct, is_pick
 
 CSV_FIELDS = ["ticker", "name", "category", "score", "pick", "mcap", "price", "pe", "peg", "div_adj", "growth",
@@ -80,7 +80,7 @@ def page(results, as_of=None):
     parts = [
         "# Peter Lynch-style stock screen",
         "",
-        f"Updated {as_of:%Y-%m-%d %H:%M} UTC from SEC EDGAR filings and {data.PRICE_SOURCE}. "
+        f"Updated {as_of:%Y-%m-%d %H:%M} UTC from SEC EDGAR filings and Yahoo Finance prices. "
         f"{len(results):,} US-listed companies over ${MIN_MCAP / 1e6:.0f}M screened, {len(picks)} pass the core screen. "
         "Back to the [overview](README.md). "
         "**A starting list for research, not advice:** Lynch's point was to know the story behind every stock you own.",
@@ -134,8 +134,8 @@ def page(results, as_of=None):
 
 HOW = """## How it works
 
-Each run pulls about 150 SEC XBRL "frames" (one reported figure for every US-GAAP filer per period) and the Nasdaq
-screener's prices and market values. Figures are company-wide dollars, never per share, so splits can't distort them.
+Each run pulls about 150 SEC XBRL "frames" (one reported figure for every US-GAAP filer per period). Market values are
+Yahoo Finance prices times the share counts in each company's latest report, all share classes included. Figures are company-wide dollars, never per share, so splits can't distort them.
 
 | Column | Meaning |
 |---|---|

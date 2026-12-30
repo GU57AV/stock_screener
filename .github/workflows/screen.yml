@@ -1,6 +1,6 @@
 # Rerun the screens after each US trading day and commit the pages if they changed.
 #
-# Nasdaq's screener has closing prices by about 5 pm Eastern. 22:17 UTC is 5:17 pm EST / 6:17 pm EDT; it's set off
+# US markets close at 4 pm Eastern. 22:17 UTC is 5:17 pm EST / 6:17 pm EDT; it's set off
 # the top of the hour because GitHub delays or drops scheduled runs at :00 when it is busy.
 #
 # SEC asks for a User-Agent that identifies the caller. It's the repository secret SEC_USER_AGENT (a secret, not a

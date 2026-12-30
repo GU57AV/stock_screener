@@ -1,4 +1,4 @@
-"""Load fundamentals from SEC XBRL "frames" and prices from the Nasdaq stock screener.
+"""Load fundamentals from SEC XBRL "frames". Prices and market values are in market.py.
 
 A frame is one reported value per company for one calendar period (CY2025 = a fiscal year that mostly falls in 2025,
 CY2026Q3 = a quarter, CY2026Q3I = a balance-sheet date). About 60 frame requests cover every US-GAAP filer, so there is
@@ -7,14 +7,12 @@ no per-company crawling. Foreign companies that file under IFRS don't appear and
 Everything is in dollars (net income, market cap, dividends paid), never per share, so stock splits can't distort it.
 """
 import datetime as dt
-import os
 import re
 
 from .fetch import NotFound, get_json
 
 FRAME_URL = "https://data.sec.gov/api/xbrl/frames/us-gaap/{tag}/{unit}/{period}.json"
 TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
-NASDAQ_URL = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true"
 
 # First tag that has a value wins, per company and period.
 NET_INCOME = ["NetIncomeLoss", "NetIncomeLossAvailableToCommonStockholdersBasic", "ProfitLoss"]
@@ -206,54 +204,10 @@ def treasury_10y(log=print, as_of=None):
     return TREASURY_FALLBACK, "fallback"
 
 
-PRICE_SOURCE = "Nasdaq closing prices"
-
-
 def load_market(log=print):
-    """Nasdaq's screener, or the backup (Yahoo prices, SEC share counts and industry codes) if Nasdaq doesn't answer."""
-    global PRICE_SOURCE
-    try:
-        return _load_nasdaq(log)
-    except Exception as e:  # noqa: BLE001 - any failure means use the backup
-        log(f"Nasdaq screener unavailable ({type(e).__name__}: {e}); using the backup")
-    from . import backup
-    PRICE_SOURCE = ("Yahoo Finance prices (backup: Nasdaq's data didn't answer today; market values from SEC share counts "
-                    "and sectors from SEC industry codes, so a few figures are off, mostly companies with several share "
-                    "classes, and ADRs are left out)")
-    return backup.load_market(log)
-
-
-def _load_nasdaq(log=print):
-    """One row per company: {cik: {ticker, name, price, mcap, sector, industry, volume}}."""
-    tick = get_json(TICKERS_URL, max_age_hours=20, sec=True)
-    cik_of, sec_names = {}, {}
-    for cik, name, ticker, exchange in tick["data"]:
-        sec_names.setdefault(cik, name or "")
-        if exchange in ("NYSE", "Nasdaq", "CBOE") and ticker:
-            cik_of[ticker.upper().replace(".", "-").replace("/", "-")] = cik
-
-    doc = get_json(NASDAQ_URL, max_age_hours=1, retries=int(os.environ.get("NASDAQ_RETRIES", "2")))
-    rows = doc["data"]["rows"]
-    log(f"Nasdaq screener: {len(rows)} listings; SEC tickers: {len(cik_of)}")
-    best = {}
-    for r in rows:
-        sym = r["symbol"].strip().upper().replace("/", "-").replace(".", "-")
-        cik = cik_of.get(sym)
-        try:
-            mcap = float(r["marketCap"] or 0)
-            price = float(r["lastsale"].replace("$", "").replace(",", ""))
-            vol = int(r["volume"] or 0)
-        except (ValueError, AttributeError):
-            continue
-        if not cik or mcap <= 0 or not is_common(r["name"]):
-            continue
-        row = {"ticker": r["symbol"].strip(), "name": _clean_name(r["name"]), "price": price, "mcap": mcap,
-               "sector": r.get("sector") or "", "industry": r.get("industry") or "", "volume": vol, "cik": cik,
-               "country": r.get("country") or "", "sec_name": sec_names.get(cik, "")}
-        # Several share classes per company: keep the most traded one (market cap is company-wide either way).
-        if cik not in best or vol > best[cik]["volume"]:
-            best[cik] = row
-    return best
+    """One row per company: price, market value, sector. See market.py."""
+    from . import market
+    return market.load_market(log)
 
 
 # Listings that aren't a claim on the common equity: their price and "market cap" say nothing about the company's

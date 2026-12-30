@@ -7,6 +7,7 @@ import gzip
 import hashlib
 import json
 import os
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -16,6 +17,17 @@ SEC_UA = os.environ.get("SEC_USER_AGENT", "stock_screener research@example.com")
 BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
 _last_sec_call = 0.0
+_sec_lock = threading.Lock()
+
+
+def _sec_wait():
+    """Space SEC requests out to about 7 a second (their limit is 10), across all threads."""
+    global _last_sec_call
+    with _sec_lock:
+        wait = 0.15 - (time.time() - _last_sec_call)
+        if wait > 0:
+            time.sleep(wait)
+        _last_sec_call = time.time()
 
 
 class NotFound(Exception):
@@ -29,7 +41,6 @@ def _cache_path(url):
 def get_json(url, max_age_hours=20.0, sec=False, retries=4, text=False, cache=True):
     """GET a JSON document (or, with text=True, plain text), reusing a cached copy younger than max_age_hours.
     404 raises NotFound (and is cached)."""
-    global _last_sec_call
     path = _cache_path(url)
     if cache and os.path.exists(path) and time.time() - os.path.getmtime(path) < max_age_hours * 3600:
         with open(path, encoding="utf-8") as f:
@@ -45,11 +56,8 @@ def get_json(url, max_age_hours=20.0, sec=False, retries=4, text=False, cache=Tr
     }
     delay = 2.0
     for attempt in range(retries + 1):
-        if sec:  # stay well under 10 requests/second
-            wait = 0.15 - (time.time() - _last_sec_call)
-            if wait > 0:
-                time.sleep(wait)
-            _last_sec_call = time.time()
+        if sec:
+            _sec_wait()
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=60) as resp:
@@ -85,7 +93,6 @@ def _write(path, doc):
 
 def get_bytes(url, max_age_hours=20.0, sec=False, retries=4):
     """GET a binary file (a ZIP), cached on disk like get_json. 404 raises NotFound (cached for max_age_hours)."""
-    global _last_sec_call
     path = os.path.join(CACHE_DIR, hashlib.sha1(url.encode()).hexdigest() + ".bin")
     missing = path + ".404"
     for p in (path, missing):
@@ -98,10 +105,7 @@ def get_bytes(url, max_age_hours=20.0, sec=False, retries=4):
     delay = 2.0
     for attempt in range(retries + 1):
         if sec:
-            wait = 0.15 - (time.time() - _last_sec_call)
-            if wait > 0:
-                time.sleep(wait)
-            _last_sec_call = time.time()
+            _sec_wait()
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=120) as resp:
                 raw = resp.read()
@@ -125,3 +129,25 @@ def get_bytes(url, max_age_hours=20.0, sec=False, retries=4):
     if os.path.exists(missing):
         os.remove(missing)
     return raw
+
+
+def get_sec_bytes(url, retries=2):
+    """GET an SEC archive document, compressed in transit and not cached. 404 raises NotFound."""
+    delay = 2.0
+    for attempt in range(retries + 1):
+        _sec_wait()
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": SEC_UA, "Accept-Encoding": "gzip"})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                raw = resp.read()
+                return gzip.decompress(raw) if resp.headers.get("Content-Encoding") == "gzip" else raw
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                raise NotFound(url) from None
+            if attempt == retries:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == retries:
+                raise
+        time.sleep(delay)
+        delay *= 2
