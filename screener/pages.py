@@ -247,11 +247,18 @@ def stress_section(stress):
     if not stress or not stress.get("date"):
         return "## Bank stress alerts\n\nFDIC call-report data unavailable this run.\n"
     banks = stress["banks"]
+    closed = stress.get("closed") or []
+    failed = [b["name"] for b in closed if b["failed"]]
+    note = ""
+    if closed:
+        note = (f"Not counted: {len(closed)} flagged banks that have closed since"
+                + (f", of which the FDIC took over {', '.join(failed)}" if failed else "")
+                + ". See [what happened to them](BANKS.md#closed-since-that-report).\n\n")
     return (f"## Bank stress alerts\n\nFDIC-insured banks of every size, listed or private, whose call report for "
             f"{stress['date']} shows sudden stress: bad loans, the Texas ratio or write-offs jumping, heavy losses, "
             f"capital falling while losing money, or deposits running off. {len(banks)} today; the ten with the most "
             f"warning signs below, all of them on the [bank page](BANKS.md#stress-alerts-all-fdic-insured-banks). "
-            f"A new alert opens a GitHub issue on this repository.\n\n" + stress_table(banks[:10]) + "\n")
+            f"A new alert opens a GitHub issue on this repository.\n\n" + note + stress_table(banks[:10]) + "\n")
 
 
 BLURB = {

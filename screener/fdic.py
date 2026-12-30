@@ -13,6 +13,7 @@ about five weeks after it ends.
 """
 import datetime as dt
 import re
+from urllib.parse import quote
 
 from .fetch import NotFound, get_json
 
@@ -46,7 +47,7 @@ def _state(s):
 
 
 def institutions():
-    doc = get_json(INST_URL, max_age_hours=24 * 7)
+    doc = get_json(INST_URL, max_age_hours=20)
     return [x["data"] for x in doc["data"]]
 
 
@@ -169,6 +170,42 @@ def serious(now, a):
                         or any(x.startswith("bad loans") for x in a) and (now["npa_ratio"] or 0) >= 0.03)
 
 
+def closed_banks(certs, log=print):
+    """{CERT: name, place, closing date and what happened} for banks no longer on the FDIC's active list. Most have
+    simply merged; only those in the FDIC's failure records are called failures."""
+    if not certs:
+        return {}
+    ids = "CERT:(" + " OR ".join(str(c) for c in certs) + ")"
+
+    def fetch(endpoint, filters, fields):
+        url = f"https://api.fdic.gov/banks/{endpoint}?filters={quote(filters)}&fields={fields}&limit=1000"
+        return [x["data"] for x in get_json(url, max_age_hours=20).get("data", [])]
+
+    try:
+        inst = fetch("institutions", ids, "CERT,NAME,CITY,STALP,NAMEHCR,ENDEFYMD")
+        failed = {r["CERT"]: r for r in fetch("failures", ids, "CERT,FAILDATE,RESTYPE,BIDNAME")
+                  if r.get("RESTYPE") == "FAILURE"}
+        merged = {r["CERT"]: r for r in fetch("history", ids + " AND CHANGECODE:223", "CERT,EFFDATE,ACQ_INSTNAME")}
+    except Exception as e:  # noqa: BLE001 - the banks still leave the alerts, just without details
+        log(f"FDIC closing details unavailable ({e})")
+        return {}
+    out = {}
+    for b in inst:
+        c = b["CERT"]
+        if c in failed:
+            what = "**Failed**, taken over by the FDIC"
+            if failed[c].get("BIDNAME"):
+                what += f"; acquired by {failed[c]['BIDNAME'].title()}"
+        elif c in merged:
+            what = f"Merged into {merged[c].get('ACQ_INSTNAME') or 'another bank'} (no FDIC assistance)"
+        else:
+            what = "No longer active; no failure or merger on record"
+        out[c] = {"name": b["NAME"], "city": b.get("CITY") or "", "state": b.get("STALP") or "",
+                  "holder": b.get("NAMEHCR") or "", "closed": b.get("ENDEFYMD") or "", "what": what,
+                  "failed": c in failed}
+    return out
+
+
 def analyze(allres, as_of=None, log=print):
     """Attach FDIC figures to listed banks, and return stress alerts for every FDIC-insured bank."""
     for r in allres:
@@ -242,4 +279,10 @@ def analyze(allres, as_of=None, log=print):
             banks.append(dict(now, cert=cert, name=b.get("NAME", f"FDIC #{cert}"), city=b.get("CITY", ""),
                               state=b.get("STALP", ""), holder=b.get("NAMEHCR") or "", alerts=a))
     banks.sort(key=lambda b: (-len(b["alerts"]), -b["assets"]))
-    return {"date": d0, "banks": banks}
+    # Banks that have closed since the call report aren't alerts any more: list them apart, saying what happened.
+    gone = [b for b in banks if b["cert"] not in info]
+    details = closed_banks([b["cert"] for b in gone], log) if as_of is None else {}
+    for b in gone:
+        b.update(details.get(b["cert"], {"closed": "", "what": "No longer active", "failed": False}))
+    gone.sort(key=lambda b: (not b["failed"], -b["assets"]))
+    return {"date": d0, "banks": [b for b in banks if b["cert"] in info], "closed": gone}

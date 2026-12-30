@@ -30,6 +30,19 @@ def stress_table(rows):
     return _table(rows, cols) if rows else "None this quarter."
 
 
+def closed_table(rows):
+    """Banks that showed stress in the latest call report but have closed since."""
+    cols = [
+        ("Bank", lambda b: b["name"].replace("|", "/")[:40]),
+        ("Where", lambda b: f"{b['city']}, {b['state']}".strip(", ")),
+        ("Assets", lambda b: _money(b["assets"])),
+        ("Closed", lambda b: b["closed"]),
+        ("What happened", lambda b: b["what"].replace("|", "/")),
+        ("Warning signs in its last call report", lambda b: "; ".join(b["alerts"])),
+    ]
+    return _table(rows, cols)
+
+
 def banks_page(allres, treasury, stress=None, as_of=None):
     as_of = as_of or dt.datetime.now(dt.timezone.utc)
     pool = [r for r in allres if r.get("bank") and r["p_tbv"] is not None and r["mcap"] >= banks.BANK_MIN_MCAP]
@@ -89,6 +102,10 @@ def banks_page(allres, treasury, stress=None, as_of=None):
                   "warning signs, or one severe one (bad loans up to 3%+ of assets, a Texas ratio of 100%+, losses of "
                   "2%+ of assets a year). Private banks can't be bought, but this is how to check the bank that holds "
                   "your deposits.\n\n" + stress_table(stress["banks"]) + "\n"]
+        if stress.get("closed"):
+            parts += ["## Closed since that report\n\nBanks that showed the same warning signs but no longer exist, so "
+                      "they aren't counted as alerts. Most closures are ordinary mergers; only those marked **Failed** "
+                      "were taken over by the FDIC.\n\n" + closed_table(stress["closed"]) + "\n"]
     parts.append(BANKS_HOW)
     return "\n".join(parts) + "\n"
 
