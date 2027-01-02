@@ -1,6 +1,6 @@
 # Stock screens
 
-Updated 2027-01-01 02:50 UTC from SEC EDGAR filings and Yahoo Finance prices. 2,813 US-listed companies over $250M screened. 10-year Treasury 5.21% (from 12/31/2026).
+Updated 2027-01-02 02:45 UTC from SEC EDGAR filings and Yahoo Finance prices. 2,813 US-listed companies over $250M screened. 10-year Treasury 5.21% (from 12/31/2026).
 
 - [**Peter Lynch**](LYNCH.md): 71 picks. Growth at a reasonable price: PEG under 1, little debt.
 - [**Buffett-Munger**](BUFFETT.md): 136 picks. Wonderful businesses at fair prices: high steady returns on equity, real cash, little debt.

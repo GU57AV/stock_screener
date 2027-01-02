@@ -1,6 +1,6 @@
 # Greenblatt Magic Formula
 
-Updated 2027-01-01 02:50 UTC from SEC EDGAR filings and Yahoo Finance prices. 2,813 US-listed companies over $250M screened. 10-year Treasury 5.21% (from 12/31/2026). 30 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Greenblatt's method: buy 20–30 of the top names, a few at a time over the year, hold each about a year, then replace it with whatever ranks highly then. The formula lags the market for years at a stretch; it works only for people who stick with it.
+Updated 2027-01-02 02:45 UTC from SEC EDGAR filings and Yahoo Finance prices. 2,813 US-listed companies over $250M screened. 10-year Treasury 5.21% (from 12/31/2026). 30 picks. Back to the [overview](README.md). **A starting list for research, not advice.** Greenblatt's method: buy 20–30 of the top names, a few at a time over the year, hold each about a year, then replace it with whatever ranks highly then. The formula lags the market for years at a stretch; it works only for people who stick with it.
 
 ## Top 30
 
